@@ -1,0 +1,576 @@
+City,Hotel Name,Address,Stars (/5),Rating (/10),Number of Reviews,Review Summary,Price per night,Taxes and Fees,Distance from downtown
+Paris,Paris Notre Dame Apartment,"5th arr., Paris",,10,7 reviews,Exceptional,US$194,US$1 taxes and fees,0.6 km from downtown
+Paris,"Quintinie Hotel 15th Arrondissement, Sonder by Marriott Bonvoy","15th arr., Paris",,8.1,710 reviews,Very Good,US$121,US$36 taxes and fees,3.8 km from downtown
+Paris,Zoku Paris,"17th arr., Paris",4.0,9.0,"2,312 reviews",Wonderful,US$99,US$19 taxes and fees,5.3 km from downtown
+Paris,"Atala Hotel Champs Elysées, Sonder by Marriott Bonvoy","8th arr., Paris",4.0,7.9,"1,268 reviews",Good,US$196,US$39 taxes and fees,4.1 km from downtown
+Paris,Hôtel de la Terrasse,"18th arr., Paris",2.0,6.7,"1,080 reviews",Review score,US$69,US$7 taxes and fees,4.5 km from downtown
+Paris,HotelF1 Paris Saint Ouen Marché Aux Puces,Paris,1.0,6.5,"17,936 reviews",Review score,US$38,US$6 taxes and fees,5.1 km from downtown
+Paris,Altona,"10th arr., Paris",2.0,7.9,"5,799 reviews",Good,US$71,US$7 taxes and fees,2.9 km from downtown
+Paris,Hotel Marena,"9th arr., Paris",3.0,8.5,"1,916 reviews",Very Good,US$96,US$13 taxes and fees,2.6 km from downtown
+Paris,Hôtel Du Mont Dore Batignolles,"17th arr., Paris",3.0,8.0,"1,156 reviews",Very Good,US$76,US$13 taxes and fees,3.7 km from downtown
+Paris,Hotel Cactus,"15th arr., Paris",3.0,7.2,"2,154 reviews",Good,US$89,US$13 taxes and fees,3.6 km from downtown
+Paris,Hôtel Clémence,"17th arr., Paris",3.0,8.7,579 reviews,Excellent,US$107,US$13 taxes and fees,4.8 km from downtown
+Paris,Hôtel Paris Vaugirard,"15th arr., Paris",3.0,8.2,"4,505 reviews",Very Good,US$92,US$13 taxes and fees,5.3 km from downtown
+Paris,St Christopher's Inn Paris - Gare du Nord,"10th arr., Paris",,7.2,"11,784 reviews",Good,US$74,US$6 taxes and fees,2.6 km from downtown
+Paris,Hotel Le Richemont,"13th arr., Paris",3.0,8.0,"2,256 reviews",Very Good,US$93,US$13 taxes and fees,3.4 km from downtown
+Paris,Virgina,"14th arr., Paris",3.0,8.5,"2,980 reviews",Very Good,US$93,US$13 taxes and fees,4 km from downtown
+Paris,Hôtel Avenir Jonquière,"17th arr., Paris",1.0,7.8,"2,413 reviews",Good,US$91,US$6 taxes and fees,4.5 km from downtown
+Paris,B&B HOTEL Paris Porte de la Villette,"19th arr., Paris",3.0,6.8,"1,666 reviews",Review score,US$86,US$13 taxes and fees,5.7 km from downtown
+Paris,ibis Paris Gare du Nord Château Landon 10ème,"10th arr., Paris",3.0,7.4,"5,603 reviews",Good,US$113,US$13 taxes and fees,2.8 km from downtown
+Paris,Generator Paris,"10th arr., Paris",,7.2,"12,902 reviews",Good,US$79,US$6 taxes and fees,2.7 km from downtown
+Paris,Nouvel Hôtel Eiffel,"15th arr., Paris",3.0,8.1,"1,107 reviews",Very Good,US$99,US$13 taxes and fees,3.6 km from downtown
+Paris,Hotel Monceau Wagram,"17th arr., Paris",4.0,7.5,"1,132 reviews",Good,US$89,US$19 taxes and fees,4.7 km from downtown
+Paris,Hotel Margot,"10th arr., Paris",3.0,7.0,"1,529 reviews",Good,US$83,US$13 taxes and fees,2.5 km from downtown
+Paris,Hôtel Gustave,"15th arr., Paris",4.0,8.8,885 reviews,Excellent,US$146,US$19 taxes and fees,4.6 km from downtown
+Paris,Hôtel Le Relais Saint Charles,"15th arr., Paris",3.0,8.6,"2,709 reviews",Excellent,US$138,US$13 taxes and fees,4.3 km from downtown
+Paris,Hôtel Avama Prony,"17th arr., Paris",3.0,7.4,941 reviews,Good,US$83,US$13 taxes and fees,5 km from downtown
+Paris,Hôtel Augustin - Astotel,"8th arr., Paris",3.0,9.0,"1,644 reviews",Wonderful,US$120,US$13 taxes and fees,3.2 km from downtown
+Paris,Campanile Prime Paris 19 - La Villette,"19th arr., Paris",3.0,8.4,"6,930 reviews",Very Good,US$110,US$13 taxes and fees,4.6 km from downtown
+Paris,Princesse Caroline,"17th arr., Paris",3.0,8.6,"1,123 reviews",Excellent,US$147,US$13 taxes and fees,4.6 km from downtown
+Paris,Hotel Lorette - Astotel,"9th arr., Paris",3.0,8.5,"2,150 reviews",Very Good,US$120,US$13 taxes and fees,2.7 km from downtown
+Paris,B&B HOTEL Paris 17 Batignolles,"17th arr., Paris",3.0,8.1,"12,551 reviews",Very Good,US$97,US$13 taxes and fees,5.1 km from downtown
+Paris,Paris Bastille,"12th arr., Paris",3.0,8.2,"1,542 reviews",Very Good,US$117,US$13 taxes and fees,1.5 km from downtown
+Paris,Exe Paris Centre,"8th arr., Paris",3.0,8.3,"2,029 reviews",Very Good,US$114,US$13 taxes and fees,3 km from downtown
+Paris,Hilton Garden Inn Paris La Villette,"19th arr., Paris",4.0,8.7,619 reviews,Excellent,US$154,US$19 taxes and fees,5 km from downtown
+Paris,Hôtel Liège Strasbourg,"10th arr., Paris",2.0,7.5,"3,469 reviews",Good,US$81,US$7 taxes and fees,1.9 km from downtown
+Paris,Grand Hôtel De Turin,"9th arr., Paris",3.0,7.9,"1,654 reviews",Good,US$76,US$13 taxes and fees,2.8 km from downtown
+Paris,Grand Hôtel De Paris,"10th arr., Paris",2.0,6.6,"4,590 reviews",Review score,US$75,US$7 taxes and fees,2.1 km from downtown
+Paris,Hôtel Marais de Launay,"11th arr., Paris",3.0,8.2,"1,314 reviews",Very Good,US$137,US$13 taxes and fees,1.3 km from downtown
+Paris,Hotel Armoni Paris,"17th arr., Paris",4.0,8.2,"2,193 reviews",Very Good,US$132,US$19 taxes and fees,5.3 km from downtown
+Paris,Hôtel Delavigne,"6th arr., Paris",3.0,8.8,"2,163 reviews",Excellent,US$159,US$13 taxes and fees,1.1 km from downtown
+Paris,Pavillon Monceau,"17th arr., Paris",4.0,8.2,"1,815 reviews",Very Good,US$106,US$19 taxes and fees,4.5 km from downtown
+Paris,Appart'City Classic Paris La Villette,"19th arr., Paris",2.0,7.9,"3,106 reviews",Good,US$87,US$7 taxes and fees,4.2 km from downtown
+Paris,Hotel Acadia - Astotel,"9th arr., Paris",3.0,9.1,752 reviews,Wonderful,US$120,US$13 taxes and fees,1.9 km from downtown
+Paris,Hotel Eden Montmartre,"18th arr., Paris",3.0,8.3,"2,013 reviews",Very Good,US$98,US$13 taxes and fees,4.1 km from downtown
+Paris,Atlantic Hotel,"8th arr., Paris",3.0,8.9,"3,010 reviews",Excellent,US$127,US$13 taxes and fees,3 km from downtown
+Paris,ibis Paris Gare de Lyon Reuilly,"12th arr., Paris",3.0,8.2,"1,382 reviews",Very Good,US$110,US$13 taxes and fees,2.6 km from downtown
+Paris,Hôtel des 3 Poussins,"9th arr., Paris",3.0,8.8,"1,657 reviews",Excellent,US$131,US$13 taxes and fees,2.7 km from downtown
+Paris,Hôtel Istria by Magna Arbor,"14th arr., Paris",3.0,8.1,"1,969 reviews",Very Good,US$93,US$13 taxes and fees,2.4 km from downtown
+Paris,Hotel Palm - Astotel,"9th arr., Paris",3.0,8.9,"1,292 reviews",Excellent,US$133,US$13 taxes and fees,2.4 km from downtown
+Paris,Sublim by Sweett,"15th arr., Paris",3.0,8.1,"1,301 reviews",Very Good,US$142,US$13 taxes and fees,3.3 km from downtown
+Paris,Hotel de Neuville Arc de Triomphe,"17th arr., Paris",4.0,8.1,802 reviews,Very Good,US$103,US$19 taxes and fees,5 km from downtown
+Paris,Hotel Le Clery,"2nd arr., Paris",4.0,8.1,"1,535 reviews",Very Good,US$133,US$19 taxes and fees,1.5 km from downtown
+Paris,D'win,"4th arr., Paris",2.0,7.7,"1,847 reviews",Good,US$106,US$7 taxes and fees,250 m from downtown
+Paris,55 Hôtel Montparnasse,"14th arr., Paris",3.0,7.5,"2,144 reviews",Good,US$93,US$13 taxes and fees,3.6 km from downtown
+Paris,Timhotel Nation,"20th arr., Paris",3.0,8.1,515 reviews,Very Good,US$108,US$13 taxes and fees,3.5 km from downtown
+Paris,St Christopher's Inn Paris - Canal,"19th arr., Paris",,7.3,"7,587 reviews",Good,US$74,US$6 taxes and fees,4.1 km from downtown
+Paris,Hotel Terminus Lyon,"12th arr., Paris",3.0,8.1,"3,589 reviews",Very Good,US$120,US$13 taxes and fees,1.9 km from downtown
+Paris,Urban Bivouac Hotel,"13th arr., Paris",3.0,8.8,"2,084 reviews",Excellent,US$116,US$13 taxes and fees,3.5 km from downtown
+Paris,Hotel Royal Phare,"7th arr., Paris",3.0,8.4,"2,055 reviews",Very Good,US$176,US$13 taxes and fees,3.3 km from downtown
+Paris,Le Lampika Hôtel,"14th arr., Paris",4.0,8.4,499 reviews,Very Good,US$133,US$19 taxes and fees,3 km from downtown
+Paris,Hôtel Korner Etoile,"17th arr., Paris",3.0,7.9,"2,115 reviews",Good,US$85,US$13 taxes and fees,5.3 km from downtown
+Paris,Victoria Palace Hotel,"6th arr., Paris",4.0,9.0,"2,091 reviews",Wonderful,US$252,US$19 taxes and fees,2.3 km from downtown
+Paris,Stella Etoile,"17th arr., Paris",3.0,8.0,"1,801 reviews",Very Good,US$144,US$13 taxes and fees,4.8 km from downtown
+Paris,Chatillon Paris Montparnasse,"14th arr., Paris",3.0,8.3,"1,533 reviews",Very Good,US$106,US$13 taxes and fees,4 km from downtown
+Paris,Hôtel Albert 1er Paris Lafayette,"10th arr., Paris",3.0,7.6,"1,504 reviews",Good,US$121,US$13 taxes and fees,2.6 km from downtown
+Paris,Hotel des Carmes by Malone,"5th arr., Paris",4.0,8.9,768 reviews,Excellent,US$165,US$19 taxes and fees,0.9 km from downtown
+Paris,Makom Pereire,"17th arr., Paris",3.0,7.8,711 reviews,Good,US$82,US$13 taxes and fees,5.1 km from downtown
+Paris,Pullman Paris Tour Eiffel,"15th arr., Paris",4.0,8.4,"6,268 reviews",Very Good,US$448,US$19 taxes and fees,4.3 km from downtown
+Paris,Hotel de Paris Montmartre,"17th arr., Paris",3.0,8.1,"3,489 reviews",Very Good,US$92,US$13 taxes and fees,3.6 km from downtown
+Paris,Elysees Niel Hotel,"17th arr., Paris",3.0,8.0,"1,611 reviews",Very Good,US$97,US$13 taxes and fees,4.8 km from downtown
+Paris,Elysées Union,"16th arr., Paris",3.0,8.5,"3,437 reviews",Very Good,US$186,US$13 taxes and fees,4.6 km from downtown
+Paris,Camelia Prestige - Place de la Nation,"11th arr., Paris",2.0,7.5,"3,014 reviews",Good,US$91,US$7 taxes and fees,3.3 km from downtown
+Paris,Hotel 34B - Astotel,"9th arr., Paris",3.0,8.8,"2,847 reviews",Excellent,US$133,US$13 taxes and fees,1.9 km from downtown
+Paris,Au Pacific Hotel,"15th arr., Paris",2.0,8.2,"3,773 reviews",Very Good,US$109,US$7 taxes and fees,4.5 km from downtown
+Paris,Auteuil Tour Eiffel,"16th arr., Paris",4.0,8.3,"1,933 reviews",Very Good,US$192,US$19 taxes and fees,5.6 km from downtown
+Paris,Hotel Caumartin Opéra - Astotel,"9th arr., Paris",3.0,8.0,"1,487 reviews",Very Good,US$133,US$13 taxes and fees,2.4 km from downtown
+Paris,Plaza Tour Eiffel,"16th arr., Paris",4.0,8.8,893 reviews,Excellent,US$192,US$19 taxes and fees,5.1 km from downtown
+Paris,Hotel Sleeping Belle - Gare de Lyon Bastille,"12th arr., Paris",4.0,8.8,"2,874 reviews",Excellent,US$158,US$19 taxes and fees,1.7 km from downtown
+Paris,Korner Montmartre,"18th arr., Paris",3.0,7.9,816 reviews,Good,US$85,US$13 taxes and fees,3.4 km from downtown
+Paris,Louisa Hotel Paris,"16th arr., Paris",2.0,7.4,"1,459 reviews",Good,US$144,US$7 taxes and fees,4.8 km from downtown
+Paris,CAMPANILE PARIS 12 - Bercy Village,"12th arr., Paris",3.0,7.9,"6,180 reviews",Good,US$100,US$13 taxes and fees,3.6 km from downtown
+Paris,Le Parisis - Paris Tour Eiffel,"15th arr., Paris",4.0,9.0,"3,179 reviews",Wonderful,US$221,US$19 taxes and fees,4.2 km from downtown
+Paris,Hôtel Orchidée,"14th arr., Paris",3.0,8.5,"3,370 reviews",Very Good,US$92,US$13 taxes and fees,3.3 km from downtown
+Paris,Montfleuri,"16th arr., Paris",4.0,8.3,"1,881 reviews",Very Good,US$176,US$19 taxes and fees,4.9 km from downtown
+Paris,Hôtel Montcalm,"15th arr., Paris",3.0,8.3,"1,199 reviews",Very Good,US$107,US$13 taxes and fees,5 km from downtown
+Paris,Hôtel Le Bellechasse Saint-Germain,"7th arr., Paris",4.0,8.4,"1,141 reviews",Very Good,US$176,US$19 taxes and fees,2 km from downtown
+Paris,B&B HOTEL Paris Porte des Lilas,"19th arr., Paris",2.0,7.9,"13,356 reviews",Good,US$86,US$7 taxes and fees,4.9 km from downtown
+Paris,Timhotel Opéra Blanche Fontaine,"9th arr., Paris",4.0,8.2,"1,513 reviews",Very Good,US$145,US$19 taxes and fees,3.2 km from downtown
+Paris,Le 7 Eiffel Hotel by Malone,"7th arr., Paris",4.0,8.2,"1,279 reviews",Very Good,US$183,US$19 taxes and fees,3.2 km from downtown
+Paris,Hotel George - Astotel,"9th arr., Paris",3.0,8.9,787 reviews,Excellent,US$120,US$13 taxes and fees,2.8 km from downtown
+Paris,Hôtel des Batignolles,"17th arr., Paris",3.0,8.7,"3,409 reviews",Excellent,US$113,US$13 taxes and fees,3.8 km from downtown
+Paris,Hotel Migny Opéra Montmartre,"9th arr., Paris",3.0,8.0,"4,101 reviews",Very Good,US$129,US$13 taxes and fees,2.8 km from downtown
+Paris,Novotel Paris Porte Versailles,"15th arr., Paris",4.0,8.4,"5,720 reviews",Very Good,US$166,US$19 taxes and fees,5.2 km from downtown
+Paris,Hotel Saint Cyr Etoile,"17th arr., Paris",3.0,8.0,948 reviews,Very Good,US$106,US$13 taxes and fees,5.5 km from downtown
+Paris,Arc de Triomphe Etoile,"17th arr., Paris",4.0,7.6,"1,427 reviews",Good,US$124,US$19 taxes and fees,4.6 km from downtown
+Paris,Royal Garden Champs-Élysées,"8th arr., Paris",4.0,8.2,"1,622 reviews",Very Good,US$218,US$19 taxes and fees,4.1 km from downtown
+Paris,Hotel La Manufacture,"13th arr., Paris",3.0,8.4,"1,957 reviews",Very Good,US$120,US$13 taxes and fees,2.7 km from downtown
+Paris,Merryl Hotel,"18th arr., Paris",3.0,7.1,300 reviews,Good,US$74,US$13 taxes and fees,3.3 km from downtown
+Paris,Hotel Paris Italie,"13th arr., Paris",3.0,7.9,"3,448 reviews",Good,US$90,US$13 taxes and fees,3 km from downtown
+Paris,Elysées Ceramic,"8th arr., Paris",3.0,8.2,"3,067 reviews",Very Good,US$180,US$13 taxes and fees,4.5 km from downtown
+Paris,Hôtel Château d'Eau,"10th arr., Paris",4.0,8.1,311 reviews,Very Good,US$133,US$19 taxes and fees,1.8 km from downtown
+Paris,Montparnasse Daguerre,"14th arr., Paris",3.0,8.2,"2,343 reviews",Very Good,US$121,US$13 taxes and fees,3 km from downtown
+Paris,Hotel Splendid,"15th arr., Paris",3.0,8.1,"2,118 reviews",Very Good,US$160,US$13 taxes and fees,4.2 km from downtown
+Paris,Hotel Joyce - Astotel,"9th arr., Paris",3.0,8.8,"1,172 reviews",Excellent,US$133,US$13 taxes and fees,2.8 km from downtown
+Paris,Le Patio Bastille,"11th arr., Paris",3.0,7.7,"2,400 reviews",Good,US$126,US$13 taxes and fees,3 km from downtown
+Paris,Appart'City Collection Paris Gare de Lyon,"12th arr., Paris",4.0,8.9,"2,099 reviews",Excellent,US$149,US$19 taxes and fees,2.9 km from downtown
+Paris,Hôtel Piapia,"20th arr., Paris",3.0,8.8,"2,702 reviews",Excellent,US$89,US$13 taxes and fees,4.2 km from downtown
+Paris,Hôtel Victor Hugo Paris Kléber,"16th arr., Paris",4.0,8.3,780 reviews,Very Good,US$184,US$19 taxes and fees,4.8 km from downtown
+Paris,Greet Hotel Paris porte de la Chapelle - Aréna,Paris,2.0,7.4,"3,102 reviews",Good,US$72,US$7 taxes and fees,5.1 km from downtown
+Paris,The ReMIX Hotel,"19th arr., Paris",4.0,8.1,"5,645 reviews",Very Good,US$121,US$19 taxes and fees,5.1 km from downtown
+Paris,L'Espérance,"14th arr., Paris",2.0,7.2,"1,122 reviews",Good,US$103,US$7 taxes and fees,2.9 km from downtown
+Paris,Hotel Beausejour,"11th arr., Paris",3.0,7.8,"1,111 reviews",Good,US$127,US$13 taxes and fees,1.9 km from downtown
+Paris,Hôtel Arvor Saint Georges,"9th arr., Paris",4.0,8.6,886 reviews,Excellent,US$142,US$19 taxes and fees,2.6 km from downtown
+Paris,Hotel Leev Victoire & Spa,"9th arr., Paris",4.0,8.8,234 reviews,Excellent,US$151,US$35 taxes and fees,2.2 km from downtown
+Paris,Hotel Elysée Secret,"8th arr., Paris",4.0,8.3,437 reviews,Very Good,US$154,US$19 taxes and fees,3.3 km from downtown
+Paris,Avenir Hotel Montmartre,"9th arr., Paris",2.0,8.1,"3,132 reviews",Very Good,US$102,US$7 taxes and fees,2.9 km from downtown
+Paris,Grands Boulevards Experimental,"2nd arr., Paris",4.0,9.1,464 reviews,Wonderful,US$307,US$19 taxes and fees,1.6 km from downtown
+Paris,Hotel Viator - Gare de Lyon,"12th arr., Paris",3.0,8.1,"2,971 reviews",Very Good,US$101,US$13 taxes and fees,1.9 km from downtown
+Paris,ibis Paris Vaugirard Porte de Versailles,"15th arr., Paris",3.0,7.9,973 reviews,Good,US$101,US$13 taxes and fees,4.7 km from downtown
+Paris,"Maison Souquet, Hotel & Spa","9th arr., Paris",5.0,9.3,477 reviews,Wonderful,US$691,US$26 taxes and fees,3.3 km from downtown
+Paris,Prince Monceau,"17th arr., Paris",2.0,6.8,"1,666 reviews",Review score,US$91,US$7 taxes and fees,4.4 km from downtown
+Paris,Hotel Eiffel Seine,"15th arr., Paris",3.0,8.4,"3,803 reviews",Very Good,US$191,US$13 taxes and fees,4.6 km from downtown
+Paris,Hôtel Clauzel Paris,"9th arr., Paris",2.0,7.3,"3,552 reviews",Good,US$88,US$7 taxes and fees,2.6 km from downtown
+Paris,Hôtel Petit Saint-Honoré,"8th arr., Paris",2.0,6.9,"1,804 reviews",Review score,US$120,US$7 taxes and fees,3.2 km from downtown
+Paris,Mercure Paris Centre Tour Eiffel,"15th arr., Paris",4.0,7.5,"4,208 reviews",Good,US$243,US$19 taxes and fees,4.3 km from downtown
+Paris,Hôtel Emile Le Marais,"4th arr., Paris",3.0,8.1,"1,178 reviews",Very Good,US$172,US$13 taxes and fees,0.7 km from downtown
+Paris,Excelsior Batignolles,"17th arr., Paris",3.0,8.3,"1,523 reviews",Very Good,US$89,US$13 taxes and fees,3.6 km from downtown
+Paris,Hôtel Coypel by Magna Arbor,"13th arr., Paris",3.0,8.0,"2,592 reviews",Very Good,US$99,US$13 taxes and fees,2.6 km from downtown
+Paris,Les Artistes,"14th arr., Paris",4.0,8.9,"1,379 reviews",Excellent,US$186,US$19 taxes and fees,2.6 km from downtown
+Paris,Ampère,"17th arr., Paris",4.0,8.7,"1,722 reviews",Excellent,US$166,US$19 taxes and fees,4.9 km from downtown
+Paris,Hôtel des Comédies,"10th arr., Paris",3.0,8.1,"1,469 reviews",Very Good,US$160,US$13 taxes and fees,1.6 km from downtown
+Paris,Libertel Gare de L'Est Francais,"10th arr., Paris",3.0,8.0,"2,527 reviews",Very Good,US$97,US$13 taxes and fees,2.2 km from downtown
+Paris,Exe Panorama,"10th arr., Paris",3.0,8.2,"1,991 reviews",Very Good,US$146,US$13 taxes and fees,2.2 km from downtown
+Paris,Hotel Prince Albert Opéra,"9th arr., Paris",3.0,8.7,719 reviews,Excellent,US$148,US$13 taxes and fees,2.5 km from downtown
+Paris,Hôtel Elysées Paris,"17th arr., Paris",3.0,7.4,824 reviews,Good,US$137,US$13 taxes and fees,4.6 km from downtown
+Paris,Hôtel Mistral,"14th arr., Paris",3.0,9.2,830 reviews,Wonderful,US$119,US$13 taxes and fees,3 km from downtown
+Paris,Hôtel Aiglon,"14th arr., Paris",4.0,8.6,"1,763 reviews",Excellent,US$212,US$19 taxes and fees,2.4 km from downtown
+Paris,Hôtel Beige,"9th arr., Paris",4.0,8.8,813 reviews,Excellent,US$218,US$19 taxes and fees,2.3 km from downtown
+Paris,Timhotel Montmartre,"18th arr., Paris",3.0,8.2,"2,372 reviews",Very Good,US$171,US$13 taxes and fees,3.4 km from downtown
+Paris,Georgette Hôtel & Restaurant,"3rd arr., Paris",4.0,8.4,932 reviews,Very Good,US$145,US$19 taxes and fees,0.7 km from downtown
+Paris,Hôtel Dame des Arts,"6th arr., Paris",4.0,8.9,"1,002 reviews",Excellent,US$396,US$19 taxes and fees,0.8 km from downtown
+Paris,Hotel Rochechouart - Orso Hotels,"9th arr., Paris",4.0,8.2,"1,679 reviews",Very Good,US$150,US$19 taxes and fees,2.9 km from downtown
+Paris,La Fondation,"17th arr., Paris",5.0,8.7,72 reviews,Excellent,US$362,US$26 taxes and fees,4.1 km from downtown
+Paris,Parc Hotel,"14th arr., Paris",3.0,7.6,"1,052 reviews",Good,US$82,US$17 taxes and fees,4 km from downtown
+Paris,Hôtel Maât Etoile,"17th arr., Paris",2.0,7.8,"1,714 reviews",Good,US$103,US$7 taxes and fees,4.7 km from downtown
+Paris,Hotel Relais Bosquet by Malone,"7th arr., Paris",3.0,8.8,"1,211 reviews",Excellent,US$218,US$13 taxes and fees,3.4 km from downtown
+Paris,Hotel des Grandes Ecoles,"5th arr., Paris",3.0,8.9,"1,852 reviews",Excellent,US$173,US$13 taxes and fees,1.3 km from downtown
+Paris,Hôtel Baudelaire Opéra,"2nd arr., Paris",3.0,8.0,"1,059 reviews",Very Good,US$146,US$13 taxes and fees,1.7 km from downtown
+Paris,R. Kipling by Happyculture,"9th arr., Paris",4.0,8.0,"1,369 reviews",Very Good,US$112,US$19 taxes and fees,3.2 km from downtown
+Paris,Hotel Restaurant Au Boeuf Couronné,"19th arr., Paris",3.0,8.2,"2,247 reviews",Very Good,US$116,US$13 taxes and fees,4.5 km from downtown
+Paris,Le Grey Hotel,"9th arr., Paris",4.0,8.8,"1,664 reviews",Excellent,US$219,US$19 taxes and fees,3.3 km from downtown
+Paris,Hôtel Helzear Champs-Elysées,"16th arr., Paris",4.0,8.3,"1,199 reviews",Very Good,US$183,US$19 taxes and fees,4.1 km from downtown
+Paris,ibis Daumesnil Porte Doree,"12th arr., Paris",3.0,7.9,"1,860 reviews",Good,US$83,US$13 taxes and fees,4.6 km from downtown
+Paris,Hotel Romance Malesherbes by Patrick Hayat,"17th arr., Paris",3.0,8.0,189 reviews,Very Good,US$84,US$13 taxes and fees,4.4 km from downtown
+Paris,Hotel Louis II,"6th arr., Paris",4.0,8.8,632 reviews,Excellent,US$159,US$19 taxes and fees,1.1 km from downtown
+Paris,L'Hôtel du Collectionneur Paris,"8th arr., Paris",5.0,7.8,"2,169 reviews",Good,US$420,US$26 taxes and fees,4 km from downtown
+Paris,Villa Beaumarchais,"3rd arr., Paris",4.0,7.8,"1,086 reviews",Good,US$164,US$19 taxes and fees,1.2 km from downtown
+Paris,Motel One Paris-Porte Dorée,"12th arr., Paris",3.0,8.6,"8,168 reviews",Excellent,US$114,US$13 taxes and fees,4.9 km from downtown
+Paris,Hôtel Des Arts-Bastille,"11th arr., Paris",3.0,8.1,"3,029 reviews",Very Good,US$145,US$13 taxes and fees,2.3 km from downtown
+Paris,Hotel Agenor,"14th arr., Paris",3.0,7.7,"1,596 reviews",Good,US$91,US$22 taxes and fees,3 km from downtown
+Paris,Appia La Fayette,"10th arr., Paris",3.0,8.1,671 reviews,Very Good,US$123,US$13 taxes and fees,2.5 km from downtown
+Paris,Paris Legendre,"17th arr., Paris",2.0,7.4,"2,034 reviews",Good,US$77,US$7 taxes and fees,4.2 km from downtown
+Paris,InterContinental Paris Le Grand by IHG,"9th arr., Paris",5.0,8.7,"2,962 reviews",Excellent,US$568,US$26 taxes and fees,2.2 km from downtown
+Paris,Hotel Ares Eiffel,"15th arr., Paris",4.0,8.5,"1,207 reviews",Very Good,US$252,US$19 taxes and fees,4 km from downtown
+Paris,Maison Axel Opéra Paris,"9th arr., Paris",3.0,8.5,"1,100 reviews",Very Good,US$161,US$13 taxes and fees,1.9 km from downtown
+Paris,Angleterre Hotel,"18th arr., Paris",1.0,7.7,"5,302 reviews",Good,US$61,US$21 taxes and fees,3.1 km from downtown
+Paris,Avia Hôtel Saphir Montparnasse,"15th arr., Paris",3.0,8.0,"1,631 reviews",Very Good,US$106,US$13 taxes and fees,3.2 km from downtown
+Paris,"Maison Proust, Hotel & Spa La Mer","3rd arr., Paris",5.0,9.1,141 reviews,Wonderful,"US$1,272",US$26 taxes and fees,1.2 km from downtown
+Paris,citizenM Paris Champs-Élysées,"8th arr., Paris",4.0,8.6,"3,527 reviews",Excellent,US$235,US$19 taxes and fees,3.7 km from downtown
+Paris,Hôtel Veryste & Spa Paris,"9th arr., Paris",4.0,8.0,874 reviews,Very Good,US$146,US$19 taxes and fees,2.2 km from downtown
+Paris,Hôtel Villa Bohème,"9th arr., Paris",3.0,8.4,"1,056 reviews",Very Good,US$113,US$13 taxes and fees,2.9 km from downtown
+Paris,Hôtel des Arts Montmartre,"18th arr., Paris",4.0,9.6,"3,266 reviews",Exceptional,US$186,US$19 taxes and fees,3.5 km from downtown
+Paris,Hôtel Paris La Fayette,"10th arr., Paris",3.0,7.8,"1,896 reviews",Good,US$112,US$13 taxes and fees,2.2 km from downtown
+Paris,Hotel de Flore - Montmartre,"18th arr., Paris",3.0,8.5,"4,011 reviews",Very Good,US$177,US$13 taxes and fees,3.9 km from downtown
+Paris,Les Jardins Du Marais,"11th arr., Paris",4.0,7.3,"2,316 reviews",Good,US$219,US$19 taxes and fees,1.3 km from downtown
+Paris,ibis Styles Paris 15 Lecourbe,"15th arr., Paris",3.0,7.9,784 reviews,Good,US$112,US$13 taxes and fees,5 km from downtown
+Paris,ibis Styles Paris Eiffel Cambronne,"15th arr., Paris",3.0,7.6,"1,506 reviews",Good,US$143,US$13 taxes and fees,3.8 km from downtown
+Paris,Libertel Gare Du Nord Suede,"10th arr., Paris",3.0,8.1,"2,335 reviews",Very Good,US$113,US$13 taxes and fees,2.4 km from downtown
+Paris,Grand Hotel Dore,"12th arr., Paris",3.0,8.3,"1,191 reviews",Very Good,US$102,US$13 taxes and fees,3.9 km from downtown
+Paris,Alizé Grenelle Tour Eiffel,"15th arr., Paris",3.0,8.1,827 reviews,Very Good,US$111,US$13 taxes and fees,4.8 km from downtown
+Paris,Saint Georges Lafayette,"9th arr., Paris",3.0,7.8,"1,754 reviews",Good,US$89,US$13 taxes and fees,2.8 km from downtown
+Paris,Hôtel Eldorado Paris,"17th arr., Paris",4.0,9.5,172 reviews,Exceptional,US$210,US$19 taxes and fees,3.7 km from downtown
+Paris,26 Faubourg - Ex-Hotel de Reims,"12th arr., Paris",3.0,7.7,"1,985 reviews",Good,US$101,US$13 taxes and fees,2.2 km from downtown
+Paris,Suites FL By Sweett,"17th arr., Paris",4.0,8.5,467 reviews,Very Good,US$168,US$19 taxes and fees,5.1 km from downtown
+Paris,Solly Hôtel Paris,"3rd arr., Paris",4.0,8.9,877 reviews,Excellent,US$251,US$19 taxes and fees,1.2 km from downtown
+Paris,Appart Hotel Odalys City Paris XVII,"17th arr., Paris",3.0,7.7,"4,544 reviews",Good,US$93,US$13 taxes and fees,5.3 km from downtown
+Paris,Hotel Brady - Gare de l'Est,"10th arr., Paris",3.0,8.2,"1,747 reviews",Very Good,US$137,US$13 taxes and fees,1.6 km from downtown
+Paris,Hotel Bel Oranger Gare de Lyon,"12th arr., Paris",3.0,8.2,"1,771 reviews",Very Good,US$121,US$13 taxes and fees,1.8 km from downtown
+Paris,La Belle Ville,"19th arr., Paris",4.0,8.6,"3,269 reviews",Excellent,US$144,US$19 taxes and fees,4.6 km from downtown
+Paris,Europe Saint Severin-Paris Notre Dame,"5th arr., Paris",3.0,8.4,"1,968 reviews",Very Good,US$166,US$13 taxes and fees,0.7 km from downtown
+Paris,Hotel Petit Lafayette,"9th arr., Paris",4.0,8.7,"1,361 reviews",Excellent,US$215,US$19 taxes and fees,2.2 km from downtown
+Paris,Hotel Monsieur Helder,"9th arr., Paris",3.0,8.6,849 reviews,Excellent,US$146,US$13 taxes and fees,2 km from downtown
+Paris,Hotel London,"9th arr., Paris",3.0,8.3,"2,029 reviews",Very Good,US$166,US$13 taxes and fees,2 km from downtown
+Paris,Hôtel de l'Avre,"15th arr., Paris",3.0,8.3,"1,081 reviews",Very Good,US$133,US$13 taxes and fees,4.1 km from downtown
+Paris,Hotel Phileas Lazare & Spa - Opera,"9th arr., Paris",4.0,9.0,"1,685 reviews",Wonderful,US$173,US$19 taxes and fees,2.9 km from downtown
+Paris,The People - Paris Marais,"4th arr., Paris",,8.1,"10,592 reviews",Very Good,US$165,US$6 taxes and fees,1.1 km from downtown
+Paris,Rochester Champs Elysees,"8th arr., Paris",4.0,8.7,"1,079 reviews",Excellent,US$258,US$19 taxes and fees,3.5 km from downtown
+Paris,1.75 Paris Le Charme,"13th arr., Paris",,9.1,570 reviews,Wonderful,US$160,US$6 taxes and fees,3.1 km from downtown
+Paris,Hôtel Etoile Maillot,"16th arr., Paris",4.0,8.9,"1,056 reviews",Excellent,US$223,US$19 taxes and fees,5.4 km from downtown
+Paris,ibis Paris Canal Saint Martin,"10th arr., Paris",3.0,7.9,"1,495 reviews",Good,US$94,US$13 taxes and fees,2.8 km from downtown
+Paris,Hôtel Plaza Athénée - Dorchester Collection,"8th arr., Paris",5.0,9.4,247 reviews,Wonderful,"US$2,420",US$36 taxes and fees,3.6 km from downtown
+Paris,Holiday Inn Paris - Gare de Lyon Bastille by IHG,"12th arr., Paris",4.0,8.4,"2,040 reviews",Very Good,US$150,US$19 taxes and fees,1.9 km from downtown
+Paris,B Montmartre,"17th arr., Paris",4.0,9.0,"2,503 reviews",Wonderful,US$210,US$19 taxes and fees,3.5 km from downtown
+Paris,Carladez Cambronne,"15th arr., Paris",3.0,7.8,"2,079 reviews",Good,US$106,US$13 taxes and fees,3.9 km from downtown
+Paris,Hotel Audran,"18th arr., Paris",2.0,8.0,"3,075 reviews",Very Good,US$98,US$7 taxes and fees,3.4 km from downtown
+Paris,Hôtel de Bordeaux,"10th arr., Paris",2.0,7.5,"2,929 reviews",Good,US$127,US$7 taxes and fees,2 km from downtown
+Paris,Best Western Hotel Opéra Drouot,"9th arr., Paris",3.0,8.1,"1,552 reviews",Very Good,US$131,US$13 taxes and fees,1.9 km from downtown
+Paris,Hôtel de L'Esperance,"5th arr., Paris",4.0,8.4,"2,861 reviews",Very Good,US$160,US$19 taxes and fees,2.1 km from downtown
+Paris,Hôtel Léna,"10th arr., Paris",3.0,7.8,"2,327 reviews",Good,US$108,US$13 taxes and fees,2.4 km from downtown
+Paris,Timhotel Paris Gare Montparnasse,"15th arr., Paris",3.0,7.4,"2,659 reviews",Good,US$124,US$13 taxes and fees,2.7 km from downtown
+Paris,Le Relais du Marais,"3rd arr., Paris",3.0,7.8,"3,069 reviews",Good,US$173,US$13 taxes and fees,1.3 km from downtown
+Paris,Holiday Inn Paris-Auteuil by IHG,"16th arr., Paris",3.0,8.4,"1,255 reviews",Very Good,US$115,US$13 taxes and fees,7.1 km from downtown
+Paris,Hotel Elysees Opera,"8th arr., Paris",4.0,8.4,"1,852 reviews",Very Good,US$221,US$19 taxes and fees,3.4 km from downtown
+Paris,Hôtel Brighton - Esprit de France,"1st arr., Paris",4.0,8.9,"1,319 reviews",Excellent,US$360,US$19 taxes and fees,1.9 km from downtown
+Paris,Hotel André Latin,"5th arr., Paris",3.0,8.2,"1,526 reviews",Very Good,US$118,US$13 taxes and fees,1.7 km from downtown
+Paris,Hotel Locomo - Gare de Lyon Bastille,"12th arr., Paris",3.0,8.7,"4,861 reviews",Excellent,US$140,US$13 taxes and fees,1.9 km from downtown
+Paris,B&B HOTEL Paris Nord 18ème,Paris,4.0,7.9,"5,096 reviews",Good,US$106,US$19 taxes and fees,5 km from downtown
+Paris,Novotel Paris 14 Porte d'Orléans,Paris,4.0,8.2,"4,092 reviews",Very Good,US$145,US$19 taxes and fees,4.5 km from downtown
+Paris,Grand Pigalle Experimental,"9th arr., Paris",4.0,9.0,327 reviews,Wonderful,US$205,US$19 taxes and fees,2.9 km from downtown
+Paris,ibis Paris Nation Davout,"20th arr., Paris",3.0,7.3,"1,190 reviews",Good,US$83,US$13 taxes and fees,4.3 km from downtown
+Paris,Hôtel Langlois,"9th arr., Paris",3.0,8.6,"1,133 reviews",Excellent,US$211,US$13 taxes and fees,2.6 km from downtown
+Paris,Abaca Messidor by Happyculture,"15th arr., Paris",3.0,8.1,"3,131 reviews",Very Good,US$120,US$13 taxes and fees,4.7 km from downtown
+Paris,Beaugrenelle St-Charles Tour Eiffel,"15th arr., Paris",3.0,8.1,"1,120 reviews",Very Good,US$111,US$13 taxes and fees,4.9 km from downtown
+Paris,Auberge de Jeunesse HI Paris Yves Robert,"18th arr., Paris",,7.4,"7,518 reviews",Good,US$88,US$6 taxes and fees,3.6 km from downtown
+Paris,Kyriad Hotel XIII Italie Gobelins,"13th arr., Paris",3.0,8.0,"4,250 reviews",Very Good,US$81,US$13 taxes and fees,2.6 km from downtown
+Paris,Best Western Plus Hotel Sydney Opera,"8th arr., Paris",3.0,9.1,"1,467 reviews",Wonderful,US$197,US$13 taxes and fees,2.7 km from downtown
+Paris,Hôtel D'Alsace,"10th arr., Paris",3.0,7.7,"2,013 reviews",Good,US$92,US$13 taxes and fees,2.2 km from downtown
+Paris,Best Western Plus 61 Paris Nation Hotel,"12th arr., Paris",4.0,7.6,"1,478 reviews",Good,US$99,US$19 taxes and fees,4.4 km from downtown
+Paris,Hotel Astoria - Astotel,"8th arr., Paris",3.0,8.4,"1,802 reviews",Very Good,US$120,US$13 taxes and fees,3.5 km from downtown
+Paris,Le Hameau de Passy,"16th arr., Paris",2.0,7.7,"2,808 reviews",Good,US$129,US$7 taxes and fees,5.3 km from downtown
+Paris,Novotel Paris 20 Belleville,"20th arr., Paris",4.0,8.1,"3,052 reviews",Very Good,US$135,US$19 taxes and fees,2.5 km from downtown
+Paris,Hotel de l'Europe,"14th arr., Paris",2.0,7.1,"2,804 reviews",Good,US$90,US$7 taxes and fees,3.8 km from downtown
+Paris,Hôtel Gérando,"9th arr., Paris",3.0,8.4,"2,723 reviews",Very Good,US$193,US$13 taxes and fees,2.9 km from downtown
+Paris,Hotel La Lanterne & Spa By Timhotel,"5th arr., Paris",4.0,8.8,"1,292 reviews",Excellent,US$275,US$19 taxes and fees,0.9 km from downtown
+Paris,Ibis Budget Paris porte de la Chapelle - Aréna,"18th arr., Paris",2.0,7.0,"6,315 reviews",Good,US$90,US$7 taxes and fees,5 km from downtown
+Paris,Hôtel Château Frontenac,"8th arr., Paris",4.0,8.5,"1,180 reviews",Very Good,US$383,US$19 taxes and fees,3.8 km from downtown
+Paris,La Villa des Ternes,"17th arr., Paris",4.0,8.2,779 reviews,Very Good,US$131,US$19 taxes and fees,5.5 km from downtown
+Paris,Zazie Hôtel,"12th arr., Paris",2.0,8.0,488 reviews,Very Good,US$126,US$7 taxes and fees,2.6 km from downtown
+Paris,Hôtel Beauquartier Montmartre,"9th arr., Paris",3.0,8.0,"1,679 reviews",Very Good,US$97,US$13 taxes and fees,3.4 km from downtown
+Paris,Hôtel Le M,"14th arr., Paris",4.0,8.1,"1,443 reviews",Very Good,US$125,US$19 taxes and fees,2.8 km from downtown
+Paris,ibis Paris Gare De L'Est TGV,"10th arr., Paris",3.0,7.5,"1,328 reviews",Good,US$117,US$13 taxes and fees,2.2 km from downtown
+Paris,Hôtel Mazagran,"10th arr., Paris",3.0,7.4,"1,838 reviews",Good,US$92,US$13 taxes and fees,1.5 km from downtown
+Paris,Hotel Marais Grands Boulevards,"3rd arr., Paris",4.0,8.2,"1,303 reviews",Very Good,US$154,US$19 taxes and fees,1.4 km from downtown
+Paris,Hotel Aix Europe,"10th arr., Paris",,7.2,"2,544 reviews",Good,US$83,US$5 taxes and fees,2 km from downtown
+Paris,Hotel Choiseul Opera,"2nd arr., Paris",3.0,8.5,"5,090 reviews",Very Good,US$161,US$13 taxes and fees,2 km from downtown
+Paris,Hotel Ariane Montparnasse by Patrick Hayat,"14th arr., Paris",3.0,8.1,676 reviews,Very Good,US$99,US$13 taxes and fees,3.5 km from downtown
+Paris,Holiday Inn Paris Opéra - Grands Boulevards by IHG,"9th arr., Paris",4.0,8.2,"1,205 reviews",Very Good,US$160,US$19 taxes and fees,1.8 km from downtown
+Paris,Hotel Boileau,"16th arr., Paris",3.0,8.3,796 reviews,Very Good,US$106,US$13 taxes and fees,6.8 km from downtown
+Paris,Marceau Champs-Elysées,"16th arr., Paris",3.0,8.2,"1,108 reviews",Very Good,US$199,US$13 taxes and fees,4.1 km from downtown
+Paris,Maison Albar - Le Vendome,"9th arr., Paris",5.0,8.7,502 reviews,Excellent,US$311,US$26 taxes and fees,2.1 km from downtown
+Paris,Hôtel du Roussillon,"13th arr., Paris",1.0,7.6,"2,314 reviews",Good,US$83,US$6 taxes and fees,3 km from downtown
+Paris,Hotel du Pré,"9th arr., Paris",3.0,8.2,"1,606 reviews",Very Good,US$120,US$13 taxes and fees,2.3 km from downtown
+Paris,MIJE MARAIS Hostel,"4th arr., Paris",,7.6,"7,026 reviews",Good,US$144,US$13 taxes and fees,0.6 km from downtown
+Paris,Best Western Plus Opéra Batignolles,"17th arr., Paris",4.0,8.3,"1,655 reviews",Very Good,US$106,US$19 taxes and fees,4.4 km from downtown
+Paris,All Suites Appart Hôtel et Hôtel - Paris 13 - Porte d'Italie,"13th arr., Paris",3.0,8.1,"2,193 reviews",Very Good,US$101,US$13 taxes and fees,4.5 km from downtown
+Paris,Hôtel Regent's Garden - Astotel,"17th arr., Paris",4.0,9.0,903 reviews,Wonderful,US$186,US$19 taxes and fees,5.1 km from downtown
+Paris,Hotel de la Bretonnerie,"4th arr., Paris",3.0,8.5,842 reviews,Very Good,US$133,US$13 taxes and fees,350 m from downtown
+Paris,Novotel Paris Centre Bercy,"12th arr., Paris",4.0,8.6,"4,238 reviews",Excellent,US$179,US$19 taxes and fees,3 km from downtown
+Paris,Chouchou Hotel,"9th arr., Paris",4.0,8.7,"1,343 reviews",Excellent,US$199,US$19 taxes and fees,2.1 km from downtown
+Paris,Hotel Minerve,"5th arr., Paris",3.0,8.5,"3,780 reviews",Very Good,US$146,US$13 taxes and fees,1 km from downtown
+Paris,Legend Hôtel Paris,"6th arr., Paris",4.0,8.3,"1,567 reviews",Very Good,US$175,US$19 taxes and fees,2.3 km from downtown
+Paris,Hotel Villa Romantic & Spa,"13th arr., Paris",4.0,8.8,"2,665 reviews",Excellent,US$194,US$19 taxes and fees,2.5 km from downtown
+Paris,Westside Arc de Triomphe Hotel,"17th arr., Paris",4.0,8.4,"1,192 reviews",Very Good,US$123,US$19 taxes and fees,5 km from downtown
+Paris,Hotel Belleval,"8th arr., Paris",4.0,8.6,"1,035 reviews",Excellent,US$183,US$19 taxes and fees,3 km from downtown
+Paris,Citadines Trocadéro Paris,"16th arr., Paris",3.0,8.3,"1,887 reviews",Very Good,US$175,US$13 taxes and fees,4.9 km from downtown
+Paris,Holiday Inn Express Paris-Canal De La Villette by IHG,"19th arr., Paris",3.0,8.1,"5,557 reviews",Very Good,US$166,US$13 taxes and fees,4 km from downtown
+Paris,Hôtel Exquis,"11th arr., Paris",3.0,8.5,"1,333 reviews",Very Good,US$93,US$13 taxes and fees,2.2 km from downtown
+Paris,Hotel OFF Paris Seine,"13th arr., Paris",4.0,8.6,"2,360 reviews",Excellent,US$147,US$19 taxes and fees,1.9 km from downtown
+Paris,Novotel Paris Centre Tour Eiffel,"15th arr., Paris",4.0,7.6,"5,677 reviews",Good,US$217,US$19 taxes and fees,5 km from downtown
+Paris,Hotel Saint-Louis Pigalle,"9th arr., Paris",3.0,8.7,"2,240 reviews",Excellent,US$248,US$13 taxes and fees,3.1 km from downtown
+Paris,ibis budget Porte D'Orleans,"14th arr., Paris",2.0,7.5,"7,744 reviews",Good,US$105,US$7 taxes and fees,4.5 km from downtown
+Paris,Hôtel Baldi by Magna Arbor,"15th arr., Paris",3.0,8.1,"1,918 reviews",Very Good,US$120,US$13 taxes and fees,3.5 km from downtown
+Paris,Madame Drouot & Spa - Opera,"9th arr., Paris",4.0,9.3,210 reviews,Wonderful,US$225,US$19 taxes and fees,2.1 km from downtown
+Paris,Hôtel Opera Lafayette,"9th arr., Paris",3.0,7.9,"2,280 reviews",Good,US$119,US$13 taxes and fees,2.2 km from downtown
+Paris,Hotel Little Regina,"10th arr., Paris",2.0,8.2,"3,704 reviews",Very Good,US$90,US$7 taxes and fees,2.2 km from downtown
+Paris,Grand Hôtel Des Gobelins,"13th arr., Paris",3.0,8.3,"2,227 reviews",Very Good,US$120,US$13 taxes and fees,2.1 km from downtown
+Paris,Hôtel Mercedes,"17th arr., Paris",4.0,8.6,"1,227 reviews",Excellent,US$127,US$19 taxes and fees,4.7 km from downtown
+Paris,Hôtel Du Bois Champs-Elysées,"16th arr., Paris",3.0,8.5,"1,448 reviews",Very Good,US$173,US$13 taxes and fees,4.8 km from downtown
+Paris,Hôtel Bourgogne & Montana,"7th arr., Paris",4.0,8.8,473 reviews,Excellent,US$215,US$19 taxes and fees,2.5 km from downtown
+Paris,Hôtel de France Gare de Lyon Bastille,"12th arr., Paris",3.0,8.6,"4,680 reviews",Excellent,US$128,US$13 taxes and fees,1.8 km from downtown
+Paris,Hôtel Bellevue et du Chariot d'Or,"3rd arr., Paris",2.0,7.8,"4,560 reviews",Good,US$121,US$7 taxes and fees,0.9 km from downtown
+Paris,Le 123 Sébastopol - Astotel,"2nd arr., Paris",4.0,9.1,"1,594 reviews",Wonderful,US$212,US$19 taxes and fees,1.2 km from downtown
+Paris,Hotel Le Friedland,"8th arr., Paris",4.0,8.5,910 reviews,Very Good,US$182,US$19 taxes and fees,4 km from downtown
+Paris,Maison Albar - Le Diamond,"8th arr., Paris",5.0,8.5,"1,164 reviews",Very Good,US$301,US$26 taxes and fees,2.9 km from downtown
+Paris,Korner Louvre,"2nd arr., Paris",3.0,7.5,"1,454 reviews",Good,US$127,US$13 taxes and fees,1.8 km from downtown
+Paris,Le Village Montmartre by Hiphophostels,"18th arr., Paris",,7.9,"3,625 reviews",Good,US$108,US$6 taxes and fees,3.1 km from downtown
+Paris,M Social Hotel Paris Opera,"9th arr., Paris",4.0,8.3,"1,534 reviews",Very Good,US$228,US$19 taxes and fees,2 km from downtown
+Paris,Hôtel Mayflower Opera,"8th arr., Paris",4.0,8.3,"1,048 reviews",Very Good,US$197,US$19 taxes and fees,3.4 km from downtown
+Paris,ibis Paris Gare du Nord TGV,"10th arr., Paris",3.0,7.6,"2,051 reviews",Good,US$96,US$13 taxes and fees,2.5 km from downtown
+Paris,Hotel Park Lane Paris,"8th arr., Paris",4.0,8.2,860 reviews,Very Good,US$153,US$19 taxes and fees,3.1 km from downtown
+Paris,Arioso,"8th arr., Paris",4.0,8.9,"1,716 reviews",Excellent,US$181,US$19 taxes and fees,3.2 km from downtown
+Paris,Grand Hotel Francais,"11th arr., Paris",3.0,8.7,883 reviews,Excellent,US$120,US$13 taxes and fees,2.9 km from downtown
+Paris,Hotel Monsieur & Spa,"8th arr., Paris",4.0,8.5,"1,043 reviews",Very Good,US$184,US$19 taxes and fees,2.9 km from downtown
+Paris,lyf Gambetta Paris,"20th arr., Paris",4.0,8.2,256 reviews,Very Good,US$126,US$19 taxes and fees,3.9 km from downtown
+Paris,Libertel Canal Saint Martin,"19th arr., Paris",3.0,8.1,"1,800 reviews",Very Good,US$103,US$13 taxes and fees,3.2 km from downtown
+Paris,citizenM Paris Gare de Lyon,"12th arr., Paris",4.0,8.3,"9,935 reviews",Very Good,US$135,US$19 taxes and fees,2.1 km from downtown
+Paris,Hotel de l'Aqueduc,"10th arr., Paris",3.0,7.5,"4,006 reviews",Good,US$110,US$13 taxes and fees,2.9 km from downtown
+Paris,Crowne Plaza Paris République by IHG,"11th arr., Paris",4.0,8.1,"1,258 reviews",Very Good,US$202,US$19 taxes and fees,1.6 km from downtown
+Paris,Hôtel Le Marianne,"8th arr., Paris",4.0,9.0,510 reviews,Wonderful,US$313,US$19 taxes and fees,3.7 km from downtown
+Paris,Hotel Eiffel Capitol,"15th arr., Paris",3.0,8.1,"1,881 reviews",Very Good,US$150,US$13 taxes and fees,4.4 km from downtown
+Paris,Le Monsieur By Sweett,"9th arr., Paris",4.0,7.9,464 reviews,Good,US$183,US$19 taxes and fees,1.9 km from downtown
+Paris,XO Hotel Paris,"17th arr., Paris",4.0,8.9,"1,178 reviews",Excellent,US$135,US$19 taxes and fees,4.8 km from downtown
+Paris,Le Nest by Sweett,"17th arr., Paris",4.0,8.6,"1,381 reviews",Excellent,US$154,US$19 taxes and fees,3.5 km from downtown
+Paris,Relais du Pré,"9th arr., Paris",3.0,8.0,"1,230 reviews",Very Good,US$134,US$13 taxes and fees,2.4 km from downtown
+Paris,AMHotel Italie,"13th arr., Paris",2.0,8.4,683 reviews,Very Good,US$123,US$7 taxes and fees,3.6 km from downtown
+Paris,Hôtel Ambassadeur,"17th arr., Paris",3.0,7.2,"3,194 reviews",Good,US$86,US$13 taxes and fees,4.3 km from downtown
+Paris,Leonardo Boutique Hotel Paris Opera,"9th arr., Paris",4.0,8.5,"3,016 reviews",Very Good,US$157,US$19 taxes and fees,1.8 km from downtown
+Paris,Hôtel De La Paix,"15th arr., Paris",3.0,8.5,"2,444 reviews",Very Good,US$123,US$13 taxes and fees,5 km from downtown
+Paris,Hôtel Diva Opera,"9th arr., Paris",4.0,8.0,"1,716 reviews",Very Good,US$142,US$19 taxes and fees,1.9 km from downtown
+Paris,Logis hôtel Jardin de Villiers,"17th arr., Paris",3.0,8.3,647 reviews,Very Good,US$113,US$13 taxes and fees,4 km from downtown
+Paris,ibis styles Paris Montmartre Batignolles,"18th arr., Paris",3.0,8.0,"1,470 reviews",Very Good,US$107,US$13 taxes and fees,3.5 km from downtown
+Paris,ibis Styles Paris Nation Porte De Montreuil,"20th arr., Paris",3.0,7.9,"2,360 reviews",Good,US$100,US$13 taxes and fees,4.3 km from downtown
+Paris,Eiffel Petit Louvre,"15th arr., Paris",3.0,8.0,"2,421 reviews",Very Good,US$139,US$13 taxes and fees,4.4 km from downtown
+Paris,Garden-Elysée,"16th arr., Paris",4.0,8.6,794 reviews,Excellent,US$245,US$19 taxes and fees,4.8 km from downtown
+Paris,Hotel George Sand Opéra Paris,"9th arr., Paris",3.0,8.5,"1,191 reviews",Very Good,US$195,US$13 taxes and fees,2.5 km from downtown
+Paris,Le Robinet d'Or Paris Canal Saint Martin,"10th arr., Paris",3.0,9.2,"1,384 reviews",Wonderful,US$184,US$13 taxes and fees,2.6 km from downtown
+Paris,Hotel CIS Paris Maurice Ravel,"12th arr., Paris",2.0,7.5,"3,571 reviews",Good,US$92,US$6 taxes and fees,4.7 km from downtown
+Paris,Maison Orphée,"8th arr., Paris",4.0,8.2,882 reviews,Very Good,US$186,US$19 taxes and fees,2.5 km from downtown
+Paris,Le Jardin de Verre by Locke,"5th arr., Paris",4.0,8.7,284 reviews,Excellent,US$161,US$19 taxes and fees,1.5 km from downtown
+Paris,Hotel La Villa Saint Germain Des Prés,"6th arr., Paris",5.0,9.5,289 reviews,Exceptional,US$422,US$26 taxes and fees,1.3 km from downtown
+Paris,Korner Saint Marcel,"13th arr., Paris",3.0,8.1,"2,453 reviews",Very Good,US$100,US$13 taxes and fees,2.1 km from downtown
+Paris,Austin's Arts Et Metiers Hotel,"3rd arr., Paris",3.0,8.3,"2,638 reviews",Very Good,US$159,US$13 taxes and fees,1.1 km from downtown
+Paris,Hôtel des Métallos,"11th arr., Paris",3.0,7.9,"1,043 reviews",Good,US$113,US$13 taxes and fees,1.7 km from downtown
+Paris,Résidence Internationale De Paris,"20th arr., Paris",,7.6,"6,307 reviews",Good,US$91,US$6 taxes and fees,4.4 km from downtown
+Paris,Excelsior Opera,"9th arr., Paris",3.0,8.1,819 reviews,Very Good,US$180,US$13 taxes and fees,2.2 km from downtown
+Paris,Bob Hotel,"14th arr., Paris",4.0,8.5,"1,381 reviews",Very Good,US$112,US$19 taxes and fees,3.5 km from downtown
+Paris,Hotel Rivoli,"4th arr., Paris",,7.9,"2,401 reviews",Good,US$123,US$18 taxes and fees,250 m from downtown
+Paris,Hotel de Fleurie - Saint-Germain-des-Pres,"6th arr., Paris",3.0,8.9,"1,167 reviews",Excellent,US$202,US$13 taxes and fees,1.1 km from downtown
+Paris,Hôtel Jeanne d'Arc Le Marais,"4th arr., Paris",3.0,8.3,762 reviews,Very Good,US$168,US$13 taxes and fees,0.9 km from downtown
+Paris,Hôtel Zélie,"17th arr., Paris",3.0,8.4,111 reviews,Very Good,US$175,US$13 taxes and fees,4.7 km from downtown
+Paris,Hotel Le petit Paris,"5th arr., Paris",4.0,8.4,458 reviews,Very Good,US$158,US$19 taxes and fees,1.4 km from downtown
+Paris,Yuna Porte-Maillot - ApartHotel,Paris,4.0,9.4,"1,452 reviews",Wonderful,US$176,Includes taxes and fees,5.8 km from downtown
+Paris,Hôtel Beaubourg,"4th arr., Paris",3.0,8.2,556 reviews,Very Good,US$160,US$13 taxes and fees,400 m from downtown
+Paris,Hôtel Botaniste,"16th arr., Paris",4.0,8.6,"1,030 reviews",Excellent,US$132,US$19 taxes and fees,6.5 km from downtown
+Paris,Hotel CIS Paris Kellermann,"13th arr., Paris",,7.4,"7,078 reviews",Good,US$98,US$6 taxes and fees,4.1 km from downtown
+Paris,Hôtel Eugénie,"6th arr., Paris",3.0,8.0,"2,048 reviews",Very Good,US$215,US$13 taxes and fees,0.8 km from downtown
+Paris,Hôtel Kleber Paris & Spa,"16th arr., Paris",,8.7,103 reviews,Excellent,US$262,US$36 taxes and fees,4.5 km from downtown
+Paris,Libertel Austerlitz Jardin des Plantes,"5th arr., Paris",3.0,8.0,"2,312 reviews",Very Good,US$113,US$13 taxes and fees,1.8 km from downtown
+Paris,Hôtel le 209 Paris Bercy,"12th arr., Paris",4.0,8.3,"3,200 reviews",Very Good,US$114,US$19 taxes and fees,3.4 km from downtown
+Paris,Maison de Lignières - Guest House - Paris quartier Champs-Elysées,"16th arr., Paris",,7.9,534 reviews,Good,US$157,US$6 taxes and fees,4.3 km from downtown
+Paris,Rose Bourbon,"15th arr., Paris",3.0,8.4,"1,260 reviews",Very Good,US$192,US$13 taxes and fees,4.8 km from downtown
+Paris,Garden Saint Martin,"10th arr., Paris",2.0,7.9,"2,491 reviews",Good,US$109,US$7 taxes and fees,1.8 km from downtown
+Paris,Hôtel Elysées Régencia,"16th arr., Paris",4.0,8.7,"1,681 reviews",Excellent,US$346,US$19 taxes and fees,4.1 km from downtown
+Paris,Hotel France Albion,"9th arr., Paris",2.0,8.6,"1,499 reviews",Excellent,US$116,US$7 taxes and fees,2.5 km from downtown
+Paris,Hôtel Tourisme Avenue,"15th arr., Paris",4.0,8.9,"1,142 reviews",Excellent,US$206,US$19 taxes and fees,4 km from downtown
+Paris,Best Western Nouvel Orléans Montparnasse,"14th arr., Paris",4.0,8.0,"1,894 reviews",Very Good,US$136,US$19 taxes and fees,3.3 km from downtown
+Paris,Montmartre Paris Suite,"18th arr., Paris",4.0,9.2,14 reviews,Wonderful,US$309,US$19 taxes and fees,3.9 km from downtown
+Paris,Le Petit Cosy Hôtel,"12th arr., Paris",3.0,8.4,"1,376 reviews",Very Good,US$103,US$13 taxes and fees,4 km from downtown
+Paris,Hôtel Belloy Saint Germain,"6th arr., Paris",4.0,7.9,914 reviews,Good,US$171,US$19 taxes and fees,1 km from downtown
+Paris,Hôtel Pastel Paris,"16th arr., Paris",3.0,8.3,636 reviews,Very Good,US$173,US$13 taxes and fees,4.7 km from downtown
+Paris,PLEY Hotel,"8th arr., Paris",4.0,8.4,"1,228 reviews",Very Good,US$210,US$19 taxes and fees,4.1 km from downtown
+Paris,ibis Styles Paris Nation Cours de Vincennes,"12th arr., Paris",3.0,8.1,618 reviews,Very Good,US$118,US$13 taxes and fees,4.3 km from downtown
+Paris,OKKO Hotels Paris Gare de l'Est,"10th arr., Paris",4.0,8.4,"3,641 reviews",Very Good,US$153,US$19 taxes and fees,2.4 km from downtown
+Paris,Le Méridien Paris Arc De Triomphe,"17th arr., Paris",4.0,7.6,"1,257 reviews",Good,US$214,US$19 taxes and fees,5.5 km from downtown
+Paris,Hôtel Mercure Paris Centre Gare Montparnasse,"14th arr., Paris",4.0,8.1,"1,882 reviews",Very Good,US$182,US$19 taxes and fees,2.7 km from downtown
+Paris,Maison Malesherbes,"8th arr., Paris",4.0,8.7,707 reviews,Excellent,US$151,US$19 taxes and fees,3.2 km from downtown
+Paris,Hotel Luxembourg Parc,"6th arr., Paris",4.0,9.0,532 reviews,Wonderful,US$311,US$19 taxes and fees,1.5 km from downtown
+Paris,Eiffel Kennedy,"16th arr., Paris",3.0,8.0,"1,423 reviews",Very Good,US$139,US$13 taxes and fees,5.5 km from downtown
+Paris,Paris j'Adore Hotel & Spa,"17th arr., Paris",5.0,9.0,"1,312 reviews",Wonderful,US$381,US$26 taxes and fees,3.7 km from downtown
+Paris,Le Madame By Sweett,"9th arr., Paris",4.0,7.8,544 reviews,Good,US$189,US$19 taxes and fees,2 km from downtown
+Paris,Idéal Hôtel Design,"14th arr., Paris",3.0,8.4,73 reviews,Very Good,US$86,US$13 taxes and fees,4.1 km from downtown
+Paris,NH Paris Opéra Faubourg,"9th arr., Paris",4.0,7.8,"1,583 reviews",Good,US$156,US$19 taxes and fees,2.2 km from downtown
+Paris,Ibis Styles Paris Massena Olympiades,"13th arr., Paris",3.0,7.9,"1,951 reviews",Good,US$132,US$13 taxes and fees,4 km from downtown
+Paris,Padam Hôtel,"16th arr., Paris",4.0,9.2,692 reviews,Wonderful,US$281,US$19 taxes and fees,4.1 km from downtown
+Paris,Le Pergolèse Paris Champs Elysées,"16th arr., Paris",4.0,8.3,796 reviews,Very Good,US$180,US$19 taxes and fees,5.2 km from downtown
+Paris,La Demeure Montaigne,"8th arr., Paris",5.0,9.1,"1,481 reviews",Wonderful,US$508,US$26 taxes and fees,3.7 km from downtown
+Paris,Midnight Hotel Paris,"10th arr., Paris",3.0,8.1,"1,413 reviews",Very Good,US$113,US$13 taxes and fees,2.3 km from downtown
+Paris,Waldorf Montparnasse,"14th arr., Paris",3.0,8.0,"1,989 reviews",Very Good,US$124,US$13 taxes and fees,2.6 km from downtown
+Paris,Hôtel 85 Saint Honore,"1st arr., Paris",3.0,7.8,"1,014 reviews",Good,US$177,US$13 taxes and fees,0.8 km from downtown
+Paris,Hôtel des Ecrivains,"13th arr., Paris",3.0,8.4,"2,319 reviews",Very Good,US$96,US$13 taxes and fees,2.6 km from downtown
+Paris,Mercure Paris Alesia,"14th arr., Paris",4.0,8.1,"1,894 reviews",Very Good,US$120,US$19 taxes and fees,4.2 km from downtown
+Paris,Magda Champs Elysées,"17th arr., Paris",3.0,8.5,"1,824 reviews",Very Good,US$167,US$13 taxes and fees,4.6 km from downtown
+Paris,Secret de Paris - Hotel & Spa,"9th arr., Paris",4.0,8.6,"1,199 reviews",Excellent,US$200,US$19 taxes and fees,3.2 km from downtown
+Paris,Peace & Love Hostel,"10th arr., Paris",,5.9,"3,348 reviews",Review score,US$80,US$6 taxes and fees,3.2 km from downtown
+Paris,Hôtel Galileo Champs Elysées,"8th arr., Paris",4.0,8.6,"1,246 reviews",Excellent,US$305,US$19 taxes and fees,4.2 km from downtown
+Paris,Hotel de L'Union,"20th arr., Paris",,7.5,"2,617 reviews",Good,US$75,US$6 taxes and fees,4 km from downtown
+Paris,Huni Hôtel,"20th arr., Paris",3.0,7.1,"1,899 reviews",Good,US$82,US$13 taxes and fees,3.3 km from downtown
+Paris,Hotel Imperial Paris,"9th arr., Paris",3.0,8.2,"1,832 reviews",Very Good,US$149,US$13 taxes and fees,2.3 km from downtown
+Paris,Citadines Montparnasse Paris,"14th arr., Paris",3.0,8.2,"2,171 reviews",Very Good,US$123,US$13 taxes and fees,2.9 km from downtown
+Paris,OKKO Hotels Paris Rosa Parks,"19th arr., Paris",4.0,8.4,"1,683 reviews",Very Good,US$119,US$19 taxes and fees,4.7 km from downtown
+Paris,9Hotel Republique,"10th arr., Paris",4.0,8.8,906 reviews,Excellent,US$145,US$19 taxes and fees,1.7 km from downtown
+Paris,City Inn Paris,"19th arr., Paris",,6.6,"1,789 reviews",Review score,US$92,US$6 taxes and fees,4.2 km from downtown
+Paris,Hôtel Fabric,"11th arr., Paris",4.0,9.2,"1,063 reviews",Wonderful,US$269,US$19 taxes and fees,1.7 km from downtown
+Paris,Le 123 Elysees - Astotel,"8th arr., Paris",4.0,8.9,925 reviews,Excellent,US$212,US$19 taxes and fees,3.6 km from downtown
+Paris,UCPA SPORT STATION HOSTEL PARIS,"19th arr., Paris",,7.9,"7,878 reviews",Good,US$132,US$6 taxes and fees,4.6 km from downtown
+Paris,Hôtel Beauregard,"15th arr., Paris",4.0,8.4,678 reviews,Very Good,US$136,US$19 taxes and fees,4.2 km from downtown
+Paris,UNE AUTRE CHAMBRE,"3rd arr., Paris",4.0,9.3,174 reviews,Wonderful,US$341,US$19 taxes and fees,1 km from downtown
+Paris,Relais Hôtel du Vieux Paris,"6th arr., Paris",4.0,9.2,"1,684 reviews",Wonderful,US$245,US$19 taxes and fees,0.7 km from downtown
+Paris,Maison Nabis by HappyCulture,"9th arr., Paris",4.0,8.6,"1,206 reviews",Excellent,US$149,US$19 taxes and fees,3.2 km from downtown
+Paris,Hôtel Crayon,"1st arr., Paris",3.0,8.2,553 reviews,Very Good,US$131,US$13 taxes and fees,1.1 km from downtown
+Paris,Jardins Eiffel,"7th arr., Paris",3.0,8.5,"3,670 reviews",Very Good,US$253,US$13 taxes and fees,3.2 km from downtown
+Paris,Hotel Auguste,"15th arr., Paris",3.0,7.6,"1,690 reviews",Good,US$104,US$13 taxes and fees,4.6 km from downtown
+Paris,Hotel Des Deux Continents,"6th arr., Paris",3.0,8.4,"1,901 reviews",Very Good,US$163,US$13 taxes and fees,1.3 km from downtown
+Paris,Chateaudun Opéra,"9th arr., Paris",3.0,8.2,"1,107 reviews",Very Good,US$114,US$13 taxes and fees,2.4 km from downtown
+Paris,Hôtel Bedford,"8th arr., Paris",4.0,8.4,"3,079 reviews",Very Good,US$228,US$19 taxes and fees,2.7 km from downtown
+Paris,Paris Rooms & Dreams Hotel,"18th arr., Paris",3.0,7.4,"1,574 reviews",Good,US$78,US$13 taxes and fees,3.6 km from downtown
+Paris,Hôtel du Quai de Seine,"19th arr., Paris",2.0,7.9,"2,438 reviews",Good,US$86,US$7 taxes and fees,3.8 km from downtown
+Paris,Hotel Terre Neuve,"20th arr., Paris",3.0,8.2,533 reviews,Very Good,US$103,US$13 taxes and fees,3.4 km from downtown
+Paris,Saphir Grenelle,"15th arr., Paris",3.0,7.4,"1,753 reviews",Good,US$116,US$13 taxes and fees,4.1 km from downtown
+Paris,Timhotel Paris du Gare du Nord,"10th arr., Paris",3.0,7.7,763 reviews,Good,US$134,US$13 taxes and fees,2.6 km from downtown
+Paris,ibis Styles Paris Montmartre Nord,"18th arr., Paris",3.0,7.7,769 reviews,Good,US$118,US$13 taxes and fees,4.4 km from downtown
+Paris,Hotel Pilime,"9th arr., Paris",3.0,8.6,"2,076 reviews",Excellent,US$119,US$13 taxes and fees,3.4 km from downtown
+Paris,Hotel Flanelles Paris,"10th arr., Paris",4.0,8.3,"1,383 reviews",Very Good,US$142,US$19 taxes and fees,2.6 km from downtown
+Paris,Hôtel Raspail Montparnasse,"14th arr., Paris",4.0,8.7,"1,510 reviews",Excellent,US$165,US$19 taxes and fees,2.3 km from downtown
+Paris,District Nation,"11th arr., Paris",2.0,8.5,"1,619 reviews",Very Good,US$91,US$7 taxes and fees,3.1 km from downtown
+Paris,Hôtel WYLD Saint Germain,"5th arr., Paris",3.0,8.4,"2,095 reviews",Very Good,US$121,US$13 taxes and fees,0.9 km from downtown
+Paris,Kyriad Paris 18 - Porte de Clignancourt - Montmartre,"18th arr., Paris",3.0,8.3,"5,258 reviews",Very Good,US$103,US$13 taxes and fees,4.5 km from downtown
+Paris,Timhotel Odessa Montparnasse,"14th arr., Paris",3.0,8.0,"2,211 reviews",Very Good,US$130,US$13 taxes and fees,2.5 km from downtown
+Paris,ibis Paris La Villette Cité des Sciences 19ème,"19th arr., Paris",3.0,7.1,"3,605 reviews",Good,US$90,US$13 taxes and fees,4.6 km from downtown
+Paris,Hotel Trianon Rive Gauche,"6th arr., Paris",4.0,8.1,"4,367 reviews",Very Good,US$256,US$19 taxes and fees,1.2 km from downtown
+Paris,Kyriad Paris 10 - Canal Saint Martin - République,"10th arr., Paris",3.0,7.7,865 reviews,Good,US$103,US$13 taxes and fees,1.9 km from downtown
+Paris,Hôtel Pont Royal Paris,"7th arr., Paris",5.0,8.4,814 reviews,Very Good,US$376,US$26 taxes and fees,1.8 km from downtown
+Paris,French Theory,"5th arr., Paris",3.0,8.5,"2,786 reviews",Very Good,US$161,US$13 taxes and fees,1.2 km from downtown
+Paris,Mercure Paris 15 Porte de Versailles,"15th arr., Paris",4.0,8.1,437 reviews,Very Good,US$124,US$19 taxes and fees,4.9 km from downtown
+Paris,Elysée Montmartre Hotel,"18th arr., Paris",4.0,9.2,170 reviews,Wonderful,US$205,US$19 taxes and fees,3 km from downtown
+Paris,Maison Albar- Le Champs-Elysées,"8th arr., Paris",5.0,8.3,552 reviews,Very Good,US$249,US$27 taxes and fees,4.4 km from downtown
+Paris,9Hotel Bastille-Lyon,"12th arr., Paris",3.0,8.2,"1,947 reviews",Very Good,US$124,US$13 taxes and fees,1.8 km from downtown
+Paris,ibis Paris Ornano Montmartre Nord 18ème,"18th arr., Paris",3.0,7.5,"1,474 reviews",Good,US$95,US$13 taxes and fees,4.5 km from downtown
+Paris,Nord Est Hotel,"10th arr., Paris",3.0,7.7,"1,691 reviews",Good,US$172,US$13 taxes and fees,2.3 km from downtown
+Paris,Hôtel Tilde,"19th arr., Paris",3.0,7.9,"3,381 reviews",Good,US$93,US$13 taxes and fees,3.7 km from downtown
+Paris,Best Western Hotel Le Montparnasse,"6th arr., Paris",3.0,8.1,708 reviews,Very Good,US$141,US$13 taxes and fees,2.6 km from downtown
+Paris,Passy Eiffel,"16th arr., Paris",3.0,8.5,"1,259 reviews",Very Good,US$211,US$13 taxes and fees,5 km from downtown
+Paris,Hôtel Aston Paris,"9th arr., Paris",3.0,7.7,"2,397 reviews",Good,US$128,US$13 taxes and fees,1.8 km from downtown
+Paris,Hôtel Le Daum,"12th arr., Paris",3.0,8.3,"2,387 reviews",Very Good,US$157,US$13 taxes and fees,4.1 km from downtown
+Paris,La Villa Royale,"9th arr., Paris",4.0,8.2,"1,516 reviews",Very Good,US$165,US$19 taxes and fees,3 km from downtown
+Paris,Adagio Paris 19ème Cité de la Musique,"19th arr., Paris",4.0,7.7,"1,785 reviews",Good,US$83,US$19 taxes and fees,4.6 km from downtown
+Paris,Timhotel Le Louvre,"1st arr., Paris",3.0,7.7,"1,194 reviews",Good,US$171,US$13 taxes and fees,1.1 km from downtown
+Paris,Hôtel Apollo Opéra,"9th arr., Paris",3.0,7.6,"1,296 reviews",Good,US$92,US$13 taxes and fees,3.2 km from downtown
+Paris,Esteem Tour Eiffel,"15th arr., Paris",4.0,9.1,947 reviews,Wonderful,US$204,US$19 taxes and fees,4.8 km from downtown
+Paris,Citadines Saint-Germain-des-Prés Paris,"6th arr., Paris",4.0,8.1,"3,644 reviews",Very Good,US$251,US$19 taxes and fees,0.8 km from downtown
+Paris,Hôtel de Joséphine BONAPARTE,"4th arr., Paris",4.0,9.0,342 reviews,Wonderful,US$320,US$19 taxes and fees,0.8 km from downtown
+Paris,"ELSA, Hôtel Paris","17th arr., Paris",4.0,8.8,"1,969 reviews",Excellent,US$186,US$19 taxes and fees,4.9 km from downtown
+Paris,Résidence du Pré,"9th arr., Paris",3.0,8.3,"2,584 reviews",Very Good,US$133,US$13 taxes and fees,2.4 km from downtown
+Paris,Hipotel Paris Belgrand Mairie du 20ème,"20th arr., Paris",3.0,7.7,"1,634 reviews",Good,US$80,US$13 taxes and fees,4.1 km from downtown
+Paris,Le Meurice – Dorchester Collection,"1st arr., Paris",5.0,9.4,229 reviews,Wonderful,"US$1,959",US$36 taxes and fees,2 km from downtown
+Paris,Le Mireille,"17th arr., Paris",3.0,8.3,"1,714 reviews",Very Good,US$89,US$13 taxes and fees,4.3 km from downtown
+Paris,Best Western Ronceray Opéra,"9th arr., Paris",3.0,7.7,"1,114 reviews",Good,US$133,US$13 taxes and fees,1.8 km from downtown
+Paris,Libertel Montmartre Opéra,"9th arr., Paris",3.0,8.2,"1,487 reviews",Very Good,US$106,US$13 taxes and fees,3.1 km from downtown
+Paris,Hotel 10 Opéra by HappyCulture,"9th arr., Paris",3.0,8.2,"1,613 reviews",Very Good,US$157,US$13 taxes and fees,2.1 km from downtown
+Paris,Hôtel Le Marquis by Inwood Hotels,"15th arr., Paris",4.0,8.9,899 reviews,Excellent,US$196,US$19 taxes and fees,4 km from downtown
+Paris,Doisy Etoile - Orso Hotels,"17th arr., Paris",4.0,8.2,786 reviews,Very Good,US$145,US$19 taxes and fees,5 km from downtown
+Paris,Hôtel du Continent,"1st arr., Paris",3.0,8.4,973 reviews,Very Good,US$206,US$13 taxes and fees,2.1 km from downtown
+Paris,MEININGER Hotel Paris Porte de Vincennes,"12th arr., Paris",,8.1,"7,701 reviews",Very Good,US$117,US$7 taxes and fees,4.7 km from downtown
+Paris,Palym,"12th arr., Paris",3.0,8.3,"4,243 reviews",Very Good,US$121,US$13 taxes and fees,2 km from downtown
+Paris,Hôtel Le Colisée,"8th arr., Paris",3.0,8.3,"1,213 reviews",Very Good,US$192,US$13 taxes and fees,3.6 km from downtown
+Paris,Mary's Hotel République,"11th arr., Paris",2.0,8.2,"4,769 reviews",Very Good,US$106,US$7 taxes and fees,1.5 km from downtown
+Paris,Longchamp Elysées,"16th arr., Paris",3.0,8.2,746 reviews,Very Good,US$202,US$13 taxes and fees,4.9 km from downtown
+Paris,Handsome Hotel,"1st arr., Paris",3.0,8.2,"1,023 reviews",Very Good,US$163,US$13 taxes and fees,0.6 km from downtown
+Paris,Hotel Jenner,"13th arr., Paris",3.0,7.9,"1,155 reviews",Good,US$114,US$13 taxes and fees,2.6 km from downtown
+Paris,Grand Hotel Lafayette,"9th arr., Paris",4.0,8.2,"1,625 reviews",Very Good,US$179,US$19 taxes and fees,2.2 km from downtown
+Paris,Villa Panthéon,"5th arr., Paris",4.0,7.9,884 reviews,Good,US$185,US$19 taxes and fees,0.9 km from downtown
+Paris,Hotel Nation Montmartre,"18th arr., Paris",3.0,7.2,"1,749 reviews",Good,US$111,US$13 taxes and fees,3.1 km from downtown
+Paris,Le Petit Oberkampf Hotel & Spa,"11th arr., Paris",4.0,9.0,811 reviews,Wonderful,US$260,US$19 taxes and fees,1.4 km from downtown
+Paris,Hôtel Cordelia Opéra-Madeleine,"8th arr., Paris",3.0,8.6,"1,293 reviews",Excellent,US$156,US$13 taxes and fees,2.6 km from downtown
+Paris,Hôtel Alane,"10th arr., Paris",3.0,7.6,"1,367 reviews",Good,US$98,US$13 taxes and fees,2.1 km from downtown
+Paris,Bradford Elysées - Astotel,"8th arr., Paris",4.0,8.9,"1,114 reviews",Excellent,US$279,US$19 taxes and fees,3.6 km from downtown
+Paris,9Hotel Opera,"9th arr., Paris",3.0,8.1,650 reviews,Very Good,US$135,US$13 taxes and fees,2.2 km from downtown
+Paris,Alberte Hôtel,"7th arr., Paris",4.0,9.0,851 reviews,Wonderful,US$270,US$19 taxes and fees,3.4 km from downtown
+Paris,Hôtel Riesner,"12th arr., Paris",4.0,8.9,"1,964 reviews",Excellent,US$172,US$19 taxes and fees,1.8 km from downtown
+Paris,Hôtel Hor Europe,"10th arr., Paris",4.0,8.7,"3,994 reviews",Excellent,US$166,US$19 taxes and fees,2.6 km from downtown
+Paris,Hôtel Charing Cross,"8th arr., Paris",3.0,8.1,"2,644 reviews",Very Good,US$135,US$13 taxes and fees,2.9 km from downtown
+Paris,Hôtel Madeleine Plaza,"8th arr., Paris",4.0,8.1,824 reviews,Very Good,US$219,US$19 taxes and fees,2.5 km from downtown
+Paris,Hôtel Du Brésil,"5th arr., Paris",2.0,7.2,913 reviews,Good,US$114,US$7 taxes and fees,1.4 km from downtown
+Paris,Hôtel Sophie Germain,"14th arr., Paris",3.0,8.3,"1,330 reviews",Very Good,US$113,US$13 taxes and fees,3.2 km from downtown
+Paris,ibis budget Paris Porte De Montmartre,"18th arr., Paris",2.0,6.3,"17,728 reviews",Review score,US$62,US$7 taxes and fees,5.1 km from downtown
+Paris,voco Paris Montparnasse by IHG,"14th arr., Paris",4.0,8.3,"2,682 reviews",Very Good,US$166,US$19 taxes and fees,2.9 km from downtown
+Paris,Le Regent Montmartre by Hiphophostels,"9th arr., Paris",,7.5,"6,833 reviews",Good,US$126,US$6 taxes and fees,2.9 km from downtown
+Paris,Hôtel de l'Exposition - République,"10th arr., Paris",3.0,6.8,773 reviews,Review score,US$92,US$13 taxes and fees,1.6 km from downtown
+Paris,Hotel Phenix Paris,"17th arr., Paris",2.0,7.5,"1,249 reviews",Good,US$127,US$7 taxes and fees,4.7 km from downtown
+Paris,Millésime Hôtel,"6th arr., Paris",4.0,9.1,787 reviews,Wonderful,US$334,US$19 taxes and fees,1.2 km from downtown
+Paris,Timhotel Tour Eiffel,"15th arr., Paris",3.0,7.5,"1,122 reviews",Good,US$124,US$13 taxes and fees,4.4 km from downtown
+Paris,Best Western Bretagne Montparnasse,"14th arr., Paris",4.0,8.3,"1,084 reviews",Very Good,US$109,US$19 taxes and fees,3.2 km from downtown
+Paris,Hotel Opéra Richepanse,"1st arr., Paris",4.0,8.8,744 reviews,Excellent,US$362,US$19 taxes and fees,2.3 km from downtown
+Paris,Hôtel Flor Rivoli,"1st arr., Paris",2.0,7.5,"2,936 reviews",Good,US$151,US$7 taxes and fees,0.5 km from downtown
+Paris,Hôtel Odessa Montparnasse,"14th arr., Paris",2.0,8.4,754 reviews,Very Good,US$138,US$7 taxes and fees,2.6 km from downtown
+Paris,Mode Paris Aparthotel,"16th arr., Paris",4.0,9.1,758 reviews,Wonderful,US$344,US$19 taxes and fees,5 km from downtown
+Paris,Hotel Opéra Opal,"8th arr., Paris",4.0,8.1,"1,018 reviews",Very Good,US$165,US$19 taxes and fees,2.5 km from downtown
+Paris,Hôtel Mansart - Esprit de France,"1st arr., Paris",4.0,9.2,913 reviews,Wonderful,US$303,US$19 taxes and fees,2.1 km from downtown
+Paris,Appart'City Collection Paris Grande Bibliothèque,"13th arr., Paris",4.0,8.1,"1,514 reviews",Very Good,US$158,US$19 taxes and fees,3.8 km from downtown
+Paris,Kube Hôtel Paris,"18th arr., Paris",4.0,7.9,"1,479 reviews",Good,US$151,US$19 taxes and fees,3.4 km from downtown
+Paris,Hôtel Noucha,"16th arr., Paris",4.0,9.0,90 reviews,Wonderful,US$176,US$19 taxes and fees,6 km from downtown
+Paris,Hôtel Des Mines,"5th arr., Paris",3.0,8.2,"1,196 reviews",Very Good,US$219,US$13 taxes and fees,1.8 km from downtown
+Paris,Régence Etoile,"17th arr., Paris",4.0,8.7,898 reviews,Excellent,US$237,US$19 taxes and fees,4.8 km from downtown
+Paris,Timhotel Paris Gare de Lyon,"12th arr., Paris",3.0,7.7,"1,874 reviews",Good,US$119,US$13 taxes and fees,1.8 km from downtown
+Paris,Hôtel d'Orsay - Esprit de France,"7th arr., Paris",4.0,9.2,"1,006 reviews",Wonderful,US$253,US$19 taxes and fees,2.1 km from downtown
+Paris,Arc Elysées,"8th arr., Paris",3.0,8.8,370 reviews,Excellent,US$203,US$13 taxes and fees,3.9 km from downtown
+Paris,Hotel Aulivia Opéra,"10th arr., Paris",4.0,8.1,"1,105 reviews",Very Good,US$113,US$19 taxes and fees,1.8 km from downtown
+Paris,Grand Hotel du Calvados - Opera,"9th arr., Paris",3.0,6.6,"1,296 reviews",Review score,US$108,US$13 taxes and fees,2.9 km from downtown
+Paris,Hotel Vacances Bleues Villa Modigliani,"14th arr., Paris",4.0,8.6,"3,610 reviews",Excellent,US$150,US$19 taxes and fees,2.4 km from downtown
+Paris,Le Quartier Bercy-Square,"12th arr., Paris",3.0,8.5,"3,336 reviews",Very Good,US$112,US$13 taxes and fees,3.6 km from downtown
+Paris,Maison ELLE Paris,"17th arr., Paris",4.0,8.7,691 reviews,Excellent,US$195,US$19 taxes and fees,4.6 km from downtown
+Paris,The Peninsula Paris,"16th arr., Paris",5.0,9.4,376 reviews,Wonderful,"US$2,304",US$36 taxes and fees,4.5 km from downtown
+Paris,Hotel des Bains,"14th arr., Paris",2.0,7.4,"2,237 reviews",Good,US$118,US$7 taxes and fees,2.5 km from downtown
+Paris,Hôtel Lancaster Paris Champs-Elysées,"8th arr., Paris",5.0,8.8,606 reviews,Excellent,US$614,US$26 taxes and fees,3.9 km from downtown
+Paris,Hôtel Mathis Elysées,"8th arr., Paris",4.0,8.7,"1,220 reviews",Excellent,US$207,US$19 taxes and fees,3.3 km from downtown
+Paris,Hôtel Napoleon Paris,"8th arr., Paris",5.0,8.8,549 reviews,Excellent,US$435,US$26 taxes and fees,4.4 km from downtown
+Paris,Hôtel d'Argenson,"8th arr., Paris",,8.2,"2,057 reviews",Very Good,US$175,US$7 taxes and fees,3.3 km from downtown
+Paris,Hôtel Elixir,"1st arr., Paris",3.0,7.8,806 reviews,Good,US$180,US$13 taxes and fees,400 m from downtown
+Paris,Hotel Le Notre Dame Saint Michel,"5th arr., Paris",3.0,8.3,"1,113 reviews",Very Good,US$219,US$13 taxes and fees,0.5 km from downtown
+Paris,Hôtel Jardin de Cluny,"5th arr., Paris",4.0,9.1,"2,060 reviews",Wonderful,US$280,US$19 taxes and fees,0.8 km from downtown
+Paris,Le Mathurin Hotel & Spa,"8th arr., Paris",4.0,8.6,"1,340 reviews",Excellent,US$265,US$19 taxes and fees,2.7 km from downtown
+Paris,Hôtel Relais Monceau,"8th arr., Paris",4.0,8.0,885 reviews,Very Good,US$133,US$19 taxes and fees,3.6 km from downtown
+Paris,Hotel Parister Piscine & Spa,"9th arr., Paris",5.0,8.5,708 reviews,Very Good,US$293,US$26 taxes and fees,2.1 km from downtown
+Paris,Les Rives Oceanik,"5th arr., Paris",4.0,9.2,741 reviews,Wonderful,US$223,US$19 taxes and fees,1.5 km from downtown
+Paris,"Hotel Litteraire Marcel Ayme, BW Premier Collection","18th arr., Paris",4.0,8.8,"1,567 reviews",Excellent,US$114,US$19 taxes and fees,3.5 km from downtown
+Paris,Balmoral Champs Elysées,"17th arr., Paris",4.0,8.0,528 reviews,Very Good,US$230,US$19 taxes and fees,4.7 km from downtown
+Paris,Prince Albert Montmartre,"18th arr., Paris",3.0,8.4,"2,183 reviews",Very Good,US$93,US$13 taxes and fees,4.2 km from downtown
+Paris,La Maison Champs Elysées,"8th arr., Paris",5.0,8.1,371 reviews,Very Good,US$449,US$26 taxes and fees,3.3 km from downtown
+Paris,Oceania Paris Porte De Versailles,Paris,4.0,8.3,"2,341 reviews",Very Good,US$175,US$19 taxes and fees,5.7 km from downtown
+Paris,Le Tsuba Hotel,"17th arr., Paris",4.0,8.8,"1,481 reviews",Excellent,US$196,US$19 taxes and fees,4.9 km from downtown
+Paris,Alyss Saphir Cambronne Eiffel,"15th arr., Paris",3.0,7.8,"1,608 reviews",Good,US$124,US$13 taxes and fees,4.2 km from downtown
+Paris,TRIBE Paris Batignolles,"17th arr., Paris",4.0,8.3,"1,708 reviews",Very Good,US$124,US$19 taxes and fees,4.5 km from downtown
+Paris,Novotel Paris Vaugirard Montparnasse,"15th arr., Paris",4.0,8.0,"2,458 reviews",Very Good,US$192,US$19 taxes and fees,4 km from downtown
+Paris,Hotel Verneuil Saint Germain,"7th arr., Paris",4.0,8.5,965 reviews,Very Good,US$317,US$19 taxes and fees,1.5 km from downtown
+Paris,Mercure Paris Gare Montparnasse TGV,"14th arr., Paris",4.0,7.4,"4,196 reviews",Good,US$181,US$19 taxes and fees,3.2 km from downtown
+Paris,Hôtel Albe Saint Michel,"5th arr., Paris",3.0,8.6,"3,461 reviews",Excellent,US$212,US$13 taxes and fees,0.6 km from downtown
+Paris,Hotel Residence Foch,"16th arr., Paris",4.0,7.9,"1,411 reviews",Good,US$214,US$19 taxes and fees,5.5 km from downtown
+Paris,Grand Hotel des Balcons,"6th arr., Paris",2.0,8.5,"2,379 reviews",Very Good,US$238,US$7 taxes and fees,1.1 km from downtown
+Paris,Hotel Westminster,"2nd arr., Paris",5.0,8.6,503 reviews,Excellent,US$464,US$26 taxes and fees,2 km from downtown
+Paris,Maison Eugenie,"17th arr., Paris",4.0,8.0,"1,182 reviews",Very Good,US$137,US$19 taxes and fees,4.3 km from downtown
+Paris,Convention Montparnasse,"15th arr., Paris",3.0,8.2,"2,144 reviews",Very Good,US$108,US$13 taxes and fees,4.5 km from downtown
+Paris,Hotel Marignan Champs-Elysées,"8th arr., Paris",5.0,8.7,676 reviews,Excellent,US$521,US$26 taxes and fees,3.5 km from downtown
+Paris,Mercure Paris Gare De Lyon Opera Bastille,"12th arr., Paris",4.0,7.8,"1,151 reviews",Good,US$136,US$19 taxes and fees,1.9 km from downtown
+Paris,Familia Hotel,"5th arr., Paris",2.0,8.5,"3,449 reviews",Very Good,US$133,US$7 taxes and fees,1 km from downtown
+Paris,SO/ Paris Hotel,"4th arr., Paris",5.0,9.0,"1,202 reviews",Wonderful,US$576,US$26 taxes and fees,1.1 km from downtown
+Paris,hotelF1 Paris Porte de Châtillon,"14th arr., Paris",1.0,7.6,"17,881 reviews",Good,US$54,US$6 taxes and fees,4.6 km from downtown
+Paris,Hotel Anya,"11th arr., Paris",,7.4,"2,139 reviews",Good,US$92,US$7 taxes and fees,2.2 km from downtown
+Paris,Hotel Elysées Bassano,"16th arr., Paris",4.0,8.2,586 reviews,Very Good,US$259,US$19 taxes and fees,4.2 km from downtown
+Paris,"The Originals Boutique, Hôtel Maison Montmartre Paris Les Puces","18th arr., Paris",4.0,7.6,"3,900 reviews",Good,US$121,US$19 taxes and fees,5 km from downtown
+Paris,Lenox Montparnasse,"14th arr., Paris",3.0,8.9,"1,542 reviews",Excellent,US$183,US$13 taxes and fees,2.4 km from downtown
+Paris,Drawing House,"14th arr., Paris",4.0,9.0,"5,851 reviews",Wonderful,US$186,US$19 taxes and fees,3.2 km from downtown
+Paris,Hôtel La Nouvelle République & Hammam,"11th arr., Paris",3.0,8.5,"1,422 reviews",Very Good,US$160,US$13 taxes and fees,2.4 km from downtown
+Paris,Hotel Boronali - Nouvellement rénové,"18th arr., Paris",3.0,8.2,259 reviews,Very Good,US$103,US$13 taxes and fees,3.6 km from downtown
+Paris,Kopster Hotel Paris Porte de Versailles,"15th arr., Paris",4.0,8.3,"1,290 reviews",Very Good,US$131,US$19 taxes and fees,5.8 km from downtown
+Paris,Aéro,"16th arr., Paris",3.0,7.8,492 reviews,Good,US$138,US$13 taxes and fees,5.4 km from downtown
+Paris,Hotel Pulitzer Paris,"9th arr., Paris",4.0,8.9,390 reviews,Excellent,US$233,US$19 taxes and fees,1.9 km from downtown
+Paris,Hotel Esmeralda,"5th arr., Paris",2.0,7.7,"1,346 reviews",Good,US$166,US$7 taxes and fees,0.6 km from downtown
+Paris,Hôtel Filigrane & Spa,"2nd arr., Paris",4.0,8.8,165 reviews,Excellent,US$217,US$19 taxes and fees,1.8 km from downtown
+Paris,25hours Hotel Terminus Nord,"10th arr., Paris",4.0,8.5,"3,876 reviews",Very Good,US$186,US$19 taxes and fees,2.6 km from downtown
+Paris,Hôtel du Rond-point des Champs-Élysées - Esprit de France,"8th arr., Paris",4.0,9.2,"1,267 reviews",Wonderful,US$242,US$19 taxes and fees,3.4 km from downtown
+Paris,Austin's Saint Lazare Hotel,"9th arr., Paris",3.0,8.3,"3,407 reviews",Very Good,US$156,US$13 taxes and fees,2.9 km from downtown
+Paris,Villa M,"15th arr., Paris",4.0,8.8,"2,193 reviews",Excellent,US$203,US$19 taxes and fees,3.3 km from downtown
+Paris,Hôtel Parc Saint-Séverin - Esprit de France,"5th arr., Paris",4.0,9.1,"1,134 reviews",Wonderful,US$233,US$19 taxes and fees,0.7 km from downtown
+Paris,Hôtel du Plat d'Etain,"3rd arr., Paris",3.0,8.7,"3,592 reviews",Excellent,US$147,US$13 taxes and fees,1.4 km from downtown
+Paris,Hotel Camille Paris Tapestry Collection by Hilton,"12th arr., Paris",4.0,8.1,235 reviews,Very Good,US$152,US$19 taxes and fees,1.9 km from downtown
+Paris,Hôtel De Buci,"6th arr., Paris",4.0,9.0,349 reviews,Wonderful,US$250,US$19 taxes and fees,1.1 km from downtown
+Paris,Hôtel Balzac Paris & Spa Ikoï,"8th arr., Paris",5.0,9.4,126 reviews,Wonderful,US$697,US$26 taxes and fees,4.2 km from downtown
+Paris,Hôtel des Pavillons,"17th arr., Paris",2.0,8.0,"1,875 reviews",Very Good,US$145,US$7 taxes and fees,5 km from downtown
+Paris,Appart'hôtel East Paris Suite,"13th arr., Paris",,8.6,628 reviews,Excellent,US$216,US$81 taxes and fees,3.7 km from downtown
+Paris,Hotel Duquesne Eiffel,"7th arr., Paris",4.0,8.3,"1,032 reviews",Very Good,US$230,US$19 taxes and fees,3.1 km from downtown
+Paris,Yuna Blanche - Serviced Apartments,"9th arr., Paris",,8.7,502 reviews,Excellent,US$157,Includes taxes and fees,3.3 km from downtown
+Paris,"The Originals City, Hôtel Lecourbe, Paris Tour Eiffel","15th arr., Paris",,8.1,"2,346 reviews",Very Good,US$120,US$13 taxes and fees,3.4 km from downtown
+Paris,AC Hotel Paris Porte Maillot by Marriott,"17th arr., Paris",4.0,8.4,515 reviews,Very Good,US$193,US$19 taxes and fees,5.8 km from downtown
+Paris,Hotel OHM by Happyculture,"16th arr., Paris",3.0,8.5,"2,727 reviews",Very Good,US$115,US$13 taxes and fees,6.7 km from downtown
+Paris,Hotel Indigo Paris - Opera by IHG,"9th arr., Paris",4.0,8.5,508 reviews,Very Good,US$431,US$19 taxes and fees,2.2 km from downtown
+Paris,Residhome Paris Rosa Parks,"19th arr., Paris",3.0,8.2,"2,578 reviews",Very Good,US$101,US$13 taxes and fees,4.6 km from downtown
+Paris,Simon's Boutique Hôtel,"18th arr., Paris",3.0,8.2,"1,626 reviews",Very Good,US$110,US$13 taxes and fees,3.8 km from downtown
+Paris,Hyatt Regency Paris Etoile,"17th arr., Paris",4.0,8.3,"2,829 reviews",Very Good,US$252,US$19 taxes and fees,5.5 km from downtown
+Paris,Maison Pigalle,"9th arr., Paris",4.0,8.6,"1,653 reviews",Excellent,US$211,US$19 taxes and fees,2.9 km from downtown
+Paris,Jack's Hotel,"13th arr., Paris",3.0,8.3,861 reviews,Very Good,US$102,US$13 taxes and fees,2.7 km from downtown
+Paris,Hôtel De La Herse d'Or,"4th arr., Paris",3.0,8.2,"1,497 reviews",Very Good,US$128,US$13 taxes and fees,1.1 km from downtown
+Paris,La Perle Saint Germain des Prés,"6th arr., Paris",3.0,8.7,"1,299 reviews",Excellent,US$195,US$13 taxes and fees,1.4 km from downtown
+Paris,Chalgrin Boutique Hotel,"16th arr., Paris",4.0,8.0,"1,036 reviews",Very Good,US$258,US$19 taxes and fees,4.9 km from downtown
+Paris,Hôtel Moulin Plaza by Happyculture,"9th arr., Paris",3.0,7.9,"2,666 reviews",Good,US$128,US$13 taxes and fees,3.2 km from downtown
+Paris,New Hotel Le Voltaire,"11th arr., Paris",4.0,8.1,"1,677 reviews",Very Good,US$145,US$19 taxes and fees,2.2 km from downtown
+Paris,Pullman Paris Montparnasse,"14th arr., Paris",4.0,8.3,"2,333 reviews",Very Good,US$259,US$19 taxes and fees,3.1 km from downtown
+Paris,Hotel de France Invalides,"7th arr., Paris",3.0,7.9,"2,216 reviews",Good,US$166,US$13 taxes and fees,3.1 km from downtown
+Paris,ibis Styles Paris Bercy,"12th arr., Paris",3.0,7.5,"9,367 reviews",Good,US$141,US$13 taxes and fees,3 km from downtown
+Paris,Hôtel de l'Exposition - Tour Eiffel,"15th arr., Paris",3.0,8.5,"2,056 reviews",Very Good,US$135,US$13 taxes and fees,4.7 km from downtown
+Paris,Kraft Hotel,"15th arr., Paris",4.0,8.3,664 reviews,Very Good,US$151,US$19 taxes and fees,5.4 km from downtown
+Paris,1er Etage SoPi-Montmartre,"9th arr., Paris",,9.3,339 reviews,Wonderful,US$260,US$6 taxes and fees,2.9 km from downtown
+Paris,Citadines Bastille Marais Paris,"11th arr., Paris",3.0,8.1,"3,190 reviews",Very Good,US$165,US$13 taxes and fees,1.4 km from downtown
+Paris,Hôtel Regyn's Montmartre,"18th arr., Paris",2.0,8.1,"2,165 reviews",Very Good,US$146,US$7 taxes and fees,3.3 km from downtown
+Paris,Hotel Ducs de Bourgogne,"1st arr., Paris",4.0,9.1,"1,195 reviews",Wonderful,US$304,US$19 taxes and fees,0.7 km from downtown
+Paris,Timhotel Palais Royal,"2nd arr., Paris",3.0,8.1,"1,174 reviews",Very Good,US$181,US$13 taxes and fees,1.4 km from downtown
+Paris,Hôtel Alexandrine Opera,"8th arr., Paris",3.0,8.1,"2,396 reviews",Very Good,US$175,US$13 taxes and fees,3.2 km from downtown

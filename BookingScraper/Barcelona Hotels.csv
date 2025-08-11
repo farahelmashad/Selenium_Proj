@@ -1,0 +1,575 @@
+City,Hotel Name,Address,Stars (/5),Rating (/10),Number of Reviews,Review Summary,Price per night,Taxes and Fees,Distance from downtown
+Barcelona,The Social Hub Barcelona Poblenou,"Sant Martí, Barcelona",4.0,8.9,"3,399 reviews",Excellent,US$167,US$14 taxes and fees,3.8 km from downtown
+Barcelona,Hotel Concordia Barcelona,"Sants-Montjuïc, Barcelona",4.0,8.4,"2,394 reviews",Very Good,US$138,US$14 taxes and fees,1.6 km from downtown
+Barcelona,Gaudi Hotel,"Ciutat Vella, Barcelona",3.0,8.3,"7,415 reviews",Very Good,US$150,US$13 taxes and fees,1 km from downtown
+Barcelona,Barceló Sants,"Sants-Montjuïc, Barcelona",4.0,8.7,"8,465 reviews",Excellent,US$158,US$14 taxes and fees,2.7 km from downtown
+Barcelona,Lamaro Hotel,"Ciutat Vella, Barcelona",5.0,9.0,"3,477 reviews",Wonderful,US$296,US$19 taxes and fees,0.5 km from downtown
+Barcelona,Ciutat Vella,"Ciutat Vella, Barcelona",3.0,8.0,"4,452 reviews",Very Good,US$136,US$13 taxes and fees,350 m from downtown
+Barcelona,Hotel Pulitzer Barcelona,"Eixample, Barcelona",4.0,8.8,"1,572 reviews",Excellent,US$258,US$14 taxes and fees,200 m from downtown
+Barcelona,AC Hotel Sants by Marriott,"Sants-Montjuïc, Barcelona",4.0,8.3,"1,364 reviews",Very Good,US$147,US$29 taxes and fees,2.8 km from downtown
+Barcelona,El Avenida Palace,"Eixample, Barcelona",4.0,8.5,"4,579 reviews",Very Good,US$234,US$14 taxes and fees,350 m from downtown
+Barcelona,Som Nit Port Vell,"Ciutat Vella, Barcelona",,8.6,813 reviews,Excellent,US$126,US$13 taxes and fees,1.3 km from downtown
+Barcelona,Acta Splendid,"Eixample, Barcelona",3.0,8.6,"3,008 reviews",Excellent,US$159,US$13 taxes and fees,0.7 km from downtown
+Barcelona,Royal Ramblas,"Ciutat Vella, Barcelona",4.0,8.3,"4,440 reviews",Very Good,US$252,US$14 taxes and fees,300 m from downtown
+Barcelona,Petit Palace Boqueria Garden,"Ciutat Vella, Barcelona",4.0,8.2,"4,052 reviews",Very Good,US$171,US$29 taxes and fees,0.7 km from downtown
+Barcelona,Hotel SERHS Rivoli Rambla,"Ciutat Vella, Barcelona",4.0,8.4,"3,075 reviews",Very Good,US$244,US$14 taxes and fees,350 m from downtown
+Barcelona,Catalonia La Boquería,"Ciutat Vella, Barcelona",4.0,8.4,"3,288 reviews",Very Good,US$150,US$14 taxes and fees,0.7 km from downtown
+Barcelona,Hotel Royal Passeig de Gracia,"Eixample, Barcelona",4.0,8.5,"3,172 reviews",Very Good,US$264,US$14 taxes and fees,1 km from downtown
+Barcelona,Acta Antibes,"Eixample, Barcelona",2.0,8.5,"4,362 reviews",Very Good,US$132,US$13 taxes and fees,1.4 km from downtown
+Barcelona,Acta CITY47,"Sants-Montjuïc, Barcelona",4.0,8.3,"3,822 reviews",Very Good,US$158,US$14 taxes and fees,2.4 km from downtown
+Barcelona,Grums Hotel & Spa,"Sants-Montjuïc, Barcelona",4.0,8.3,"3,993 reviews",Very Good,US$176,US$14 taxes and fees,1.6 km from downtown
+Barcelona,Yurbban Trafalgar Hotel,"Ciutat Vella, Barcelona",3.0,9.3,"1,502 reviews",Wonderful,US$240,US$13 taxes and fees,0.5 km from downtown
+Barcelona,Vincci Mae,"Sarrià-St. Gervasi, Barcelona",4.0,8.4,"2,460 reviews",Very Good,US$215,US$14 taxes and fees,2.1 km from downtown
+Barcelona,Catalonia Plaza Catalunya,"Eixample, Barcelona",4.0,8.7,"5,392 reviews",Excellent,US$196,US$14 taxes and fees,150 m from downtown
+Barcelona,Catalonia La Maquinista,"Sant Andreu, Barcelona",4.0,8.4,"2,839 reviews",Very Good,US$104,US$14 taxes and fees,6.3 km from downtown
+Barcelona,Hotel Regina Barcelona,"Eixample, Barcelona",4.0,8.9,486 reviews,Excellent,US$249,US$14 taxes and fees,200 m from downtown
+Barcelona,Ofelias Hotel 4Sup,"Eixample, Barcelona",4.0,8.6,"2,335 reviews",Excellent,US$190,US$14 taxes and fees,2 km from downtown
+Barcelona,Acta Atrium Palace,"Eixample, Barcelona",4.0,8.2,"2,814 reviews",Very Good,US$189,US$14 taxes and fees,450 m from downtown
+Barcelona,Hotel Vilamarí,"Eixample, Barcelona",4.0,8.4,"1,144 reviews",Very Good,US$152,US$14 taxes and fees,1.9 km from downtown
+Barcelona,Catalonia Barcelona 505,"Sarrià-St. Gervasi, Barcelona",4.0,8.5,"3,314 reviews",Very Good,US$138,US$14 taxes and fees,3.3 km from downtown
+Barcelona,Barceló Raval,"Ciutat Vella, Barcelona",4.0,8.1,"2,682 reviews",Very Good,US$202,US$14 taxes and fees,0.9 km from downtown
+Barcelona,Exe Plaza Catalunya,"Eixample, Barcelona",4.0,8.4,"3,755 reviews",Very Good,US$164,US$14 taxes and fees,200 m from downtown
+Barcelona,Yurbban Passage Hotel & Spa,"Ciutat Vella, Barcelona",4.0,9.2,"1,266 reviews",Wonderful,US$304,US$14 taxes and fees,0.5 km from downtown
+Barcelona,Hotel Sant Agustí,"Ciutat Vella, Barcelona",3.0,8.1,"4,464 reviews",Very Good,US$157,US$13 taxes and fees,0.7 km from downtown
+Barcelona,Yurbban Ramblas Boutique Hotel,"Ciutat Vella, Barcelona",3.0,9.4,"1,419 reviews",Wonderful,US$260,US$13 taxes and fees,200 m from downtown
+Barcelona,Hotel Nouvel,"Ciutat Vella, Barcelona",3.0,8.1,"2,875 reviews",Very Good,US$162,US$13 taxes and fees,250 m from downtown
+Barcelona,Tembo Barcelona,Barcelona,4.0,8.8,"4,262 reviews",Excellent,US$234,US$3 taxes and fees,5.2 km from downtown
+Barcelona,Sercotel Caspe,"Eixample, Barcelona",4.0,8.5,"6,824 reviews",Very Good,US$149,US$14 taxes and fees,1.3 km from downtown
+Barcelona,Generator Barcelona,"Gràcia, Barcelona",1.0,7.7,"7,881 reviews",Good,US$147,US$13 taxes and fees,1.5 km from downtown
+Barcelona,Golden Hotel Barcelona,"Sant Martí, Barcelona",4.0,8.4,"2,227 reviews",Very Good,US$168,US$14 taxes and fees,2.3 km from downtown
+Barcelona,Antiga Casa Buenavista,"Ciutat Vella, Barcelona",4.0,9.4,"1,329 reviews",Wonderful,US$294,US$14 taxes and fees,0.6 km from downtown
+Barcelona,Pestana Arena Barcelona,"Sants-Montjuïc, Barcelona",4.0,8.5,"2,527 reviews",Very Good,US$156,US$14 taxes and fees,2.3 km from downtown
+Barcelona,Hotel Condal,"Ciutat Vella, Barcelona",3.0,7.5,"4,715 reviews",Good,US$129,US$13 taxes and fees,0.7 km from downtown
+Barcelona,Acta BCN 40,"Ciutat Vella, Barcelona",2.0,8.4,"2,908 reviews",Very Good,US$148,US$13 taxes and fees,0.6 km from downtown
+Barcelona,Hotel Brick Barcelona,"Sants-Montjuïc, Barcelona",,8.8,"2,803 reviews",Excellent,US$124,US$13 taxes and fees,2.6 km from downtown
+Barcelona,Eurostars Grand Marina Hotel GL,"Ciutat Vella, Barcelona",5.0,8.4,"4,781 reviews",Very Good,US$206,US$19 taxes and fees,1.9 km from downtown
+Barcelona,Hotel Àmbit Barcelona,"Eixample, Barcelona",4.0,8.8,"1,507 reviews",Excellent,US$156,US$14 taxes and fees,450 m from downtown
+Barcelona,Hotel Casa Bonay & Spa,"Eixample, Barcelona",4.0,9.0,846 reviews,Wonderful,US$195,US$14 taxes and fees,0.8 km from downtown
+Barcelona,La França Travellers Adults Only,"Sants-Montjuïc, Barcelona",2.0,8.5,"3,843 reviews",Very Good,US$120,US$13 taxes and fees,2 km from downtown
+Barcelona,Casa Elliot Hotel,"Eixample, Barcelona",4.0,8.8,"2,597 reviews",Excellent,US$219,US$14 taxes and fees,0.7 km from downtown
+Barcelona,Sixtytwo Hotel,"Eixample, Barcelona",4.0,9.3,"1,943 reviews",Wonderful,US$234,US$14 taxes and fees,0.8 km from downtown
+Barcelona,Catalonia Barcelona Plaza,"Sants-Montjuïc, Barcelona",4.0,8.8,"4,349 reviews",Excellent,US$207,US$14 taxes and fees,2.2 km from downtown
+Barcelona,Hotel Acta Laumon,"Sant Andreu, Barcelona",3.0,8.2,"1,447 reviews",Very Good,US$142,US$13 taxes and fees,4.4 km from downtown
+Barcelona,Travelodge Barcelona Poblenou,"Sant Martí, Barcelona",1.0,7.7,"9,681 reviews",Good,US$120,US$13 taxes and fees,2.9 km from downtown
+Barcelona,Hotel Continental Palacete,"Eixample, Barcelona",3.0,8.5,"1,337 reviews",Very Good,US$236,US$13 taxes and fees,450 m from downtown
+Barcelona,Catalonia Gracia,"Eixample, Barcelona",4.0,8.6,"2,861 reviews",Excellent,US$161,US$14 taxes and fees,1.4 km from downtown
+Barcelona,AC Hotel Victoria Suites by Marriott,"Les Corts, Barcelona",4.0,8.6,545 reviews,Excellent,US$162,US$31 taxes and fees,4.1 km from downtown
+Barcelona,Catalonia Avinyo,"Ciutat Vella, Barcelona",3.0,8.6,"4,318 reviews",Excellent,US$173,US$13 taxes and fees,0.8 km from downtown
+Barcelona,Hotel & Spa Villa Olimpica Suites,"Sant Martí, Barcelona",4.0,8.2,"3,335 reviews",Very Good,US$168,US$14 taxes and fees,2.2 km from downtown
+Barcelona,Ohla Barcelona,"Ciutat Vella, Barcelona",5.0,9.1,"1,559 reviews",Wonderful,US$455,US$19 taxes and fees,350 m from downtown
+Barcelona,Oriente Atiram Hotel,"Ciutat Vella, Barcelona",3.0,8.3,"3,059 reviews",Very Good,US$163,US$13 taxes and fees,0.9 km from downtown
+Barcelona,Ohla Eixample,"Eixample, Barcelona",5.0,9.0,"1,748 reviews",Wonderful,US$361,US$19 taxes and fees,1.4 km from downtown
+Barcelona,Leonardo Hotel Barcelona Gran Via,"Eixample, Barcelona",3.0,8.6,"4,139 reviews",Excellent,US$144,US$13 taxes and fees,1.4 km from downtown
+Barcelona,Chic & Basic Velvet,"Eixample, Barcelona",3.0,8.3,"3,170 reviews",Very Good,US$131,US$13 taxes and fees,1.9 km from downtown
+Barcelona,Vincci Maritimo,"Sant Martí, Barcelona",4.0,8.5,"4,660 reviews",Very Good,US$215,US$14 taxes and fees,4.2 km from downtown
+Barcelona,Moxy Barcelona,"Sants-Montjuïc, Barcelona",4.0,8.2,"2,689 reviews",Very Good,US$144,US$29 taxes and fees,2.4 km from downtown
+Barcelona,Catalonia Born,"Ciutat Vella, Barcelona",4.0,8.8,"3,176 reviews",Excellent,US$184,US$14 taxes and fees,0.9 km from downtown
+Barcelona,Hotel America Barcelona,"Eixample, Barcelona",4.0,8.6,"1,939 reviews",Excellent,US$196,US$14 taxes and fees,1.2 km from downtown
+Barcelona,Flor Parks,"Ciutat Vella, Barcelona",3.0,8.5,"1,705 reviews",Very Good,US$151,US$13 taxes and fees,0.8 km from downtown
+Barcelona,BYPILLOW Mothern,"Eixample, Barcelona",3.0,8.2,"5,105 reviews",Very Good,US$159,US$13 taxes and fees,250 m from downtown
+Barcelona,"Grand Hotel Central, Small Luxury Hotels","Ciutat Vella, Barcelona",5.0,8.8,"1,075 reviews",Excellent,US$394,US$19 taxes and fees,0.7 km from downtown
+Barcelona,Holiday Inn Express Barcelona City 22@ by IHG,"Sant Martí, Barcelona",3.0,8.3,"8,834 reviews",Very Good,US$170,US$13 taxes and fees,2.8 km from downtown
+Barcelona,Catalonia Sagrada Familia,"Sant Martí, Barcelona",3.0,8.4,"9,332 reviews",Very Good,US$167,US$13 taxes and fees,2.6 km from downtown
+Barcelona,Cram Hotel,"Eixample, Barcelona",4.0,8.5,"3,465 reviews",Very Good,US$195,US$14 taxes and fees,0.8 km from downtown
+Barcelona,Hotel Casa Trafalgar Barcelona,"Eixample, Barcelona",1.0,8.7,"1,965 reviews",Excellent,US$123,US$13 taxes and fees,450 m from downtown
+Barcelona,NH Sants Barcelona,"Les Corts, Barcelona",4.0,8.5,"2,646 reviews",Very Good,US$154,US$14 taxes and fees,2.7 km from downtown
+Barcelona,Ibis Barcelona Meridiana,"Nou Barris, Barcelona",2.0,8.1,"4,565 reviews",Very Good,US$142,US$13 taxes and fees,5.5 km from downtown
+Barcelona,Hotel SERHS Del Port,"Ciutat Vella, Barcelona",3.0,8.5,"2,056 reviews",Very Good,US$143,US$13 taxes and fees,1.4 km from downtown
+Barcelona,Catalonia Gran Via BCN,"Eixample, Barcelona",4.0,8.9,"2,235 reviews",Excellent,US$173,US$14 taxes and fees,0.9 km from downtown
+Barcelona,Catalonia Eixample 1864,"Eixample, Barcelona",4.0,8.7,"4,251 reviews",Excellent,US$207,US$14 taxes and fees,0.7 km from downtown
+Barcelona,"Ally's Bed&Breakfast,","Eixample, Barcelona",2.0,8.1,"1,304 reviews",Very Good,US$147,US$13 taxes and fees,1.2 km from downtown
+Barcelona,Hotel Barcelona Catedral,"Ciutat Vella, Barcelona",4.0,9.3,693 reviews,Wonderful,US$228,US$14 taxes and fees,500 m from downtown
+Barcelona,NH Collection Barcelona Constanza,"Les Corts, Barcelona",4.0,8.6,"4,611 reviews",Excellent,US$164,US$14 taxes and fees,2.8 km from downtown
+Barcelona,Four Points by Sheraton Barcelona Airport,Barcelona,,8.8,"1,261 reviews",Excellent,US$165,US$6 taxes and fees,14.3 km from downtown
+Barcelona,Paral·lel,"Sants-Montjuïc, Barcelona",2.0,8.4,"3,651 reviews",Very Good,US$131,US$13 taxes and fees,1.4 km from downtown
+Barcelona,Catalonia Catedral,"Ciutat Vella, Barcelona",4.0,9.1,"2,347 reviews",Wonderful,US$230,US$14 taxes and fees,450 m from downtown
+Barcelona,Catalonia Portal de l'Angel,"Ciutat Vella, Barcelona",3.0,8.8,"2,966 reviews",Excellent,US$196,US$13 taxes and fees,300 m from downtown
+Barcelona,Hotel Condes de Barcelona,"Eixample, Barcelona",4.0,8.8,"1,035 reviews",Excellent,US$378,US$14 taxes and fees,1 km from downtown
+Barcelona,Hotel Paxton Barcelona,"Sant Martí, Barcelona",4.0,8.8,"5,765 reviews",Excellent,US$267,US$14 taxes and fees,2.9 km from downtown
+Barcelona,Seventy Barcelona,"Eixample, Barcelona",4.0,9.1,"2,841 reviews",Wonderful,US$285,US$14 taxes and fees,1.4 km from downtown
+Barcelona,Magatzem 128,"Eixample, Barcelona",,8.7,"2,338 reviews",Excellent,US$146,US$13 taxes and fees,1.5 km from downtown
+Barcelona,"Hotel Arconte, Adults Only","Eixample, Barcelona",4.0,8.9,403 reviews,Excellent,US$195,US$14 taxes and fees,1.4 km from downtown
+Barcelona,Hotel Market,"Eixample, Barcelona",3.0,7.7,"3,738 reviews",Good,US$146,US$13 taxes and fees,1.2 km from downtown
+Barcelona,Guitart Grand Passage,"Eixample, Barcelona",4.0,7.9,"1,250 reviews",Good,US$166,US$14 taxes and fees,1.8 km from downtown
+Barcelona,"Torre Melina, a Gran Meliá Hotel","Les Corts, Barcelona",5.0,8.9,"1,162 reviews",Excellent,US$344,US$19 taxes and fees,5.1 km from downtown
+Barcelona,Sallés Hotel Pere IV,"Sant Martí, Barcelona",4.0,8.1,"7,934 reviews",Very Good,US$225,US$14 taxes and fees,2.2 km from downtown
+Barcelona,INNSiDE by Meliá Barcelona Apolo,"Sants-Montjuïc, Barcelona",4.0,8.9,"2,690 reviews",Excellent,US$161,US$14 taxes and fees,1.4 km from downtown
+Barcelona,NH Barcelona Les Corts,"Les Corts, Barcelona",3.0,8.5,"1,748 reviews",Very Good,US$143,US$13 taxes and fees,2.8 km from downtown
+Barcelona,ME Barcelona,"Eixample, Barcelona",5.0,9.0,"2,169 reviews",Wonderful,US$470,US$19 taxes and fees,200 m from downtown
+Barcelona,Hotel Roger de Llúria,"Eixample, Barcelona",4.0,8.3,"1,358 reviews",Very Good,US$214,US$14 taxes and fees,450 m from downtown
+Barcelona,Occidental Barcelona 1929,"Sants-Montjuïc, Barcelona",3.0,8.9,"4,852 reviews",Excellent,US$158,US$13 taxes and fees,2.3 km from downtown
+Barcelona,Praktik Rambla,"Eixample, Barcelona",3.0,8.6,"2,154 reviews",Excellent,US$150,US$13 taxes and fees,400 m from downtown
+Barcelona,La Ciudadela,"Ciutat Vella, Barcelona",1.0,8.6,"2,091 reviews",Excellent,US$156,US$14 taxes and fees,1.2 km from downtown
+Barcelona,Occidental Diagonal 414,"Eixample, Barcelona",4.0,8.7,"1,531 reviews",Excellent,US$183,US$14 taxes and fees,1.3 km from downtown
+Barcelona,Vincci Bit,"Sant Martí, Barcelona",4.0,8.6,"5,924 reviews",Excellent,US$190,US$14 taxes and fees,4.4 km from downtown
+Barcelona,Serennia Exclusive Rooms,"Eixample, Barcelona",,8.6,"1,150 reviews",Excellent,US$173,US$13 taxes and fees,400 m from downtown
+Barcelona,Hostel Friends Barcelona,"Eixample, Barcelona",2.0,7.3,"1,579 reviews",Good,US$82,US$13 taxes and fees,1.7 km from downtown
+Barcelona,Olivia Plaza Hotel,"Ciutat Vella, Barcelona",4.0,9.4,"3,816 reviews",Wonderful,US$272,US$14 taxes and fees,150 m from downtown
+Barcelona,Catalonia Passeig de Gràcia 4* Sup,"Eixample, Barcelona",4.0,9.2,"3,244 reviews",Wonderful,US$230,US$14 taxes and fees,350 m from downtown
+Barcelona,Hostal Nuevo Colon,"Ciutat Vella, Barcelona",,7.7,"1,828 reviews",Good,US$104,US$13 taxes and fees,1.3 km from downtown
+Barcelona,Hotel California,"Ciutat Vella, Barcelona",3.0,8.5,652 reviews,Very Good,US$213,US$13 taxes and fees,0.8 km from downtown
+Barcelona,Park Hotel,"Ciutat Vella, Barcelona",3.0,8.5,"3,505 reviews",Very Good,US$172,US$13 taxes and fees,1.2 km from downtown
+Barcelona,Hostal Lleida,"Eixample, Barcelona",,8.0,"1,655 reviews",Very Good,US$138,US$13 taxes and fees,1.6 km from downtown
+Barcelona,Hotel Constanza,"Eixample, Barcelona",2.0,8.7,"2,068 reviews",Excellent,US$206,US$13 taxes and fees,0.6 km from downtown
+Barcelona,Four Points by Sheraton Barcelona Diagonal,"Sant Martí, Barcelona",4.0,8.9,930 reviews,Excellent,US$202,US$35 taxes and fees,3 km from downtown
+Barcelona,Hotel Monegal,"Ciutat Vella, Barcelona",2.0,7.3,"4,400 reviews",Good,US$172,US$13 taxes and fees,200 m from downtown
+Barcelona,Mesón Castilla Atiram Hotels,"Ciutat Vella, Barcelona",3.0,8.4,"1,153 reviews",Very Good,US$147,US$13 taxes and fees,400 m from downtown
+Barcelona,NH Barcelona Entenza,"Les Corts, Barcelona",3.0,8.4,"1,355 reviews",Very Good,US$167,US$13 taxes and fees,2.5 km from downtown
+Barcelona,Mihlton Barcelona Boutique B&B,"Eixample, Barcelona",,8.7,980 reviews,Excellent,US$141,US$13 taxes and fees,1.3 km from downtown
+Barcelona,NH Barcelona Eixample,"Eixample, Barcelona",3.0,8.0,"2,001 reviews",Very Good,US$157,US$13 taxes and fees,1.3 km from downtown
+Barcelona,Nobu Hotel Barcelona,"Sants-Montjuïc, Barcelona",5.0,8.3,"2,466 reviews",Very Good,US$318,US$19 taxes and fees,2.4 km from downtown
+Barcelona,Hotel Villa Emilia,"Eixample, Barcelona",4.0,9.0,"1,410 reviews",Wonderful,US$181,US$14 taxes and fees,1.5 km from downtown
+Barcelona,NH Collection Barcelona Podium,"Eixample, Barcelona",4.0,8.8,"2,594 reviews",Excellent,US$274,US$14 taxes and fees,0.8 km from downtown
+Barcelona,Yeah Barcelona Hostel,"Eixample, Barcelona",,8.9,"8,407 reviews",Excellent,US$201,US$13 taxes and fees,1.5 km from downtown
+Barcelona,Hostal la Palmera,"Ciutat Vella, Barcelona",2.0,8.7,"2,314 reviews",Excellent,US$121,US$13 taxes and fees,0.6 km from downtown
+Barcelona,"The Hoxton, Poblenou","Sant Martí, Barcelona",4.0,8.5,"2,832 reviews",Very Good,US$294,US$14 taxes and fees,2.5 km from downtown
+Barcelona,Wilson Boutique Hotel,"Sarrià-St. Gervasi, Barcelona",4.0,8.6,206 reviews,Excellent,US$151,US$14 taxes and fees,1.8 km from downtown
+Barcelona,Catalonia Rigoletto,"Les Corts, Barcelona",4.0,8.5,"1,997 reviews",Very Good,US$161,US$14 taxes and fees,3.7 km from downtown
+Barcelona,Eurostars Laietana,"Ciutat Vella, Barcelona",4.0,7.9,"1,446 reviews",Good,US$169,US$14 taxes and fees,0.9 km from downtown
+Barcelona,Andante Hotel,"Ciutat Vella, Barcelona",3.0,8.4,"3,487 reviews",Very Good,US$179,US$13 taxes and fees,1.2 km from downtown
+Barcelona,AMISTAT City Hostel Barcelona,"Sant Andreu, Barcelona",,8.6,"2,055 reviews",Excellent,US$182,US$13 taxes and fees,3.8 km from downtown
+Barcelona,Leonardo Hotel Barcelona Las Ramblas,"Ciutat Vella, Barcelona",3.0,8.2,"3,060 reviews",Very Good,US$195,US$13 taxes and fees,0.8 km from downtown
+Barcelona,Yomo Hostal BCN Port,"Sants-Montjuïc, Barcelona",2.0,8.1,"1,937 reviews",Very Good,US$131,US$13 taxes and fees,1.5 km from downtown
+Barcelona,Bed & Bike Barcelona,"Eixample, Barcelona",,8.7,"2,335 reviews",Excellent,US$141,US$13 taxes and fees,1.2 km from downtown
+Barcelona,Catalonia Atenas,"Sant Martí, Barcelona",4.0,8.4,"7,454 reviews",Very Good,US$173,US$14 taxes and fees,3 km from downtown
+Barcelona,Chi,"Eixample, Barcelona",3.0,8.9,"5,274 reviews",Excellent,US$157,US$13 taxes and fees,1.6 km from downtown
+Barcelona,NH Collection Barcelona Gran Hotel Calderon,"Eixample, Barcelona",5.0,8.2,"2,600 reviews",Very Good,US$312,US$19 taxes and fees,400 m from downtown
+Barcelona,The Moods Oasis,"Sarrià-St. Gervasi, Barcelona",3.0,8.6,"2,069 reviews",Excellent,US$156,US$13 taxes and fees,1.9 km from downtown
+Barcelona,Miiro Borneta,"Ciutat Vella, Barcelona",4.0,9.0,605 reviews,Wonderful,US$301,US$14 taxes and fees,1.1 km from downtown
+Barcelona,Pensión Villanueva,"Ciutat Vella, Barcelona",2.0,7.4,"2,223 reviews",Good,US$115,US$13 taxes and fees,0.9 km from downtown
+Barcelona,Hilton Barcelona,"Les Corts, Barcelona",4.0,7.8,"1,340 reviews",Good,US$220,US$14 taxes and fees,3.3 km from downtown
+Barcelona,Zenit Barcelona,"Sarrià-St. Gervasi, Barcelona",4.0,8.2,"1,448 reviews",Very Good,US$150,US$14 taxes and fees,2.1 km from downtown
+Barcelona,"Alexandra Barcelona Hotel, Curio Collection by Hilton","Eixample, Barcelona",4.0,8.7,401 reviews,Excellent,US$258,US$14 taxes and fees,1 km from downtown
+Barcelona,Hotel Arts Barcelona,"Ciutat Vella, Barcelona",5.0,8.8,"1,265 reviews",Excellent,US$550,US$74 taxes and fees,2.2 km from downtown
+Barcelona,Onix Rambla,"Eixample, Barcelona",3.0,8.3,"2,295 reviews",Very Good,US$182,US$13 taxes and fees,400 m from downtown
+Barcelona,Negresco Princess 4* Sup,"Eixample, Barcelona",4.0,8.3,"5,185 reviews",Very Good,US$228,US$14 taxes and fees,450 m from downtown
+Barcelona,Center Gran Via,"Eixample, Barcelona",1.0,8.9,"2,205 reviews",Excellent,US$138,US$13 taxes and fees,0.7 km from downtown
+Barcelona,ABaC Restaurant Hotel Barcelona GL Monumento,"Sarrià-St. Gervasi, Barcelona",5.0,8.8,338 reviews,Excellent,US$311,US$19 taxes and fees,3.8 km from downtown
+Barcelona,Hesperia Barcelona Barri Gòtic,"Ciutat Vella, Barcelona",,8.3,459 reviews,Very Good,US$206,US$13 taxes and fees,1.1 km from downtown
+Barcelona,Onix Fira,"Eixample, Barcelona",3.0,8.2,925 reviews,Very Good,US$145,US$13 taxes and fees,2 km from downtown
+Barcelona,Som Nit Triomf,"Eixample, Barcelona",,7.8,"1,185 reviews",Good,US$126,US$13 taxes and fees,0.7 km from downtown
+Barcelona,"Hotel Granados 83, a member of Preferred Hotels & Resorts","Eixample, Barcelona",4.0,8.7,"1,292 reviews",Excellent,US$189,US$14 taxes and fees,1.2 km from downtown
+Barcelona,Hostal BESTPRICE Barcelona Stadium,"Les Corts, Barcelona",1.0,8.3,"2,058 reviews",Very Good,US$74,US$13 taxes and fees,4.1 km from downtown
+Barcelona,Ramblas Hotel,"Ciutat Vella, Barcelona",3.0,7.4,"2,900 reviews",Good,US$162,US$13 taxes and fees,1 km from downtown
+Barcelona,Hotel Barcelona Center,"Eixample, Barcelona",4.0,8.7,"7,620 reviews",Excellent,US$241,US$14 taxes and fees,1 km from downtown
+Barcelona,Hotel Casa Teva Barcelona,"Ciutat Vella, Barcelona",4.0,8.8,846 reviews,Excellent,US$199,US$13 taxes and fees,1 km from downtown
+Barcelona,"Via Sants Hotel Barcelona, Tapestry Collection By Hilton","Eixample, Barcelona",4.0,8.9,221 reviews,Excellent,US$183,Includes taxes and fees,2.3 km from downtown
+Barcelona,Praktik Èssens,"Eixample, Barcelona",3.0,9.1,"1,650 reviews",Wonderful,US$167,US$13 taxes and fees,400 m from downtown
+Barcelona,Hotel Ramblas Internacional,"Ciutat Vella, Barcelona",3.0,7.3,"2,191 reviews",Good,US$168,US$13 taxes and fees,0.7 km from downtown
+Barcelona,Gran Hotel Havana 4Sup by Escampa Hotels,"Eixample, Barcelona",4.0,8.5,"2,740 reviews",Very Good,US$242,US$14 taxes and fees,0.6 km from downtown
+Barcelona,Hotel del Mar,"Ciutat Vella, Barcelona",3.0,8.4,"3,000 reviews",Very Good,US$182,US$13 taxes and fees,1.3 km from downtown
+Barcelona,Vincci Gala,"Eixample, Barcelona",4.0,8.7,"3,446 reviews",Excellent,US$292,US$14 taxes and fees,500 m from downtown
+Barcelona,Aparthotel Atenea Calabria,"Eixample, Barcelona",3.0,8.3,"4,013 reviews",Very Good,US$172,US$13 taxes and fees,1.6 km from downtown
+Barcelona,Majestic Hotel & Spa Barcelona GL,"Eixample, Barcelona",5.0,8.5,"1,838 reviews",Very Good,US$479,US$19 taxes and fees,0.9 km from downtown
+Barcelona,Hilton Diagonal Mar Barcelona,"Sant Martí, Barcelona",4.0,8.1,"2,215 reviews",Very Good,US$264,US$14 taxes and fees,4.6 km from downtown
+Barcelona,Hotel Medinaceli New reopening 2025,"Ciutat Vella, Barcelona",4.0,8.9,"1,404 reviews",Excellent,US$234,US$14 taxes and fees,1.2 km from downtown
+Barcelona,Catalonia Magdalenes,"Ciutat Vella, Barcelona",4.0,9.3,"2,102 reviews",Wonderful,US$253,US$14 taxes and fees,400 m from downtown
+Barcelona,Ronda House,"Ciutat Vella, Barcelona",3.0,8.3,"8,601 reviews",Very Good,US$173,US$13 taxes and fees,0.8 km from downtown
+Barcelona,U232 Hotel,"Eixample, Barcelona",4.0,8.3,"3,270 reviews",Very Good,US$142,US$14 taxes and fees,1.8 km from downtown
+Barcelona,HeyLola! Hostel,"Sants-Montjuïc, Barcelona",,7.8,535 reviews,Good,US$125,US$15 taxes and fees,1.6 km from downtown
+Barcelona,Catalonia Roma,"Eixample, Barcelona",3.0,8.5,"2,354 reviews",Very Good,US$161,US$13 taxes and fees,2.1 km from downtown
+Barcelona,Hotel Barcelona Universal,"Ciutat Vella, Barcelona",4.0,8.3,"4,319 reviews",Very Good,US$186,US$14 taxes and fees,1.3 km from downtown
+Barcelona,Boutique Hotel H10 Montcada,"Ciutat Vella, Barcelona",4.0,8.9,"1,827 reviews",Excellent,US$250,US$14 taxes and fees,0.8 km from downtown
+Barcelona,"Radisson Blu 1882 Hotel, Barcelona Sagrada Familia","Gràcia, Barcelona",4.0,8.9,"3,259 reviews",Excellent,US$275,US$14 taxes and fees,1.9 km from downtown
+Barcelona,HOSTAL BEDMATES,"Sants-Montjuïc, Barcelona",2.0,8.4,"4,761 reviews",Very Good,US$102,US$14 taxes and fees,1.5 km from downtown
+Barcelona,Eurostars Barcelona Central,"Eixample, Barcelona",5.0,8.7,"1,592 reviews",Excellent,US$241,US$19 taxes and fees,0.8 km from downtown
+Barcelona,Exe Mitre,"Sarrià-St. Gervasi, Barcelona",3.0,8.6,"2,350 reviews",Excellent,US$151,US$13 taxes and fees,3.2 km from downtown
+Barcelona,Hotel Lleó,"Ciutat Vella, Barcelona",3.0,8.4,"6,927 reviews",Very Good,US$232,US$13 taxes and fees,350 m from downtown
+Barcelona,Barcelona Princess,"Sant Martí, Barcelona",4.0,8.5,"10,999 reviews",Very Good,US$202,US$14 taxes and fees,4.8 km from downtown
+Barcelona,H La Paloma Boutique,"Ciutat Vella, Barcelona",2.0,8.6,143 reviews,Excellent,US$154,US$13 taxes and fees,0.7 km from downtown
+Barcelona,Hostal Elkano,"Sants-Montjuïc, Barcelona",1.0,7.4,981 reviews,Good,US$88,US$25 taxes and fees,1.7 km from downtown
+Barcelona,Blanc Guest House,"Sarrià-St. Gervasi, Barcelona",,8.6,"1,145 reviews",Excellent,US$126,US$13 taxes and fees,1.9 km from downtown
+Barcelona,Leonardo Royal Hotel Barcelona Fira,"Sants-Montjuïc, Barcelona",4.0,8.8,"3,647 reviews",Excellent,US$186,US$14 taxes and fees,4.3 km from downtown
+Barcelona,Hotel Indigo Barcelona Plaza Espana by IHG,"Sants-Montjuïc, Barcelona",4.0,8.9,"6,017 reviews",Excellent,US$216,US$14 taxes and fees,2.4 km from downtown
+Barcelona,Hostal Girona,"Eixample, Barcelona",,8.7,"2,643 reviews",Excellent,US$152,US$13 taxes and fees,0.7 km from downtown
+Barcelona,Hotel Astoria,"Eixample, Barcelona",3.0,8.4,"1,810 reviews",Very Good,US$170,US$13 taxes and fees,1.6 km from downtown
+Barcelona,Sercotel Amister Art Hotel Barcelona,"Eixample, Barcelona",4.0,8.2,"2,366 reviews",Very Good,US$161,US$14 taxes and fees,1.6 km from downtown
+Barcelona,Hotel Margot House Barcelona,"Eixample, Barcelona",4.0,8.7,601 reviews,Excellent,US$310,US$14 taxes and fees,0.6 km from downtown
+Barcelona,Mosaic by Ona,"Eixample, Barcelona",3.0,8.4,"2,579 reviews",Very Good,US$223,US$13 taxes and fees,0.9 km from downtown
+Barcelona,Praktik Bakery,"Eixample, Barcelona",3.0,8.5,"2,604 reviews",Very Good,US$127,US$13 taxes and fees,1.2 km from downtown
+Barcelona,Novotel Barcelona City,"Sant Martí, Barcelona",4.0,8.2,"3,790 reviews",Very Good,US$225,US$14 taxes and fees,2.6 km from downtown
+Barcelona,"Hotel Balmes, a member of Preferred Hotels & Resorts","Eixample, Barcelona",4.0,8.4,"1,863 reviews",Very Good,US$180,US$14 taxes and fees,1 km from downtown
+Barcelona,Forget Me Not Barcelona,"Eixample, Barcelona",,9.1,"1,750 reviews",Wonderful,US$228,US$13 taxes and fees,1.2 km from downtown
+Barcelona,Hotel Barcelona Condal Mar Affiliated by Meliá,"Sant Martí, Barcelona",4.0,8.1,"1,897 reviews",Very Good,US$157,US$14 taxes and fees,4.3 km from downtown
+Barcelona,Live & Dream,"Sants-Montjuïc, Barcelona",,8.3,"3,208 reviews",Very Good,US$119,US$14 taxes and fees,3.1 km from downtown
+Barcelona,Barcelona House,"Ciutat Vella, Barcelona",3.0,8.0,"6,671 reviews",Very Good,US$173,US$13 taxes and fees,1 km from downtown
+Barcelona,Free Hostels Barcelona,"Eixample, Barcelona",,8.1,"2,248 reviews",Very Good,US$138,US$13 taxes and fees,2.1 km from downtown
+Barcelona,Hotel Best Auto Hogar,"Ciutat Vella, Barcelona",3.0,7.7,"5,984 reviews",Good,US$174,US$13 taxes and fees,1.3 km from downtown
+Barcelona,Violeta Boutique,"Eixample, Barcelona",2.0,9.1,"1,287 reviews",Wonderful,US$207,US$13 taxes and fees,400 m from downtown
+Barcelona,Upper Diagonal,"Sarrià-St. Gervasi, Barcelona",4.0,8.8,"1,801 reviews",Excellent,US$183,US$14 taxes and fees,4 km from downtown
+Barcelona,Catalonia Ramblas 4* Sup,"Ciutat Vella, Barcelona",4.0,8.5,"4,561 reviews",Very Good,US$235,US$14 taxes and fees,300 m from downtown
+Barcelona,Exe Ramblas Boquería,"Ciutat Vella, Barcelona",3.0,8.3,"1,283 reviews",Very Good,US$199,US$13 taxes and fees,0.6 km from downtown
+Barcelona,AC Hotel Diagonal L'Illa by Marriott,"Les Corts, Barcelona",4.0,8.8,455 reviews,Excellent,US$191,US$34 taxes and fees,2.9 km from downtown
+Barcelona,Best Western Plus Hotel Alfa Aeropuerto,"Sants-Montjuïc, Barcelona",4.0,8.3,"3,278 reviews",Very Good,US$211,US$14 taxes and fees,8.1 km from downtown
+Barcelona,Chic & Basic Born Boutique Hotel,"Ciutat Vella, Barcelona",3.0,8.2,"1,568 reviews",Very Good,US$158,US$13 taxes and fees,1 km from downtown
+Barcelona,Residencia Universitaria Resa Campus del Mar,"Ciutat Vella, Barcelona",,8.0,"1,720 reviews",Very Good,US$144,US$13 taxes and fees,1.8 km from downtown
+Barcelona,Casual Colours Barcelona,"Les Corts, Barcelona",2.0,8.3,"3,861 reviews",Very Good,US$114,US$13 taxes and fees,2.3 km from downtown
+Barcelona,Hostal Las Flores Ramblas,"Ciutat Vella, Barcelona",2.0,8.4,"1,582 reviews",Very Good,US$171,US$13 taxes and fees,0.7 km from downtown
+Barcelona,Hotel Turin Barcelona,"Ciutat Vella, Barcelona",3.0,8.4,"5,514 reviews",Very Good,US$208,US$13 taxes and fees,450 m from downtown
+Barcelona,Barcelona Century Hotel,"Eixample, Barcelona",3.0,8.4,"3,930 reviews",Very Good,US$158,US$13 taxes and fees,1.3 km from downtown
+Barcelona,Hotel Indigo Barcelona - Plaza Catalunya 4Sup by IHG,"Eixample, Barcelona",4.0,8.2,664 reviews,Very Good,US$196,US$14 taxes and fees,450 m from downtown
+Barcelona,TOC Hotel Las Ramblas,"Ciutat Vella, Barcelona",1.0,8.6,797 reviews,Excellent,US$347,US$13 taxes and fees,0.5 km from downtown
+Barcelona,TSA La Rosa,"Gràcia, Barcelona",,8.6,111 reviews,Excellent,US$290,US$16 taxes and fees,1.6 km from downtown
+Barcelona,Hotel Via Augusta,"Sarrià-St. Gervasi, Barcelona",2.0,8.4,"2,053 reviews",Very Good,US$150,US$13 taxes and fees,2.1 km from downtown
+Barcelona,Silken Sant Gervasi,"Sarrià-St. Gervasi, Barcelona",3.0,8.6,"2,306 reviews",Excellent,US$173,US$13 taxes and fees,3.2 km from downtown
+Barcelona,Motel One Barcelona-Ciutadella,"Sant Martí, Barcelona",3.0,8.8,"11,389 reviews",Excellent,US$172,US$13 taxes and fees,1.3 km from downtown
+Barcelona,Catalonia Diagonal Centro,"Eixample, Barcelona",4.0,8.7,"3,500 reviews",Excellent,US$207,US$14 taxes and fees,1.3 km from downtown
+Barcelona,Catalonia Square 4* Sup,"Eixample, Barcelona",4.0,9.0,"2,175 reviews",Wonderful,US$300,US$14 taxes and fees,200 m from downtown
+Barcelona,Sofitel Barcelona Skipper,"Ciutat Vella, Barcelona",5.0,9.1,"1,280 reviews",Wonderful,US$440,US$19 taxes and fees,2.1 km from downtown
+Barcelona,TSA Gran Via,"Eixample, Barcelona",,8.3,425 reviews,Very Good,US$287,US$16 taxes and fees,1.7 km from downtown
+Barcelona,Residencia Universitaria Resa La Ciutadella,"Sant Martí, Barcelona",,7.1,"1,291 reviews",Good,US$144,US$13 taxes and fees,1.4 km from downtown
+Barcelona,Bonanova Park,"Sarrià-St. Gervasi, Barcelona",2.0,8.2,"1,826 reviews",Very Good,US$137,US$13 taxes and fees,3.8 km from downtown
+Barcelona,Hostalin Barcelona Gran Via,"Eixample, Barcelona",,7.9,"2,247 reviews",Good,US$156,US$13 taxes and fees,0.8 km from downtown
+Barcelona,Caledonian,"Eixample, Barcelona",3.0,8.6,"6,175 reviews",Excellent,US$197,US$13 taxes and fees,0.8 km from downtown
+Barcelona,NH Barcelona Stadium,"Les Corts, Barcelona",4.0,8.3,"3,276 reviews",Very Good,US$144,US$14 taxes and fees,3.7 km from downtown
+Barcelona,Hostal Lausanne,"Ciutat Vella, Barcelona",2.0,8.2,"3,251 reviews",Very Good,US$117,US$13 taxes and fees,250 m from downtown
+Barcelona,Kimpton Vividora Hotel by IHG,"Ciutat Vella, Barcelona",5.0,8.7,934 reviews,Excellent,US$306,US$19 taxes and fees,350 m from downtown
+Barcelona,One Shot Aragó,"Eixample, Barcelona",3.0,8.5,"1,626 reviews",Very Good,US$161,US$13 taxes and fees,0.7 km from downtown
+Barcelona,El Jardi,"Ciutat Vella, Barcelona",2.0,7.5,"3,052 reviews",Good,US$137,US$13 taxes and fees,0.6 km from downtown
+Barcelona,Silken Ramblas,"Ciutat Vella, Barcelona",4.0,8.1,"2,776 reviews",Very Good,US$207,US$14 taxes and fees,450 m from downtown
+Barcelona,SERHS Carlit Boutique Hotel,"Eixample, Barcelona",3.0,8.6,"1,728 reviews",Excellent,US$187,US$13 taxes and fees,1.2 km from downtown
+Barcelona,Vale Suites,"Eixample, Barcelona",,9.0,"1,356 reviews",Wonderful,US$460,US$16 taxes and fees,1 km from downtown
+Barcelona,H10 Universitat,"Eixample, Barcelona",4.0,9.2,"2,018 reviews",Wonderful,US$243,US$14 taxes and fees,300 m from downtown
+Barcelona,Hotel Continental Barcelona,"Ciutat Vella, Barcelona",3.0,8.1,"1,844 reviews",Very Good,US$308,US$13 taxes and fees,250 m from downtown
+Barcelona,Residencia Universitaria Resa Barcelona Diagonal,"Sarrià-St. Gervasi, Barcelona",,8.2,"1,226 reviews",Very Good,US$167,US$13 taxes and fees,3.8 km from downtown
+Barcelona,Hotel Casa Fuster G.L Monumento,"Gràcia, Barcelona",5.0,9.0,"1,678 reviews",Wonderful,US$376,US$19 taxes and fees,1.6 km from downtown
+Barcelona,InterContinental Barcelona by IHG,"Sants-Montjuïc, Barcelona",5.0,8.9,"2,080 reviews",Excellent,US$368,US$19 taxes and fees,2 km from downtown
+Barcelona,Leonardo Boutique Hotel Barcelona Sagrada Familia,"Sant Martí, Barcelona",3.0,8.8,"2,222 reviews",Excellent,US$144,US$13 taxes and fees,3 km from downtown
+Barcelona,Hostal Centric,"Eixample, Barcelona",,8.9,"3,690 reviews",Excellent,US$173,US$13 taxes and fees,0.8 km from downtown
+Barcelona,H10 Port Vell 4* Sup,"Ciutat Vella, Barcelona",4.0,8.9,"1,794 reviews",Excellent,US$301,US$14 taxes and fees,1.3 km from downtown
+Barcelona,360 Hostel Borne,"Eixample, Barcelona",,8.5,"3,200 reviews",Very Good,US$166,US$13 taxes and fees,0.7 km from downtown
+Barcelona,"Claris Hotel & Spa GL, a Small Luxury Hotel of the World","Eixample, Barcelona",5.0,8.7,862 reviews,Excellent,US$283,US$19 taxes and fees,0.9 km from downtown
+Barcelona,Sunotel Junior,"Eixample, Barcelona",2.0,7.4,"1,093 reviews",Good,US$159,US$13 taxes and fees,1.9 km from downtown
+Barcelona,Hotel Boutique Mirlo Barcelona,"Sarrià-St. Gervasi, Barcelona",5.0,9.4,951 reviews,Wonderful,US$330,US$19 taxes and fees,4.2 km from downtown
+Barcelona,45 Times Barcelona Hotel,"Eixample, Barcelona",4.0,8.8,"2,600 reviews",Excellent,US$363,US$14 taxes and fees,100 m from downtown
+Barcelona,Hotel Balmoral,"Sarrià-St. Gervasi, Barcelona",4.0,8.4,"1,579 reviews",Very Good,US$154,US$14 taxes and fees,1.6 km from downtown
+Barcelona,Ikonik Anglí,"Sarrià-St. Gervasi, Barcelona",4.0,8.5,"1,425 reviews",Very Good,US$159,US$14 taxes and fees,4.3 km from downtown
+Barcelona,Petit Palace Trencadis,"Eixample, Barcelona",4.0,8.1,"2,309 reviews",Very Good,US$185,US$14 taxes and fees,1.1 km from downtown
+Barcelona,Twentytu Hostel Barcelona,"Sant Martí, Barcelona",,7.8,"1,148 reviews",Good,US$133,US$13 taxes and fees,2 km from downtown
+Barcelona,Catalonia Park Güell,"Gràcia, Barcelona",3.0,8.0,"5,757 reviews",Very Good,US$138,US$13 taxes and fees,3.7 km from downtown
+Barcelona,Hostal Fernando,"Ciutat Vella, Barcelona",2.0,8.5,"4,909 reviews",Very Good,US$163,US$13 taxes and fees,0.8 km from downtown
+Barcelona,Suite Home Sagrada Familia,"Eixample, Barcelona",,8.6,693 reviews,Excellent,US$460,US$16 taxes and fees,2.2 km from downtown
+Barcelona,Blue Barcelona,"Sarrià-St. Gervasi, Barcelona",,8.0,"1,025 reviews",Very Good,US$227,US$15 taxes and fees,2.1 km from downtown
+Barcelona,Eurostars Monumental,"Eixample, Barcelona",4.0,8.6,"1,842 reviews",Excellent,US$250,US$14 taxes and fees,1.7 km from downtown
+Barcelona,Hotel Cantón,"Ciutat Vella, Barcelona",1.0,8.4,"3,942 reviews",Very Good,US$133,US$13 taxes and fees,1.2 km from downtown
+Barcelona,Occidental Atenea Mar - Adults Only,"Sant Martí, Barcelona",4.0,8.4,"3,338 reviews",Very Good,US$274,US$14 taxes and fees,3.9 km from downtown
+Barcelona,Cuatro Naciones,"Ciutat Vella, Barcelona",2.0,8.3,"4,132 reviews",Very Good,US$183,US$13 taxes and fees,1 km from downtown
+Barcelona,Hostal Nova Barcelona,"Sants-Montjuïc, Barcelona",,8.6,"1,791 reviews",Excellent,US$120,US$13 taxes and fees,3.7 km from downtown
+Barcelona,W Barcelona,"Ciutat Vella, Barcelona",5.0,8.6,"4,219 reviews",Excellent,US$485,US$67 taxes and fees,2.6 km from downtown
+Barcelona,Apartments Sixtyfour,"Eixample, Barcelona",,9.4,"1,286 reviews",Wonderful,US$481,US$16 taxes and fees,0.8 km from downtown
+Barcelona,08028 Apartments,"Les Corts, Barcelona",,8.8,"4,062 reviews",Excellent,US$270,US$16 taxes and fees,3.3 km from downtown
+Barcelona,B-Garden BCN,"Eixample, Barcelona",2.0,9.1,"1,522 reviews",Wonderful,US$204,US$13 taxes and fees,0.8 km from downtown
+Barcelona,Hotel Rec Barcelona - Adults Only,"Ciutat Vella, Barcelona",3.0,8.7,"3,340 reviews",Excellent,US$197,US$13 taxes and fees,0.9 km from downtown
+Barcelona,Grupotel Gravina,"Ciutat Vella, Barcelona",3.0,8.4,"4,578 reviews",Very Good,US$174,US$13 taxes and fees,400 m from downtown
+Barcelona,Olivia Balmes Hotel,"Eixample, Barcelona",4.0,9.3,"2,053 reviews",Wonderful,US$272,US$14 taxes and fees,1.1 km from downtown
+Barcelona,Hotel Derby,"Les Corts, Barcelona",4.0,8.1,"1,971 reviews",Very Good,US$151,US$14 taxes and fees,2.4 km from downtown
+Barcelona,Ikonik Ramblas,"Ciutat Vella, Barcelona",4.0,8.1,"1,994 reviews",Very Good,US$236,US$14 taxes and fees,1.1 km from downtown
+Barcelona,C211 Barcelona Apartments,"Sarrià-St. Gervasi, Barcelona",,9.0,"1,294 reviews",Wonderful,US$414,US$73 taxes and fees,2.1 km from downtown
+Barcelona,Hotel El Call,"Ciutat Vella, Barcelona",1.0,7.4,"2,407 reviews",Good,US$161,US$13 taxes and fees,0.7 km from downtown
+Barcelona,B Hotel,"Eixample, Barcelona",3.0,8.5,"3,248 reviews",Very Good,US$164,US$13 taxes and fees,2 km from downtown
+Barcelona,Aparthotel Bcn Montjuic,"Sants-Montjuïc, Barcelona",3.0,8.5,"4,142 reviews",Very Good,US$151,US$13 taxes and fees,2.9 km from downtown
+Barcelona,Bonanova Suite,"Sarrià-St. Gervasi, Barcelona",3.0,8.4,"1,120 reviews",Very Good,US$114,US$13 taxes and fees,3.5 km from downtown
+Barcelona,Catalonia Port,"Ciutat Vella, Barcelona",4.0,8.9,"1,444 reviews",Excellent,US$230,US$14 taxes and fees,1.2 km from downtown
+Barcelona,Citadines Ramblas Barcelona,"Ciutat Vella, Barcelona",3.0,8.7,"3,676 reviews",Excellent,US$226,US$13 taxes and fees,400 m from downtown
+Barcelona,Axel Hotel Barcelona - Adults Only,"Eixample, Barcelona",4.0,8.1,"2,848 reviews",Very Good,US$212,US$14 taxes and fees,0.8 km from downtown
+Barcelona,Europark,"Eixample, Barcelona",3.0,8.8,"3,740 reviews",Excellent,US$198,US$13 taxes and fees,1 km from downtown
+Barcelona,HCC St. Moritz,"Eixample, Barcelona",4.0,8.6,"1,093 reviews",Excellent,US$214,US$14 taxes and fees,450 m from downtown
+Barcelona,Hotel Jazz,"Eixample, Barcelona",3.0,8.9,"3,175 reviews",Excellent,US$241,US$13 taxes and fees,400 m from downtown
+Barcelona,Mercure Barcelona Condor,"Sarrià-St. Gervasi, Barcelona",4.0,8.1,"2,340 reviews",Very Good,US$197,US$14 taxes and fees,2.5 km from downtown
+Barcelona,Hotel El Palace Barcelona,"Eixample, Barcelona",5.0,9.4,"1,878 reviews",Wonderful,US$702,US$19 taxes and fees,500 m from downtown
+Barcelona,Vilana Hotel Boutique,"Sarrià-St. Gervasi, Barcelona",4.0,8.2,"1,108 reviews",Very Good,US$122,US$14 taxes and fees,4 km from downtown
+Barcelona,Casa Gracia,"Gràcia, Barcelona",,8.2,"7,472 reviews",Very Good,US$203,US$13 taxes and fees,1.4 km from downtown
+Barcelona,Hesperia Barcelona Presidente,"Sarrià-St. Gervasi, Barcelona",4.0,8.6,"4,033 reviews",Excellent,US$206,US$14 taxes and fees,1.9 km from downtown
+Barcelona,Eixample Building Apartments by Mercedes Heritage,"Eixample, Barcelona",,8.8,"1,191 reviews",Excellent,US$368,US$16 taxes and fees,1.5 km from downtown
+Barcelona,Sixties Ramblas,"Ciutat Vella, Barcelona",3.0,8.4,"4,779 reviews",Very Good,US$233,US$13 taxes and fees,1.2 km from downtown
+Barcelona,Barcelona Pere Tarrés Youth Hostel,"Les Corts, Barcelona",,7.7,"3,783 reviews",Good,US$323,US$13 taxes and fees,3 km from downtown
+Barcelona,Fontanella Green House,"Ciutat Vella, Barcelona",2.0,8.0,"1,478 reviews",Very Good,US$165,US$13 taxes and fees,300 m from downtown
+Barcelona,Hostal Bejar,"Sants-Montjuïc, Barcelona",1.0,7.6,"3,078 reviews",Good,US$124,US$13 taxes and fees,2.3 km from downtown
+Barcelona,Pol & Grace Hotel,"Sarrià-St. Gervasi, Barcelona",4.0,8.2,"2,369 reviews",Very Good,US$161,US$14 taxes and fees,2.5 km from downtown
+Barcelona,Catalonia Park Putxet,"Sarrià-St. Gervasi, Barcelona",4.0,8.1,"4,910 reviews",Very Good,US$150,US$14 taxes and fees,3.1 km from downtown
+Barcelona,Hotel Midmost by Majestic Hotel Group,"Ciutat Vella, Barcelona",4.0,8.5,"1,562 reviews",Very Good,US$214,US$14 taxes and fees,350 m from downtown
+Barcelona,Allegro Barcelona,"Eixample, Barcelona",3.0,8.7,"2,373 reviews",Excellent,US$212,US$13 taxes and fees,1.3 km from downtown
+Barcelona,"Room Mate Anna, Barcelona","Eixample, Barcelona",4.0,8.8,"4,278 reviews",Excellent,US$252,US$14 taxes and fees,0.7 km from downtown
+Barcelona,Hotel Santa Marta,"Ciutat Vella, Barcelona",2.0,8.7,"2,705 reviews",Excellent,US$165,US$13 taxes and fees,1.3 km from downtown
+Barcelona,Hotel Granvia,"Eixample, Barcelona",3.0,8.8,"1,720 reviews",Excellent,US$317,US$13 taxes and fees,350 m from downtown
+Barcelona,Petit Palace Eixample,"Eixample, Barcelona",4.0,8.2,"1,951 reviews",Very Good,US$204,US$14 taxes and fees,0.8 km from downtown
+Barcelona,"Room Mate Carla, Barcelona","Eixample, Barcelona",4.0,8.7,"3,179 reviews",Excellent,US$248,US$14 taxes and fees,1.1 km from downtown
+Barcelona,Gaudi Sagrada Familia,"Eixample, Barcelona",,7.6,"2,196 reviews",Good,US$155,US$16 taxes and fees,2 km from downtown
+Barcelona,Hostal Santa Ana,"Ciutat Vella, Barcelona",,7.6,"1,711 reviews",Good,US$80,US$21 taxes and fees,250 m from downtown
+Barcelona,Grupotel Gran Via 678,"Eixample, Barcelona",4.0,8.4,"4,659 reviews",Very Good,US$226,US$14 taxes and fees,0.6 km from downtown
+Barcelona,Hostal Balmes Centro,"Eixample, Barcelona",2.0,7.3,"1,043 reviews",Good,US$80,US$16 taxes and fees,0.9 km from downtown
+Barcelona,Casa Camper Barcelona,"Ciutat Vella, Barcelona",4.0,9.3,"1,222 reviews",Wonderful,US$231,US$14 taxes and fees,450 m from downtown
+Barcelona,HCC Regente,"Eixample, Barcelona",4.0,8.5,522 reviews,Very Good,US$200,US$14 taxes and fees,0.9 km from downtown
+Barcelona,Green House Hotel,"Eixample, Barcelona",3.0,7.6,809 reviews,Good,US$160,US$13 taxes and fees,1.7 km from downtown
+Barcelona,Ilunion Auditori,"Eixample, Barcelona",3.0,8.4,"5,152 reviews",Very Good,US$161,US$13 taxes and fees,1.3 km from downtown
+Barcelona,Hostal Marenostrum,"Ciutat Vella, Barcelona",2.0,8.4,"2,491 reviews",Very Good,US$118,US$13 taxes and fees,0.7 km from downtown
+Barcelona,Castro Exclusive Residences Sant Pau,"Horta-Guinardó, Barcelona",,7.3,722 reviews,Good,US$340,US$21 taxes and fees,3.3 km from downtown
+Barcelona,Hotel Pelayo,"Eixample, Barcelona",1.0,8.1,"1,918 reviews",Very Good,US$149,US$13 taxes and fees,350 m from downtown
+Barcelona,Melia Barcelona Sarriá,"Les Corts, Barcelona",5.0,8.3,"1,495 reviews",Very Good,US$206,US$19 taxes and fees,2.4 km from downtown
+Barcelona,H Regas Adults Only,"Sarrià-St. Gervasi, Barcelona",2.0,7.6,"3,794 reviews",Good,US$144,US$13 taxes and fees,2 km from downtown
+Barcelona,Ecozentric,"Eixample, Barcelona",,7.5,"1,573 reviews",Good,US$169,US$13 taxes and fees,500 m from downtown
+Barcelona,Easy Sants by Bossh! Hotels,"Sants-Montjuïc, Barcelona",,7.2,"1,307 reviews",Good,US$101,US$13 taxes and fees,2.9 km from downtown
+Barcelona,Hotel Aneto,"Ciutat Vella, Barcelona",1.0,7.8,"1,684 reviews",Good,US$109,US$13 taxes and fees,0.6 km from downtown
+Barcelona,Leevin Student Barcelona,"Sarrià-St. Gervasi, Barcelona",,8.8,"1,092 reviews",Excellent,US$84,US$13 taxes and fees,3.6 km from downtown
+Barcelona,"Room Mate Collection Gerard, Barcelona","Eixample, Barcelona",4.0,8.7,"2,735 reviews",Excellent,US$252,US$14 taxes and fees,0.7 km from downtown
+Barcelona,Cosmo Apartments Rambla Catalunya,"Eixample, Barcelona",,8.8,547 reviews,Excellent,US$980,US$16 taxes and fees,0.6 km from downtown
+Barcelona,1881 Barcelona Gran Rosellon Hotel,"Eixample, Barcelona",4.0,8.0,"2,290 reviews",Very Good,US$193,US$14 taxes and fees,1.3 km from downtown
+Barcelona,Standbyme Ramblas,"Ciutat Vella, Barcelona",2.0,8.6,"2,030 reviews",Excellent,US$204,US$13 taxes and fees,0.6 km from downtown
+Barcelona,Catalonia Albeniz,"Sant Martí, Barcelona",3.0,8.4,"2,760 reviews",Very Good,US$166,US$13 taxes and fees,2.7 km from downtown
+Barcelona,Ibis Barcelona Plaza Glòries 22@,"Sant Martí, Barcelona",2.0,8.3,"4,747 reviews",Very Good,US$141,US$13 taxes and fees,2.6 km from downtown
+Barcelona,BCN Urbaness Hotels Del Comte,"Eixample, Barcelona",2.0,7.7,976 reviews,Good,US$142,US$13 taxes and fees,1.2 km from downtown
+Barcelona,Central and Basic Universitat for YOUNG HOSTEL,"Ciutat Vella, Barcelona",1.0,7.6,"3,868 reviews",Good,US$104,US$13 taxes and fees,0.6 km from downtown
+Barcelona,Abba Sants,"Sants-Montjuïc, Barcelona",4.0,8.3,"2,163 reviews",Very Good,US$135,US$14 taxes and fees,2.6 km from downtown
+Barcelona,HCC Taber,"Eixample, Barcelona",3.0,8.7,"1,793 reviews",Excellent,US$177,US$13 taxes and fees,0.7 km from downtown
+Barcelona,Ilunion Barcelona,"Sant Martí, Barcelona",4.0,8.6,"6,268 reviews",Excellent,US$235,US$14 taxes and fees,3 km from downtown
+Barcelona,Casa Lit Barcelona,"Ciutat Vella, Barcelona",3.0,8.2,"3,887 reviews",Very Good,US$166,US$13 taxes and fees,1.3 km from downtown
+Barcelona,Hotel Glòries,"Eixample, Barcelona",3.0,8.0,"2,680 reviews",Very Good,US$166,US$13 taxes and fees,1.9 km from downtown
+Barcelona,Monument Hotel,"Eixample, Barcelona",5.0,9.0,988 reviews,Wonderful,US$496,US$19 taxes and fees,1 km from downtown
+Barcelona,Renaissance Barcelona Hotel,"Eixample, Barcelona",5.0,8.2,175 reviews,Very Good,US$298,US$49 taxes and fees,0.6 km from downtown
+Barcelona,"Labtwentytwo Barcelona, a Tribute Portfolio Hotel by Marriott","Sant Martí, Barcelona",4.0,8.4,422 reviews,Very Good,US$220,US$14 taxes and fees,3.4 km from downtown
+Barcelona,Hotel Acta Azul Barcelona,"Sants-Montjuïc, Barcelona",3.0,8.4,803 reviews,Very Good,US$196,US$13 taxes and fees,2.5 km from downtown
+Barcelona,"Paseo de Gracia Hotel, Sonder by Marriott Bonvoy","Eixample, Barcelona",5.0,8.1,"2,924 reviews",Very Good,US$396,US$9 taxes and fees,0.5 km from downtown
+Barcelona,"Cotton House Hotel, Autograph Collection","Eixample, Barcelona",5.0,8.1,67 reviews,Very Good,US$495,US$69 taxes and fees,500 m from downtown
+Barcelona,Hotel Lincoln Lounge,"Sarrià-St. Gervasi, Barcelona",3.0,8.2,381 reviews,Very Good,US$146,US$13 taxes and fees,2.2 km from downtown
+Barcelona,Ilunion Almirante,"Ciutat Vella, Barcelona",4.0,7.5,"2,841 reviews",Good,US$207,US$14 taxes and fees,0.5 km from downtown
+Barcelona,Urbany Hostel BCN GO!,"Eixample, Barcelona",,7.2,"2,541 reviews",Good,US$127,US$13 taxes and fees,0.8 km from downtown
+Barcelona,Catalonia Mikado,"Sarrià-St. Gervasi, Barcelona",3.0,8.2,"2,659 reviews",Very Good,US$138,US$13 taxes and fees,4 km from downtown
+Barcelona,Catalonia Castellnou,"Sarrià-St. Gervasi, Barcelona",3.0,8.3,"2,254 reviews",Very Good,US$133,US$13 taxes and fees,3.6 km from downtown
+Barcelona,"Room Mate Pau, Barcelona","Eixample, Barcelona",3.0,9.1,"4,076 reviews",Wonderful,US$277,US$13 taxes and fees,200 m from downtown
+Barcelona,Onix Liceo,"Ciutat Vella, Barcelona",3.0,8.2,"3,241 reviews",Very Good,US$180,US$13 taxes and fees,1 km from downtown
+Barcelona,Isabella's House,"Sarrià-St. Gervasi, Barcelona",,8.4,"1,425 reviews",Very Good,US$190,US$16 taxes and fees,2.9 km from downtown
+Barcelona,Amra Barcelona Caspe,"Eixample, Barcelona",2.0,8.5,"1,187 reviews",Very Good,US$162,US$15 taxes and fees,300 m from downtown
+Barcelona,Hostal Operaramblas,"Ciutat Vella, Barcelona",2.0,8.8,"6,014 reviews",Excellent,US$175,US$13 taxes and fees,0.8 km from downtown
+Barcelona,Hotel Alimara,"Horta-Guinardó, Barcelona",4.0,8.4,"2,768 reviews",Very Good,US$137,US$14 taxes and fees,5.5 km from downtown
+Barcelona,Happy Apartments,"Ciutat Vella, Barcelona",,8.6,"2,713 reviews",Excellent,US$193,US$85 taxes and fees,1 km from downtown
+Barcelona,Hotel Ciutadella Barcelona,"Ciutat Vella, Barcelona",4.0,8.7,"1,430 reviews",Excellent,US$230,US$14 taxes and fees,1.3 km from downtown
+Barcelona,ibis Styles Barcelona City Bogatell,"Sant Martí, Barcelona",2.0,8.5,"5,162 reviews",Very Good,US$205,US$13 taxes and fees,2.1 km from downtown
+Barcelona,Hotel Alguer Camp Nou,"Les Corts, Barcelona",2.0,8.2,"3,843 reviews",Very Good,US$101,US$13 taxes and fees,4.5 km from downtown
+Barcelona,Senator Barcelona Apartments,"Sarrià-St. Gervasi, Barcelona",,7.1,"1,305 reviews",Good,US$167,US$13 taxes and fees,2.6 km from downtown
+Barcelona,ITC Barcelona By Soho Boutique,"Eixample, Barcelona",2.0,6.7,"1,132 reviews",Review score,US$144,US$13 taxes and fees,400 m from downtown
+Barcelona,Casa Maca Guest House,"Eixample, Barcelona",,7.5,"1,022 reviews",Good,US$116,US$13 taxes and fees,1.2 km from downtown
+Barcelona,The Corner Hotel,"Eixample, Barcelona",4.0,8.8,"1,492 reviews",Excellent,US$263,US$14 taxes and fees,1.2 km from downtown
+Barcelona,Sunotel Aston,"Eixample, Barcelona",3.0,7.7,"1,678 reviews",Good,US$164,US$13 taxes and fees,1.9 km from downtown
+Barcelona,Hotel BESTPRICE Diagonal,"Sant Martí, Barcelona",1.0,8.5,"3,302 reviews",Very Good,US$114,US$13 taxes and fees,4.1 km from downtown
+Barcelona,Casa Lolita,"Eixample, Barcelona",,8.7,558 reviews,Excellent,US$159,US$13 taxes and fees,0.7 km from downtown
+Barcelona,Hotel Oasis,"Ciutat Vella, Barcelona",2.0,8.5,"4,711 reviews",Very Good,US$205,US$13 taxes and fees,1.3 km from downtown
+Barcelona,NH Barcelona Diagonal Center,"Sant Martí, Barcelona",3.0,8.3,"1,888 reviews",Very Good,US$161,US$13 taxes and fees,2.2 km from downtown
+Barcelona,Hotel Lyon,"Ciutat Vella, Barcelona",1.0,7.4,"1,110 reviews",Good,US$152,US$13 taxes and fees,1.3 km from downtown
+Barcelona,Hotel España Ramblas,"Ciutat Vella, Barcelona",4.0,8.2,973 reviews,Very Good,US$292,US$14 taxes and fees,0.8 km from downtown
+Barcelona,Petit Palace Museum,"Eixample, Barcelona",4.0,8.3,"2,577 reviews",Very Good,US$351,US$14 taxes and fees,450 m from downtown
+Barcelona,Hotel Soho,"Eixample, Barcelona",3.0,8.5,"2,249 reviews",Very Good,US$219,US$13 taxes and fees,0.9 km from downtown
+Barcelona,Casa Pince,"Ciutat Vella, Barcelona",3.0,9.0,903 reviews,Wonderful,US$231,US$13 taxes and fees,0.8 km from downtown
+Barcelona,Hotel Casa Sagnier,"Eixample, Barcelona",5.0,9.3,"1,509 reviews",Wonderful,US$513,US$19 taxes and fees,1.2 km from downtown
+Barcelona,Leonardo Royal Hotel Barcelona Forum,"Sant Martí, Barcelona",4.0,8.0,"1,338 reviews",Very Good,US$149,US$14 taxes and fees,4.8 km from downtown
+Barcelona,Niu Barcelona Hotel,"Ciutat Vella, Barcelona",3.0,8.0,"1,175 reviews",Very Good,US$197,US$13 taxes and fees,0.9 km from downtown
+Barcelona,H10 Cubik 4* Sup,"Ciutat Vella, Barcelona",4.0,9.0,"1,933 reviews",Wonderful,US$242,US$14 taxes and fees,300 m from downtown
+Barcelona,Attica 21 Barcelona Mar,"Sant Martí, Barcelona",4.0,8.3,937 reviews,Very Good,US$214,US$14 taxes and fees,4 km from downtown
+Barcelona,Grand Hyatt Barcelona,"Les Corts, Barcelona",5.0,8.6,"4,743 reviews",Excellent,"US$1,038",US$19 taxes and fees,3.9 km from downtown
+Barcelona,Hostal Ramos,"Ciutat Vella, Barcelona",3.0,7.8,"3,989 reviews",Good,US$121,US$13 taxes and fees,0.7 km from downtown
+Barcelona,H10 Urquinaona Plaza,"Eixample, Barcelona",4.0,8.8,"1,192 reviews",Excellent,US$273,US$14 taxes and fees,300 m from downtown
+Barcelona,Hotel Sagrada Familia,"Eixample, Barcelona",3.0,8.1,"2,754 reviews",Very Good,US$207,US$13 taxes and fees,2.1 km from downtown
+Barcelona,Hotel 54 Barceloneta,"Ciutat Vella, Barcelona",3.0,8.6,"2,365 reviews",Excellent,US$298,US$13 taxes and fees,1.9 km from downtown
+Barcelona,Ilunion Les Corts Spa,"Les Corts, Barcelona",4.0,8.3,"7,298 reviews",Very Good,US$207,US$14 taxes and fees,4.8 km from downtown
+Barcelona,Le Meridien Barcelona,"Ciutat Vella, Barcelona",5.0,7.9,344 reviews,Good,US$404,US$59 taxes and fees,400 m from downtown
+Barcelona,TOC Hostel Barcelona,"Eixample, Barcelona",,8.5,"6,237 reviews",Very Good,US$270,US$13 taxes and fees,0.7 km from downtown
+Barcelona,BYPILLOW Twenty,"Ciutat Vella, Barcelona",3.0,8.3,993 reviews,Very Good,US$187,US$13 taxes and fees,0.6 km from downtown
+Barcelona,"Sir Victor Hotel, part of Sircle Collection","Eixample, Barcelona",5.0,8.2,438 reviews,Very Good,US$365,US$19 taxes and fees,1.3 km from downtown
+Barcelona,Hostalet de Barcelona,"Eixample, Barcelona",,8.0,"2,038 reviews",Very Good,US$118,US$13 taxes and fees,1.6 km from downtown
+Barcelona,Hotel Brummell,"Sants-Montjuïc, Barcelona",4.0,9.1,923 reviews,Wonderful,US$173,US$14 taxes and fees,1.8 km from downtown
+Barcelona,SLS Barcelona,"Forum Beach , Barcelona",5.0,8.6,355 reviews,Excellent,US$386,US$8 taxes and fees,6.1 km from downtown
+Barcelona,H10 Raco del Pi,"Ciutat Vella, Barcelona",3.0,8.7,826 reviews,Excellent,US$277,US$13 taxes and fees,0.5 km from downtown
+Barcelona,SM Hotel Teatre Auditori,"Eixample, Barcelona",3.0,8.7,"2,730 reviews",Excellent,US$137,US$13 taxes and fees,1.8 km from downtown
+Barcelona,The One Barcelona GL,"Eixample, Barcelona",5.0,9.1,"1,117 reviews",Wonderful,US$555,US$19 taxes and fees,1.2 km from downtown
+Barcelona,The Central House Barcelona Gracia,"Eixample, Barcelona",,8.6,"2,570 reviews",Excellent,US$202,US$13 taxes and fees,1.4 km from downtown
+Barcelona,Hostal Sol y K,"Ciutat Vella, Barcelona",2.0,7.5,"1,629 reviews",Good,US$190,US$13 taxes and fees,0.9 km from downtown
+Barcelona,Hotel Cortes Rambla,"Ciutat Vella, Barcelona",3.0,8.1,"2,627 reviews",Very Good,US$206,US$13 taxes and fees,200 m from downtown
+Barcelona,Feelathome Plaza Apartments,"Sants-Montjuïc, Barcelona",,8.6,"2,561 reviews",Excellent,US$239,US$16 taxes and fees,2.7 km from downtown
+Barcelona,Hotel Gótico,"Ciutat Vella, Barcelona",4.0,8.8,"1,930 reviews",Excellent,US$198,US$14 taxes and fees,0.8 km from downtown
+Barcelona,Hotel 1898,"Ciutat Vella, Barcelona",4.0,8.9,"4,124 reviews",Excellent,US$350,US$14 taxes and fees,400 m from downtown
+Barcelona,Gran Hotel Barcino,"Ciutat Vella, Barcelona",4.0,8.7,"1,285 reviews",Excellent,US$233,US$14 taxes and fees,0.8 km from downtown
+Barcelona,H10 Casa Mimosa 4* Sup,"Eixample, Barcelona",4.0,9.3,911 reviews,Wonderful,US$405,US$14 taxes and fees,1.2 km from downtown
+Barcelona,Hotel Paseo de Gracia,"Eixample, Barcelona",1.0,8.8,"1,083 reviews",Excellent,US$207,US$13 taxes and fees,1.2 km from downtown
+Barcelona,Chic & Basic Lemon Boutique Hotel,"Ciutat Vella, Barcelona",2.0,8.4,"1,788 reviews",Very Good,US$142,US$13 taxes and fees,450 m from downtown
+Barcelona,Atenea Rekord Suites Barcelona,"Sarrià-St. Gervasi, Barcelona",4.0,8.6,937 reviews,Excellent,US$192,US$14 taxes and fees,2.5 km from downtown
+Barcelona,Circa 1905,"Eixample, Barcelona",,9.3,"1,033 reviews",Wonderful,US$300,US$13 taxes and fees,1.1 km from downtown
+Barcelona,The Barcelona EDITION,"Ciutat Vella, Barcelona",5.0,8.5,161 reviews,Very Good,US$521,US$71 taxes and fees,0.7 km from downtown
+Barcelona,H10 Art Gallery 4* Sup,"Eixample, Barcelona",4.0,8.6,"1,410 reviews",Excellent,US$198,US$14 taxes and fees,1.2 km from downtown
+Barcelona,Acacia Suite,"Eixample, Barcelona",4.0,8.1,907 reviews,Very Good,US$156,US$14 taxes and fees,1.6 km from downtown
+Barcelona,Pensión 45,"Ciutat Vella, Barcelona",1.0,6.7,"2,859 reviews",Review score,US$92,US$13 taxes and fees,300 m from downtown
+Barcelona,Hotel Denit Barcelona,"Ciutat Vella, Barcelona",3.0,8.4,852 reviews,Very Good,US$212,US$13 taxes and fees,250 m from downtown
+Barcelona,Cien,"Eixample, Barcelona",,8.3,997 reviews,Very Good,US$164,US$13 taxes and fees,0.6 km from downtown
+Barcelona,Hotel Well and Come Barcelona,"Eixample, Barcelona",4.0,8.9,"1,952 reviews",Excellent,US$200,US$14 taxes and fees,1.4 km from downtown
+Barcelona,BcnStop Sagrada Familia,"Horta-Guinardó, Barcelona",,8.2,"1,250 reviews",Very Good,US$197,US$22 taxes and fees,2.7 km from downtown
+Barcelona,BacHome Terrace B&B,"Eixample, Barcelona",,8.5,"1,052 reviews",Very Good,US$184,US$13 taxes and fees,0.6 km from downtown
+Barcelona,ARCELON HOTEL - From 2023,"Sant Andreu, Barcelona",4.0,8.8,"1,959 reviews",Excellent,US$159,US$14 taxes and fees,3.5 km from downtown
+Barcelona,Hostal Europa,"Ciutat Vella, Barcelona",1.0,7.8,"7,132 reviews",Good,US$124,US$13 taxes and fees,0.7 km from downtown
+Barcelona,BYPILLOW Ramblas,"Ciutat Vella, Barcelona",,8.0,994 reviews,Very Good,US$170,US$13 taxes and fees,1.2 km from downtown
+Barcelona,Dalia Ramblas,"Ciutat Vella, Barcelona",3.0,7.9,"2,873 reviews",Good,US$184,US$13 taxes and fees,0.8 km from downtown
+Barcelona,SmartRoom Barcelona,"Sants-Montjuïc, Barcelona",,8.6,"1,693 reviews",Excellent,US$115,US$13 taxes and fees,3.2 km from downtown
+Barcelona,Alma Barcelona GL,"Eixample, Barcelona",5.0,9.0,415 reviews,Wonderful,US$512,US$19 taxes and fees,1 km from downtown
+Barcelona,ICON Bcn,"Eixample, Barcelona",4.0,8.7,"1,986 reviews",Excellent,US$417,US$14 taxes and fees,450 m from downtown
+Barcelona,Hotel Miramar Barcelona GL,"Sants-Montjuïc, Barcelona",5.0,7.8,"1,469 reviews",Good,US$389,US$19 taxes and fees,1.9 km from downtown
+Barcelona,Mercer Hotel Barcelona,"Ciutat Vella, Barcelona",5.0,8.9,263 reviews,Excellent,US$588,US$19 taxes and fees,0.9 km from downtown
+Barcelona,Fisa Rentals Gran Via Apartments,"Eixample, Barcelona",,8.9,"1,344 reviews",Excellent,US$252,US$14 taxes and fees,500 m from downtown
+Barcelona,HCC Montblanc,"Ciutat Vella, Barcelona",3.0,8.6,"2,050 reviews",Excellent,US$215,US$13 taxes and fees,300 m from downtown
+Barcelona,Arya Stadium Hotel,"Sants-Montjuïc, Barcelona",3.0,8.3,"2,611 reviews",Very Good,US$163,US$13 taxes and fees,4 km from downtown
+Barcelona,Mayerling Bisbe Urquinaona,"Eixample, Barcelona",,8.3,"1,283 reviews",Very Good,US$219,US$16 taxes and fees,400 m from downtown
+Barcelona,Hostal Mont Thabor,"Ciutat Vella, Barcelona",2.0,5.9,"1,376 reviews",Review score,US$92,US$13 taxes and fees,0.7 km from downtown
+Barcelona,Aparthotel Atenea Barcelona,"Les Corts, Barcelona",4.0,8.4,"2,737 reviews",Very Good,US$141,US$14 taxes and fees,3.4 km from downtown
+Barcelona,Acevi Villarroel,"Eixample, Barcelona",4.0,8.3,"4,348 reviews",Very Good,US$190,US$14 taxes and fees,1 km from downtown
+Barcelona,Bailén Green House,"Gràcia, Barcelona",,7.7,683 reviews,Good,US$157,US$13 taxes and fees,1.6 km from downtown
+Barcelona,"Hotel Gran Derby Suites, a Small Luxury Hotel of the World","Les Corts, Barcelona",4.0,8.3,897 reviews,Very Good,US$170,US$14 taxes and fees,2.3 km from downtown
+Barcelona,chic&basic Reding,"Ciutat Vella, Barcelona",3.0,8.2,"1,311 reviews",Very Good,US$156,US$13 taxes and fees,400 m from downtown
+Barcelona,Hostal Levante Barcelona,"Ciutat Vella, Barcelona",2.0,8.0,"5,445 reviews",Very Good,US$129,US$13 taxes and fees,0.8 km from downtown
+Barcelona,Hotel Lugano Barcelona,"Eixample, Barcelona",3.0,8.8,"2,363 reviews",Excellent,US$144,US$13 taxes and fees,1.8 km from downtown
+Barcelona,Suites Avenue,"Eixample, Barcelona",,9.1,"1,068 reviews",Wonderful,US$359,US$16 taxes and fees,1 km from downtown
+Barcelona,Eco Boutique Hostal Grau,"Ciutat Vella, Barcelona",2.0,9.0,"1,231 reviews",Wonderful,US$199,US$13 taxes and fees,300 m from downtown
+Barcelona,Aparthotel Bertrán,"Sarrià-St. Gervasi, Barcelona",3.0,8.5,"1,150 reviews",Very Good,US$176,US$13 taxes and fees,3.6 km from downtown
+Barcelona,H10 Itaca,"Eixample, Barcelona",4.0,8.2,"1,009 reviews",Very Good,US$150,US$14 taxes and fees,2.2 km from downtown
+Barcelona,Happy People Ramblas Harbour Apartments,"Sants-Montjuïc, Barcelona",,8.1,906 reviews,Very Good,US$211,US$16 taxes and fees,1.6 km from downtown
+Barcelona,Hostal Paris,"Ciutat Vella, Barcelona",,8.0,"6,028 reviews",Very Good,US$173,US$13 taxes and fees,0.7 km from downtown
+Barcelona,Ant Hostel Barcelona,"Sant Martí, Barcelona",,7.0,"2,476 reviews",Good,US$175,US$13 taxes and fees,1.3 km from downtown
+Barcelona,Apartaments-Hotel Hispanos 7 Suiza,"Eixample, Barcelona",4.0,9.0,"1,620 reviews",Wonderful,US$373,US$16 taxes and fees,1.8 km from downtown
+Barcelona,LucasLand Apartments Barcelona,"Eixample, Barcelona",,9.0,519 reviews,Wonderful,US$163,US$114 taxes and fees,1.8 km from downtown
+Barcelona,Ilunion Bel-Art,"Horta-Guinardó, Barcelona",4.0,8.3,"3,822 reviews",Very Good,US$221,US$14 taxes and fees,2.6 km from downtown
+Barcelona,Hotel SB Glow 4 Sup,"Sant Martí, Barcelona",4.0,8.4,"5,530 reviews",Very Good,US$196,US$14 taxes and fees,2.4 km from downtown
+Barcelona,Catalunya,"Ciutat Vella, Barcelona",2.0,8.2,"3,016 reviews",Very Good,US$254,US$13 taxes and fees,250 m from downtown
+Barcelona,"Hotel Bagués, a Small Luxury Hotel of the World","Ciutat Vella, Barcelona",5.0,8.5,383 reviews,Very Good,US$340,US$19 taxes and fees,500 m from downtown
+Barcelona,Apartamentos DV,"Sants-Montjuïc, Barcelona",,8.7,"2,138 reviews",Excellent,US$144,US$13 taxes and fees,4 km from downtown
+Barcelona,Hotel Best Front Maritim,"Sant Martí, Barcelona",4.0,7.6,"2,569 reviews",Good,US$232,US$14 taxes and fees,4.1 km from downtown
+Barcelona,Hotel BESTPRICE Gracia,"Gràcia, Barcelona",1.0,8.5,"2,989 reviews",Very Good,US$137,US$13 taxes and fees,2.6 km from downtown
+Barcelona,Cosmo Apartments Sants,"Sants-Montjuïc, Barcelona",,8.2,"2,293 reviews",Very Good,US$234,US$16 taxes and fees,3 km from downtown
+Barcelona,Fontanella By BCN URBAN Rooms,"Ciutat Vella, Barcelona",,7.6,903 reviews,Good,US$165,US$13 taxes and fees,200 m from downtown
+Barcelona,Apartaments Independencia,"Sant Martí, Barcelona",,8.3,"2,419 reviews",Very Good,US$149,US$16 taxes and fees,2.6 km from downtown
+Barcelona,Mercer House Bòria BCN,"Ciutat Vella, Barcelona",4.0,8.1,192 reviews,Very Good,US$230,US$14 taxes and fees,0.8 km from downtown
+Barcelona,H10 Marina Barcelona,"Sant Martí, Barcelona",4.0,8.4,"2,167 reviews",Very Good,US$241,US$14 taxes and fees,2 km from downtown
+Barcelona,Arenas Atiram Hotel,"Les Corts, Barcelona",4.0,8.5,655 reviews,Very Good,US$137,US$14 taxes and fees,3.7 km from downtown
+Barcelona,Residència Erasmus Gracia,"Gràcia, Barcelona",,8.3,"5,241 reviews",Very Good,US$126,Includes taxes and fees,2.6 km from downtown
+Barcelona,Hostal Benidorm,"Ciutat Vella, Barcelona",2.0,8.2,"4,504 reviews",Very Good,US$317,US$13 taxes and fees,1 km from downtown
+Barcelona,Ola Living Sant Antoni Market,"Eixample, Barcelona",,8.1,192 reviews,Very Good,US$228,US$16 taxes and fees,1 km from downtown
+Barcelona,Alba Hotel,"Ciutat Vella, Barcelona",3.0,7.1,"1,554 reviews",Good,US$170,US$13 taxes and fees,0.8 km from downtown
+Barcelona,May Ramblas Hotel,"Ciutat Vella, Barcelona",3.0,7.4,"3,719 reviews",Good,US$230,US$13 taxes and fees,0.7 km from downtown
+Barcelona,Hotel Nuevo Triunfo,"Sants-Montjuïc, Barcelona",2.0,7.8,"2,168 reviews",Good,US$241,US$13 taxes and fees,1.5 km from downtown
+Barcelona,Ola Living Hostal Diagonal,"Sarrià-St. Gervasi, Barcelona",,7.3,953 reviews,Good,US$142,US$13 taxes and fees,1.9 km from downtown
+Barcelona,Urbany Hostel Barcelona,"Sant Martí, Barcelona",,7.4,"2,729 reviews",Good,US$175,US$13 taxes and fees,2.6 km from downtown
+Barcelona,Cosmopolitan Boutique Rambla,"Eixample, Barcelona",,8.4,912 reviews,Very Good,US$182,US$13 taxes and fees,1.1 km from downtown
+Barcelona,Barcelona Hotel Colonial,"Ciutat Vella, Barcelona",4.0,8.5,"2,131 reviews",Very Good,US$253,US$14 taxes and fees,1 km from downtown
+Barcelona,Close to Passeig de Gracia,"Eixample, Barcelona",,7.1,748 reviews,Good,US$190,US$13 taxes and fees,0.8 km from downtown
+Barcelona,Ibis Barcelona Centro (Sagrada Familia),"Eixample, Barcelona",2.0,8.5,"2,364 reviews",Very Good,US$181,US$13 taxes and fees,1.5 km from downtown
+Barcelona,Praktik Garden,"Eixample, Barcelona",2.0,8.3,"2,822 reviews",Very Good,US$161,US$13 taxes and fees,0.7 km from downtown
+Barcelona,Chic & Basic Tallers Hostal,"Ciutat Vella, Barcelona",,6.9,"1,319 reviews",Review score,US$121,US$13 taxes and fees,0.5 km from downtown
+Barcelona,H10 Casanova,"Eixample, Barcelona",4.0,8.9,"2,132 reviews",Excellent,US$241,US$14 taxes and fees,0.8 km from downtown
+Barcelona,Laramond Barcelona Rooms,"Nou Barris, Barcelona",,8.8,992 reviews,Excellent,US$132,US$13 taxes and fees,4.7 km from downtown
+Barcelona,Boutique Hotel H10 Catalunya Plaza,"Eixample, Barcelona",3.0,8.5,"1,503 reviews",Very Good,US$196,US$13 taxes and fees,100 m from downtown
+Barcelona,Alani Montjuic,"Eixample, Barcelona",,7.0,216 reviews,Good,US$75,US$13 taxes and fees,1.9 km from downtown
+Barcelona,Apartaments Marina - Abapart,"Eixample, Barcelona",,8.8,"2,164 reviews",Excellent,US$290,US$18 taxes and fees,2.1 km from downtown
+Barcelona,Hostal Oliveta Budget,"Sants-Montjuïc, Barcelona",2.0,8.4,182 reviews,Very Good,US$109,US$13 taxes and fees,1.5 km from downtown
+Barcelona,Decô Apartments Barcelona-Born St.,"Ciutat Vella, Barcelona",,9.4,71 reviews,Wonderful,US$253,US$56 taxes and fees,1.1 km from downtown
+Barcelona,ibis Styles Barcelona Centre,"Eixample, Barcelona",2.0,8.5,"1,258 reviews",Very Good,US$184,US$13 taxes and fees,1.2 km from downtown
+Barcelona,SM Hotel Sant Antoni,"Eixample, Barcelona",3.0,8.7,"2,965 reviews",Excellent,US$147,US$13 taxes and fees,1.5 km from downtown
+Barcelona,Aparthotel Allada 3*,"Ciutat Vella, Barcelona",,7.6,659 reviews,Good,US$198,US$13 taxes and fees,0.9 km from downtown
+Barcelona,Hotel SB Diagonal Zero 4 Sup,"Sant Martí, Barcelona",4.0,8.2,"6,946 reviews",Very Good,US$192,US$14 taxes and fees,5 km from downtown
+Barcelona,Ella Hostel Boqueria,"Ciutat Vella, Barcelona",,8.6,96 reviews,Excellent,US$142,US$13 taxes and fees,0.5 km from downtown
+Barcelona,Melia Barcelona Sky 4* Sup,"Sant Martí, Barcelona",4.0,8.3,"1,112 reviews",Very Good,US$263,US$14 taxes and fees,3.3 km from downtown
+Barcelona,Hostal Hera,"Ciutat Vella, Barcelona",1.0,7.6,"1,224 reviews",Good,US$109,US$13 taxes and fees,1.2 km from downtown
+Barcelona,Hotel Madanis,Barcelona,4.0,8.3,947 reviews,Very Good,US$163,US$14 taxes and fees,4.2 km from downtown
+Barcelona,Sant Jordi Apartments Sagrada Familia,"Sant Martí, Barcelona",,8.2,567 reviews,Very Good,US$241,US$16 taxes and fees,2.6 km from downtown
+Barcelona,"Casa Luz Hotel Plaça Universitat, Sonder by Marriott Bonvoy","Eixample, Barcelona",4.0,8.5,"2,798 reviews",Very Good,US$322,US$6 taxes and fees,450 m from downtown
+Barcelona,Eurohotel Diagonal Port,"Sant Martí, Barcelona",4.0,8.1,"5,991 reviews",Very Good,US$295,US$14 taxes and fees,3.6 km from downtown
+Barcelona,The Level at Melia Barcelona Sky,"Sant Martí, Barcelona",5.0,8.3,512 reviews,Very Good,US$300,US$19 taxes and fees,3.3 km from downtown
+Barcelona,Aspasios City Oasis Apartments,"Eixample, Barcelona",,9.0,412 reviews,Wonderful,US$350,US$16 taxes and fees,1.2 km from downtown
+Barcelona,Be Ramblas Guest House,"Ciutat Vella, Barcelona",1.0,6.8,475 reviews,Review score,US$91,US$13 taxes and fees,1.1 km from downtown
+Barcelona,Pensión San Ramón,"Ciutat Vella, Barcelona",1.0,6.9,"1,841 reviews",Review score,US$109,US$13 taxes and fees,1 km from downtown
+Barcelona,Hostal Aslyp 114,"Eixample, Barcelona",,8.9,"1,347 reviews",Excellent,US$174,US$13 taxes and fees,2.2 km from downtown
+Barcelona,Casa Lirio,"Ciutat Vella, Barcelona",2.0,7.8,"1,645 reviews",Good,US$178,US$13 taxes and fees,1.1 km from downtown
+Barcelona,Catalonia Barcelona Beach,"Sant Martí, Barcelona",4.0,8.3,418 reviews,Very Good,US$161,US$14 taxes and fees,3.7 km from downtown
+Barcelona,Hotel Sansi Barcelona,"Eixample, Barcelona",4.0,8.1,832 reviews,Very Good,US$306,US$14 taxes and fees,450 m from downtown
+Barcelona,Musik Boutique Hotel,"Ciutat Vella, Barcelona",3.0,9.1,"1,604 reviews",Wonderful,US$196,US$13 taxes and fees,0.7 km from downtown
+Barcelona,Aspasios Rambla Catalunya Apartments,"Eixample, Barcelona",,8.7,"1,716 reviews",Excellent,US$364,US$16 taxes and fees,0.5 km from downtown
+Barcelona,Umma Barcelona B&B Boutique,"Eixample, Barcelona",,8.2,451 reviews,Very Good,US$202,US$13 taxes and fees,1.8 km from downtown
+Barcelona,Casp 74 Apartments,"Eixample, Barcelona",,9.0,"2,812 reviews",Wonderful,US$391,US$16 taxes and fees,0.7 km from downtown
+Barcelona,We Boutique Hotel Barcelona,"Eixample, Barcelona",,9.2,447 reviews,Wonderful,US$355,US$13 taxes and fees,0.9 km from downtown
+Barcelona,BUHO Boutique Rooms,"Eixample, Barcelona",,8.2,781 reviews,Very Good,US$245,US$16 taxes and fees,450 m from downtown
+Barcelona,Hotel Coronado,"Sants-Montjuïc, Barcelona",1.0,7.0,"2,501 reviews",Good,US$109,US$13 taxes and fees,1.5 km from downtown
+Barcelona,BYPILLOW House,"Horta-Guinardó, Barcelona",1.0,8.5,175 reviews,Very Good,US$164,US$13 taxes and fees,3.8 km from downtown
+Barcelona,Casa Barcelo Hostel Barcelona,"Eixample, Barcelona",,7.9,"2,817 reviews",Good,US$158,US$13 taxes and fees,1.5 km from downtown
+Barcelona,YOUTH HOSTEL - Central and Basic Drassanes,"Ciutat Vella, Barcelona",,7.9,"2,613 reviews",Good,US$175,US$13 taxes and fees,1.1 km from downtown
+Barcelona,Lumine Luxury Suites by gaiarooms,"Eixample, Barcelona",,7.2,626 reviews,Good,US$119,US$13 taxes and fees,1.2 km from downtown
+Barcelona,"Mandarin Oriental, Barcelona","Eixample, Barcelona",5.0,9.3,341 reviews,Wonderful,"US$1,185",US$19 taxes and fees,0.5 km from downtown
+Barcelona,Barcelona Apartment Aramunt,"Eixample, Barcelona",,7.3,"1,294 reviews",Good,US$255,US$13 taxes and fees,0.9 km from downtown
+Barcelona,Evenia Rocafort,"Eixample, Barcelona",3.0,8.4,963 reviews,Very Good,US$135,US$13 taxes and fees,1.6 km from downtown
+Barcelona,Hostal MiMi Las Ramblas,"Ciutat Vella, Barcelona",1.0,5.1,"2,301 reviews",Review score,US$82,US$13 taxes and fees,1 km from downtown
+Barcelona,Casa Abamita,"Eixample, Barcelona",,8.7,955 reviews,Excellent,US$206,US$13 taxes and fees,0.6 km from downtown
+Barcelona,Hostal Balkonis,"Eixample, Barcelona",2.0,7.4,789 reviews,Good,US$235,US$13 taxes and fees,1.1 km from downtown
+Barcelona,Hostal Apolo,"Sants-Montjuïc, Barcelona",2.0,8.5,"2,009 reviews",Very Good,US$138,US$13 taxes and fees,1.5 km from downtown
+Barcelona,Monturiol Apartaments,"Sant Martí, Barcelona",,9.0,214 reviews,Wonderful,US$167,US$12 taxes and fees,3.2 km from downtown
+Barcelona,Safestay Barcelona Passeig de Gràcia,"Eixample, Barcelona",,6.9,"6,357 reviews",Review score,US$186,US$13 taxes and fees,0.6 km from downtown
+Barcelona,Hostal Iznájar Barcelona,"Ciutat Vella, Barcelona",,7.7,299 reviews,Good,US$130,US$13 taxes and fees,0.6 km from downtown
+Barcelona,BYPILLOW Wander,"Ciutat Vella, Barcelona",,7.9,882 reviews,Good,US$218,US$13 taxes and fees,1.2 km from downtown
+Barcelona,Moderno,"Ciutat Vella, Barcelona",3.0,7.7,"2,190 reviews",Good,US$244,US$13 taxes and fees,0.7 km from downtown
+Barcelona,Eric Vökel Boutique Apartments - Gran Vía Suites,"Eixample, Barcelona",,9.0,971 reviews,Wonderful,US$306,US$16 taxes and fees,1.6 km from downtown
+Barcelona,Plaza Goya Rooms,"Eixample, Barcelona",2.0,8.2,973 reviews,Very Good,US$245,US$16 taxes and fees,0.6 km from downtown
+Barcelona,Barcelona Apartment Milà,"Gràcia, Barcelona",,8.1,684 reviews,Very Good,US$283,US$16 taxes and fees,1.9 km from downtown
+Barcelona,Barcelona Apartment Val,"Eixample, Barcelona",,8.6,570 reviews,Excellent,US$321,US$16 taxes and fees,0.8 km from downtown
+Barcelona,Decô Apartments Barcelona-Sants,"Sants-Montjuïc, Barcelona",,9.1,849 reviews,Wonderful,US$266,US$68 taxes and fees,2.6 km from downtown
+Barcelona,BBarcelona Central Boutique Apartments,"Eixample, Barcelona",,7.9,884 reviews,Good,US$207,US$16 taxes and fees,1.2 km from downtown
+Barcelona,Aparthotel Arai 4* Superior,"Ciutat Vella, Barcelona",4.0,9.0,422 reviews,Wonderful,US$378,US$14 taxes and fees,0.9 km from downtown
+Barcelona,Hostal Live Natura Barcelona,"Eixample, Barcelona",2.0,7.9,723 reviews,Good,US$135,US$13 taxes and fees,0.6 km from downtown
+Barcelona,Express by gaiarooms,"Gràcia, Barcelona",2.0,6.9,955 reviews,Review score,US$108,US$13 taxes and fees,1.8 km from downtown
+Barcelona,Axel TWO Barcelona 4 Sup - Adults Only,"Eixample, Barcelona",4.0,8.4,"2,730 reviews",Very Good,US$305,US$14 taxes and fees,1.5 km from downtown
+Barcelona,"Vasanta Hotel Eixample, Sonder by Marriott Bonvoy","Eixample, Barcelona",3.0,8.4,"1,078 reviews",Very Good,US$265,US$6 taxes and fees,450 m from downtown
+Barcelona,Abba Garden,Barcelona,4.0,8.5,"2,879 reviews",Very Good,US$150,US$3 taxes and fees,5.7 km from downtown
+Barcelona,Ola Living Music,"Ciutat Vella, Barcelona",,8.3,949 reviews,Very Good,US$322,US$16 taxes and fees,0.5 km from downtown
+Barcelona,Aparthotel Napols - Abapart,"Eixample, Barcelona",,8.6,"3,629 reviews",Excellent,US$301,US$13 taxes and fees,1.2 km from downtown
+Barcelona,Hostal Bcn 46,"Eixample, Barcelona",2.0,7.3,"1,443 reviews",Good,US$155,US$13 taxes and fees,0.6 km from downtown
+Barcelona,Barcelona Apartment Republica,"Sant Martí, Barcelona",,7.4,"1,005 reviews",Good,US$246,US$14 taxes and fees,2.5 km from downtown
+Barcelona,Private Rooms by Plaza Catalunya,"Eixample, Barcelona",,8.0,60 reviews,Very Good,US$81,US$13 taxes and fees,400 m from downtown
+Barcelona,Murmuri Residence Mercader,"Eixample, Barcelona",,8.5,"1,114 reviews",Very Good,US$362,US$13 taxes and fees,1 km from downtown
+Barcelona,Hostal House,"Sants-Montjuïc, Barcelona",,8.2,714 reviews,Very Good,US$118,US$13 taxes and fees,3.4 km from downtown
+Barcelona,Hotel Casa Gardenia,"Ciutat Vella, Barcelona",2.0,7.9,951 reviews,Good,US$178,US$13 taxes and fees,0.9 km from downtown
+Barcelona,Fira Apartments by gaiarooms,"Sants-Montjuïc, Barcelona",,8.0,"1,426 reviews",Very Good,US$190,US$67 taxes and fees,2.4 km from downtown
+Barcelona,Barcelona Apartment Villarroel,"Eixample, Barcelona",,7.8,848 reviews,Good,US$321,US$16 taxes and fees,1.4 km from downtown
+Barcelona,Aspasios Sagrada Familia Apartments,"Eixample, Barcelona",,8.9,283 reviews,Excellent,US$336,US$16 taxes and fees,2.3 km from downtown
+Barcelona,Rent Top Apartments Rambla Catalunya,"Eixample, Barcelona",,8.3,770 reviews,Very Good,US$334,US$79 taxes and fees,200 m from downtown
+Barcelona,Decô Apartments Barcelona-Born Apt.,"Ciutat Vella, Barcelona",,9.2,873 reviews,Wonderful,US$381,US$68 taxes and fees,1.2 km from downtown
+Barcelona,Ola Living Santa Anna,"Ciutat Vella, Barcelona",,8.4,680 reviews,Very Good,US$266,US$16 taxes and fees,200 m from downtown
+Barcelona,Aspasios Catedral Apartments,"Ciutat Vella, Barcelona",,8.7,342 reviews,Excellent,US$335,US$16 taxes and fees,400 m from downtown
+Barcelona,Hotel La Pau,"Ciutat Vella, Barcelona",4.0,9.6,418 reviews,Exceptional,US$346,US$14 taxes and fees,1.3 km from downtown
+Barcelona,TSA La Mare,"Gràcia, Barcelona",,8.5,325 reviews,Very Good,US$266,US$16 taxes and fees,1.9 km from downtown
+Barcelona,Tibidabo Apartments,"Horta-Guinardó, Barcelona",,8.8,574 reviews,Excellent,US$207,US$39 taxes and fees,4.6 km from downtown
+Barcelona,Suite Place Barcelona Còrsega,"Eixample, Barcelona",,8.1,"1,442 reviews",Very Good,US$237,US$102 taxes and fees,2 km from downtown
+Barcelona,La Casa de Antonio Boutique Rooms,"Eixample, Barcelona",2.0,8.1,"1,198 reviews",Very Good,US$255,US$16 taxes and fees,0.7 km from downtown
+Barcelona,St Christopher's Inn Barcelona,"Eixample, Barcelona",,8.0,"6,781 reviews",Very Good,US$240,US$13 taxes and fees,200 m from downtown
+Barcelona,BacHome Gallery B&B,"Eixample, Barcelona",,8.9,660 reviews,Excellent,US$161,US$13 taxes and fees,0.9 km from downtown
+Barcelona,Hostal River,"Ciutat Vella, Barcelona",,7.2,"2,341 reviews",Good,US$104,US$13 taxes and fees,0.9 km from downtown
+Barcelona,Sweett - Villarroel,"Eixample, Barcelona",,8.6,977 reviews,Excellent,US$400,US$97 taxes and fees,0.9 km from downtown
+Barcelona,htop BCN City #htopEnjoy,"Horta-Guinardó, Barcelona",2.0,8.0,129 reviews,Very Good,US$156,US$13 taxes and fees,2.7 km from downtown
+Barcelona,Barcelona City Centre Hostal,"Eixample, Barcelona",2.0,7.9,"1,429 reviews",Good,US$260,US$13 taxes and fees,0.7 km from downtown
+Barcelona,Hotel Ronda Lesseps,"Gràcia, Barcelona",4.0,8.7,"2,419 reviews",Excellent,US$160,US$14 taxes and fees,3 km from downtown
+Barcelona,Paraiso Hostel,"Eixample, Barcelona",,7.3,"2,458 reviews",Good,US$136,US$13 taxes and fees,1.2 km from downtown
+Barcelona,Hostal La Terrassa,"Ciutat Vella, Barcelona",1.0,8.4,"4,059 reviews",Very Good,US$139,US$13 taxes and fees,0.8 km from downtown
+Barcelona,Hostel New York,"Ciutat Vella, Barcelona",,7.1,"3,419 reviews",Good,US$128,US$13 taxes and fees,1.1 km from downtown
+Barcelona,Best Western Premier Hotel Dante,"Eixample, Barcelona",4.0,8.8,"2,106 reviews",Excellent,US$196,US$14 taxes and fees,1.2 km from downtown
+Barcelona,Sweett - Carrer Girona,"Eixample, Barcelona",,8.7,873 reviews,Excellent,US$367,US$73 taxes and fees,0.9 km from downtown
+Barcelona,Tres Torres Atiram Hotel,"Sarrià-St. Gervasi, Barcelona",3.0,8.9,"1,207 reviews",Excellent,US$134,US$13 taxes and fees,3.6 km from downtown
+Barcelona,Arrivo Apartments,"Eixample, Barcelona",,8.8,"1,288 reviews",Excellent,US$524,US$16 taxes and fees,2.2 km from downtown
+Barcelona,Anais Apartments by gaiarooms,"Eixample, Barcelona",,8.1,"1,163 reviews",Very Good,US$246,US$56 taxes and fees,0.6 km from downtown
+Barcelona,master La Rambla,"Ciutat Vella, Barcelona",,9.0,872 reviews,Wonderful,US$380,US$13 taxes and fees,1 km from downtown
+Barcelona,The Hotel 592 - Adults Only,"Eixample, Barcelona",,8.6,"1,293 reviews",Excellent,US$187,US$13 taxes and fees,450 m from downtown
+Barcelona,Private rooms in Born,"Ciutat Vella, Barcelona",,7.1,263 reviews,Good,US$80,US$13 taxes and fees,1.1 km from downtown
+Barcelona,The Corner Apartments by Aspasios,"Eixample, Barcelona",,9.0,"1,085 reviews",Wonderful,US$529,US$16 taxes and fees,0.9 km from downtown
+Barcelona,Ella Hostel Ramblas,"Ciutat Vella, Barcelona",,8.3,"1,230 reviews",Very Good,US$160,US$13 taxes and fees,250 m from downtown
+Barcelona,Happy People Gaudi Sant Pau Apartments,"Sant Martí, Barcelona",,8.1,"1,024 reviews",Very Good,US$264,US$16 taxes and fees,2.9 km from downtown
+Barcelona,Rent Top Apartments Beach-Diagonal Mar,"Sant Martí, Barcelona",,7.7,314 reviews,Good,US$346,US$143 taxes and fees,4.3 km from downtown
+Barcelona,Feelathome Mozart Apartments,"Gràcia, Barcelona",,8.8,512 reviews,Excellent,US$446,US$16 taxes and fees,1.6 km from downtown
+Barcelona,Aspasios Poble Nou Apartments,"Sant Martí, Barcelona",,8.3,267 reviews,Very Good,US$515,US$16 taxes and fees,2.6 km from downtown
+Barcelona,Duquesa de Cardona Hotel 4 Sup by Grup Duquessa,"Ciutat Vella, Barcelona",4.0,9.0,"1,648 reviews",Wonderful,US$279,US$14 taxes and fees,1.2 km from downtown
+Barcelona,Suites Center Barcelona,"Gràcia, Barcelona",,9.0,568 reviews,Wonderful,US$422,US$16 taxes and fees,1.5 km from downtown
+Barcelona,Casa Gracia Apartments,"Gràcia, Barcelona",,8.1,712 reviews,Very Good,US$311,US$13 taxes and fees,1.4 km from downtown
+Barcelona,Hostal Argo,"Eixample, Barcelona",,8.1,"1,312 reviews",Very Good,US$138,US$13 taxes and fees,1 km from downtown
+Barcelona,Hostal Rio De Castro,"Sants-Montjuïc, Barcelona",2.0,8.4,"1,868 reviews",Very Good,US$137,US$13 taxes and fees,1.6 km from downtown
+Barcelona,Apartamentos Laforja,"Sarrià-St. Gervasi, Barcelona",,7.9,602 reviews,Good,US$158,US$86 taxes and fees,2.4 km from downtown
+Barcelona,Hostal Oliveta,"Sants-Montjuïc, Barcelona",2.0,8.3,793 reviews,Very Good,US$121,US$13 taxes and fees,1.5 km from downtown
+Barcelona,Hostal El Ninot,"Eixample, Barcelona",2.0,8.8,"1,788 reviews",Excellent,US$173,US$13 taxes and fees,1.6 km from downtown
+Barcelona,Cosmo Apartments Consell de Cent - Plaza Universitat,"Eixample, Barcelona",,8.4,486 reviews,Very Good,US$378,US$16 taxes and fees,1.1 km from downtown
+Barcelona,Barcelona Apartment Gran de Gràcia,"Gràcia, Barcelona",,7.7,257 reviews,Good,US$387,US$16 taxes and fees,2.4 km from downtown

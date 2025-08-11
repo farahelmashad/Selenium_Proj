@@ -1,0 +1,511 @@
+City,Hotel Name,Address,Stars (/5),Rating (/10),Number of Reviews,Review Summary,Price per night,Taxes and Fees,Distance from downtown
+New York,Hard Rock Hotel New York,"Manhattan, New York",4.0,8.6,"2,903 reviews",Excellent,US$329,US$98 taxes and fees,1 km from downtown
+New York,Hampton Inn Manhattan-35th St Empire State Bldg,"Manhattan, New York",3.0,8.4,"6,565 reviews",Very Good,US$161,US$27 taxes and fees,2 km from downtown
+New York,"The Mayfair Hotel Times Square, Ascend Hotel Collection","Manhattan, New York",3.0,8.4,"2,710 reviews",Very Good,US$100,US$47 taxes and fees,0.8 km from downtown
+New York,Motto by Hilton New York City Chelsea,"Chelsea, New York",4.0,8.6,"2,939 reviews",Excellent,US$136,US$58 taxes and fees,2.8 km from downtown
+New York,Courtyard by Marriott Times Square West,"Hell's Kitchen, New York",3.0,8.5,"2,822 reviews",Very Good,US$152,US$26 taxes and fees,1.8 km from downtown
+New York,Homewood Suites Midtown Manhattan Times Square South,"Hell's Kitchen, New York",3.0,8.3,"4,254 reviews",Very Good,US$202,US$35 taxes and fees,1.8 km from downtown
+New York,Hotel Edison Times Square,"Manhattan, New York",4.0,7.8,"12,360 reviews",Good,US$139,US$70 taxes and fees,1 km from downtown
+New York,Pod 51,"Midtown East, New York",3.0,8.0,"10,816 reviews",Very Good,US$89,US$40 taxes and fees,1.7 km from downtown
+New York,"Hotel Shocard Broadway, Times Square","Manhattan, New York",3.0,7.1,"2,938 reviews",Good,US$99,US$51 taxes and fees,1.5 km from downtown
+New York,Doubletree By Hilton New York Times Square West,"Hell's Kitchen, New York",4.0,6.9,"9,364 reviews",Review score,US$128,US$22 taxes and fees,1.6 km from downtown
+New York,Fairfield Inn & Suites by Marriott New York Midtown Manhattan/Penn Station,"Hell's Kitchen, New York",4.0,8.1,"4,182 reviews",Very Good,US$165,US$28 taxes and fees,2.1 km from downtown
+New York,Eurostars Wall Street,"Manhattan, New York",4.0,8.1,"1,366 reviews",Very Good,US$130,US$23 taxes and fees,7.3 km from downtown
+New York,Millennium Hotel Broadway Times Square,"Manhattan, New York",4.0,7.4,"8,535 reviews",Good,US$153,US$60 taxes and fees,1.3 km from downtown
+New York,Four Points by Sheraton New York Downtown,"Manhattan, New York",3.0,8.0,"2,103 reviews",Very Good,US$139,US$24 taxes and fees,7 km from downtown
+New York,AC Hotel by Marriott New York Downtown,"Manhattan, New York",4.0,8.5,"1,568 reviews",Very Good,US$131,US$23 taxes and fees,7.2 km from downtown
+New York,TRYP by Wyndham New York City Times Square - Midtown,"Hell's Kitchen, New York",4.0,7.5,"2,606 reviews",Good,US$135,US$51 taxes and fees,1.9 km from downtown
+New York,SpringHill Suites by Marriott New York Manhattan/Times Square South,"Hell's Kitchen, New York",4.0,8.2,"7,781 reviews",Very Good,US$144,US$25 taxes and fees,1.9 km from downtown
+New York,Arlo Midtown,"Hell's Kitchen, New York",4.0,8.7,"5,720 reviews",Excellent,US$134,US$58 taxes and fees,1.7 km from downtown
+New York,Hyatt Place New York City - Times Square,"Hell's Kitchen, New York",4.0,7.8,"21,298 reviews",Good,US$179,US$30 taxes and fees,1.7 km from downtown
+New York,Paramount Hotel Times Square,"Manhattan, New York",4.0,7.0,787 reviews,Good,US$108,US$65 taxes and fees,1 km from downtown
+New York,"Newly Renovated Rooms at Club Quarters Hotel Times Square, New York","Manhattan, New York",4.0,8.1,"2,533 reviews",Very Good,US$150,US$54 taxes and fees,1.3 km from downtown
+New York,Pod Times Square,"Hell's Kitchen, New York",3.0,8.3,"22,051 reviews",Very Good,US$119,US$44 taxes and fees,1.4 km from downtown
+New York,Tempo By Hilton New York Times Square,"Manhattan, New York",4.0,8.6,"1,105 reviews",Excellent,US$173,US$69 taxes and fees,1 km from downtown
+New York,The Manhattan at Times Square,"Manhattan, New York",4.0,5.5,"7,279 reviews",Review score,US$123,US$68 taxes and fees,0.7 km from downtown
+New York,Hilton Garden Inn New York - Times Square Central,"Manhattan, New York",3.0,7.8,"1,662 reviews",Good,US$131,US$57 taxes and fees,1.5 km from downtown
+New York,Motto By Hilton New York City Times Square,"Manhattan, New York",3.0,8.0,"1,575 reviews",Very Good,US$127,US$57 taxes and fees,1 km from downtown
+New York,Hilton Garden Inn New York Times Square South,"Hell's Kitchen, New York",3.0,8.3,"3,940 reviews",Very Good,US$152,US$26 taxes and fees,1.8 km from downtown
+New York,voco Times Square South New York by IHG,"Hell's Kitchen, New York",4.0,8.2,"3,860 reviews",Very Good,US$139,US$53 taxes and fees,1.8 km from downtown
+New York,The FIDI Hotel,"Manhattan, New York",4.0,8.3,"1,694 reviews",Very Good,US$142,US$59 taxes and fees,7.6 km from downtown
+New York,Best Western Premier Empire State Hotel,"NoMad, New York",3.0,8.5,"1,311 reviews",Very Good,US$160,US$27 taxes and fees,2.5 km from downtown
+New York,Sheraton New York Times Square Hotel,"Manhattan, New York",4.0,6.3,"2,266 reviews",Review score,US$150,US$68 taxes and fees,0.6 km from downtown
+New York,Element Times Square West,"Hell's Kitchen, New York",4.0,7.9,"7,414 reviews",Good,US$152,US$28 taxes and fees,1.6 km from downtown
+New York,Hotel Indigo NYC Downtown - Wall Street by IHG,"Manhattan, New York",4.0,8.0,949 reviews,Very Good,US$113,US$55 taxes and fees,7.3 km from downtown
+New York,Hilton Garden Inn West 35th Street,"Manhattan, New York",3.0,8.3,"2,571 reviews",Very Good,US$152,US$26 taxes and fees,2 km from downtown
+New York,Moderne Hotel,"Manhattan, New York",4.0,7.9,"1,066 reviews",Good,US$142,US$47 taxes and fees,350 m from downtown
+New York,Ameritania at Times Square,"Manhattan, New York",4.0,8.1,"5,428 reviews",Very Good,US$155,US$49 taxes and fees,450 m from downtown
+New York,Aloft Manhattan Downtown - Financial District,"Manhattan, New York",4.0,7.9,"1,113 reviews",Good,US$110,US$20 taxes and fees,6.8 km from downtown
+New York,Residence Inn New York Downtown Manhattan/Financial District,"Manhattan, New York",4.0,8.2,728 reviews,Very Good,US$149,US$27 taxes and fees,7.1 km from downtown
+New York,"Club Quarters Hotel World Trade Center, New York","Manhattan, New York",4.0,8.4,"3,976 reviews",Very Good,US$161,US$56 taxes and fees,7 km from downtown
+New York,New Yorker by Lotte Hotels,"Hell's Kitchen, New York",4.0,7.7,"15,168 reviews",Good,US$129,US$68 taxes and fees,2 km from downtown
+New York,Courtyard New York Downtown Manhattan/Financial District,"Manhattan, New York",3.0,7.8,"2,422 reviews",Good,US$149,US$25 taxes and fees,7.1 km from downtown
+New York,Hyatt Centric Midtown 5th Avenue New York,"Manhattan, New York",4.0,8.0,"1,371 reviews",Very Good,US$166,US$66 taxes and fees,1.9 km from downtown
+New York,Lex Hotel NYC,"Kips Bay, New York",3.0,8.2,"1,510 reviews",Very Good,US$114,US$54 taxes and fees,3 km from downtown
+New York,Delta Hotels by Marriott New York Times Square,"Hell's Kitchen, New York",4.0,7.9,"4,714 reviews",Good,US$142,US$58 taxes and fees,1.6 km from downtown
+New York,TownePlace Suites by Marriott New York Manhattan/Chelsea,"Chelsea, New York",4.0,8.3,"7,913 reviews",Very Good,US$164,US$28 taxes and fees,2.5 km from downtown
+New York,DoubleTree by Hilton New York Downtown,"Manhattan, New York",4.0,7.6,"3,324 reviews",Good,US$159,US$27 taxes and fees,7.6 km from downtown
+New York,Park Lane New York,"Manhattan, New York",5.0,7.7,"5,015 reviews",Good,US$315,US$106 taxes and fees,0.6 km from downtown
+New York,Hilton Garden Inn NYC Financial Center/Manhattan Downtown,"Manhattan, New York",3.0,8.4,"4,718 reviews",Very Good,US$152,US$26 taxes and fees,7.7 km from downtown
+New York,The Gregorian New York City,"Manhattan, New York",4.0,8.2,"1,590 reviews",Very Good,US$140,US$70 taxes and fees,2.1 km from downtown
+New York,UNTITLED at 3 Freeman Alley,"Lower East Side, New York",4.0,8.6,"1,013 reviews",Excellent,US$178,US$29 taxes and fees,5.2 km from downtown
+New York,Kimpton Theta New York - Times Square by IHG,"Manhattan, New York",5.0,8.1,"2,074 reviews",Very Good,US$184,US$78 taxes and fees,0.9 km from downtown
+New York,Residence Inn by Marriott New York Manhattan/Central Park,"Manhattan, New York",4.0,8.5,"2,738 reviews",Very Good,US$249,US$42 taxes and fees,450 m from downtown
+New York,INNSiDE by Meliá New York Nomad,"Chelsea, New York",4.0,8.7,"1,141 reviews",Excellent,US$175,US$75 taxes and fees,2.6 km from downtown
+New York,Warwick New York,"Manhattan, New York",4.0,8.2,"7,050 reviews",Very Good,US$205,US$67 taxes and fees,0.7 km from downtown
+New York,The Pearl Hotel,"Manhattan, New York",4.0,8.6,"2,166 reviews",Excellent,US$169,US$63 taxes and fees,0.8 km from downtown
+New York,Wingate by Wyndham New York Midtown South/5th Ave,"Manhattan, New York",3.0,8.3,"2,379 reviews",Very Good,US$142,US$24 taxes and fees,1.9 km from downtown
+New York,Royalton New York,"Manhattan, New York",4.0,7.4,"3,075 reviews",Good,US$167,US$68 taxes and fees,1.4 km from downtown
+New York,InterContinental New York Barclay Hotel by IHG,"Midtown East, New York",5.0,8.0,"1,684 reviews",Very Good,US$219,US$87 taxes and fees,1.5 km from downtown
+New York,Holiday Inn Manhattan 6th Ave - Chelsea by IHG,"Chelsea, New York",4.0,8.0,"2,159 reviews",Very Good,US$134,US$46 taxes and fees,2.7 km from downtown
+New York,Hyatt Herald Square New York,"NoMad, New York",4.0,8.0,"1,370 reviews",Very Good,US$162,US$60 taxes and fees,2.4 km from downtown
+New York,Hyatt Place New York Chelsea,"Chelsea, New York",4.0,8.0,"17,789 reviews",Very Good,US$179,US$30 taxes and fees,2.8 km from downtown
+New York,Arlo NoMad,"NoMad, New York",4.0,8.3,"2,170 reviews",Very Good,US$152,US$67 taxes and fees,2.4 km from downtown
+New York,Moxy NYC Chelsea,"Chelsea, New York",4.0,8.3,"2,961 reviews",Very Good,US$143,US$65 taxes and fees,2.5 km from downtown
+New York,Hilton Garden Inn New York Manhattan Midtown East,"Midtown East, New York",3.0,7.5,944 reviews,Good,US$149,US$25 taxes and fees,1.6 km from downtown
+New York,Embassy Suites By Hilton New York Manhattan Times Square,"Manhattan, New York",4.0,7.7,"3,202 reviews",Good,US$152,US$60 taxes and fees,1.9 km from downtown
+New York,Royalton Park Avenue,"NoMad, New York",5.0,8.4,"2,317 reviews",Very Good,US$260,US$97 taxes and fees,2.7 km from downtown
+New York,SpringHill Suites by Marriott New York Midtown Manhattan/Park Ave,"Flatiron District, New York",3.0,8.1,440 reviews,Very Good,US$152,US$26 taxes and fees,3.1 km from downtown
+New York,Park Central,"Manhattan, New York",4.0,7.5,"7,766 reviews",Good,US$159,US$73 taxes and fees,400 m from downtown
+New York,Iroquois New York Times Square,"Manhattan, New York",5.0,8.6,"2,543 reviews",Excellent,US$175,US$71 taxes and fees,1.4 km from downtown
+New York,Fairfield Inn & Suites by Marriott New York Manhattan/Central Park,"Hell's Kitchen, New York",3.0,7.9,981 reviews,Good,US$161,US$27 taxes and fees,0.7 km from downtown
+New York,Hudson Yards Hotel,"Hell's Kitchen, New York",3.0,6.6,463 reviews,Review score,US$119,US$21 taxes and fees,1.5 km from downtown
+New York,Hampton Inn Manhattan Grand Central,"Midtown East, New York",3.0,8.0,942 reviews,Very Good,US$159,US$27 taxes and fees,2.1 km from downtown
+New York,NH Collection New York Madison Avenue,"Murray Hill, New York",4.0,8.5,"1,764 reviews",Very Good,US$207,US$74 taxes and fees,2 km from downtown
+New York,Virgin Hotels New York City,"NoMad, New York",4.0,8.2,"1,676 reviews",Very Good,US$215,US$75 taxes and fees,2.5 km from downtown
+New York,Renaissance New York Chelsea Hotel,"Chelsea, New York",4.0,8.3,"1,305 reviews",Very Good,US$179,US$64 taxes and fees,2.8 km from downtown
+New York,InterContinental New York Times Square by IHG,"Hell's Kitchen, New York",4.0,7.9,"1,742 reviews",Good,US$239,US$85 taxes and fees,1.2 km from downtown
+New York,Canal Loft Hotel,"Chinatown, New York",2.0,6.3,"1,557 reviews",Review score,US$93,US$32 taxes and fees,5.9 km from downtown
+New York,Citadines Connect Fifth Avenue New York,"Manhattan, New York",3.0,7.5,"3,058 reviews",Good,US$134,US$53 taxes and fees,1.4 km from downtown
+New York,Hampton Inn Times Square Central,"Manhattan, New York",3.0,8.4,"2,830 reviews",Very Good,US$173,US$29 taxes and fees,1.5 km from downtown
+New York,Hotel AKA NoMad,"NoMad, New York",4.0,8.1,838 reviews,Very Good,US$180,US$76 taxes and fees,2.5 km from downtown
+New York,Hyatt Place New York/Midtown-South,"Manhattan, New York",4.0,8.2,"2,923 reviews",Very Good,US$174,US$29 taxes and fees,2 km from downtown
+New York,Pod 39,"Murray Hill, New York",3.0,8.4,"12,385 reviews",Very Good,US$109,US$43 taxes and fees,2.1 km from downtown
+New York,M Social New York Downtown - formerly Millennium Downtown New York,"Manhattan, New York",4.0,7.5,"5,128 reviews",Good,US$188,US$71 taxes and fees,6.8 km from downtown
+New York,"U Hotel Fifth Avenue, Empire State Building","Manhattan, New York",3.0,8.1,"3,373 reviews",Very Good,US$125,US$45 taxes and fees,2.1 km from downtown
+New York,Courtyard by Marriott New York Manhattan/Chelsea,"Chelsea, New York",4.0,8.2,"1,450 reviews",Very Good,US$167,US$28 taxes and fees,2.4 km from downtown
+New York,The Frederick Hotel Tribeca,"Tribeca, New York",5.0,8.4,"2,200 reviews",Very Good,US$149,US$67 taxes and fees,6.3 km from downtown
+New York,Courtyard by Marriott New York Manhattan/Central Park,"Manhattan, New York",4.0,8.2,"5,459 reviews",Very Good,US$186,US$31 taxes and fees,450 m from downtown
+New York,Nolitan Hotel SoHo - New York,"SoHo, New York",4.0,7.9,"1,526 reviews",Good,US$150,US$66 taxes and fees,5.4 km from downtown
+New York,Hilton Garden Inn New York Times Square North,"Manhattan, New York",3.0,8.2,"2,079 reviews",Very Good,US$175,US$29 taxes and fees,1.3 km from downtown
+New York,City Club Hotel,"Manhattan, New York",4.0,7.3,"2,662 reviews",Good,US$139,US$53 taxes and fees,1.4 km from downtown
+New York,The Evelyn NoMad,"NoMad, New York",5.0,8.4,"2,157 reviews",Very Good,US$179,US$71 taxes and fees,2.7 km from downtown
+New York,Courtyard by Marriott New York World Trade Center Area,"Manhattan, New York",3.0,8.4,"1,617 reviews",Very Good,US$140,US$24 taxes and fees,7.2 km from downtown
+New York,The Chelsean New York,"Chelsea, New York",3.0,7.0,"3,331 reviews",Good,US$119,US$55 taxes and fees,2.8 km from downtown
+New York,Hilton New York Times Square,"Manhattan, New York",4.0,7.3,"1,347 reviews",Good,US$172,US$29 taxes and fees,1.4 km from downtown
+New York,Four Points by Sheraton Midtown - Times Square,"Hell's Kitchen, New York",4.0,8.1,"3,257 reviews",Very Good,US$159,US$27 taxes and fees,1.6 km from downtown
+New York,Fairfield Inn & Suites by Marriott New York Manhattan/Fifth Avenue,"Manhattan, New York",3.0,8.0,529 reviews,Very Good,US$152,US$26 taxes and fees,1.9 km from downtown
+New York,"The Cloud One New York-Downtown, by the Motel One Group","Manhattan, New York",4.0,8.7,"7,566 reviews",Excellent,US$193,US$32 taxes and fees,7 km from downtown
+New York,Aloft New York Chelsea,"Chelsea, New York",4.0,8.4,456 reviews,Very Good,US$152,US$26 taxes and fees,2.5 km from downtown
+New York,Hyatt House New York/Chelsea,"Chelsea, New York",3.0,8.6,"1,860 reviews",Excellent,US$163,US$30 taxes and fees,2.5 km from downtown
+New York,M Social Hotel Times Square New York,"Manhattan, New York",4.0,8.4,"12,321 reviews",Very Good,US$229,US$83 taxes and fees,0.6 km from downtown
+New York,Fairfield Inn by Marriott New York Manhattan/Financial District,"Manhattan, New York",3.0,7.8,"3,604 reviews",Good,US$144,US$25 taxes and fees,7.2 km from downtown
+New York,Hotel Hayden New York,"Chelsea, New York",4.0,7.1,"3,243 reviews",Good,US$139,US$66 taxes and fees,2.5 km from downtown
+New York,Hilton Garden Inn New York/Midtown Park Avenue,"Manhattan, New York",3.0,8.2,"2,251 reviews",Very Good,US$170,US$29 taxes and fees,2.4 km from downtown
+New York,Crowne Plaza HY36 Midtown Manhattan by IHG,"Hell's Kitchen, New York",4.0,8.5,446 reviews,Very Good,US$202,US$68 taxes and fees,1.9 km from downtown
+New York,Carnegie Hotel,"Manhattan, New York",4.0,8.7,"2,263 reviews",Excellent,US$199,US$62 taxes and fees,400 m from downtown
+New York,Hyatt Centric Times Square New York,"Manhattan, New York",4.0,8.5,"1,392 reviews",Very Good,US$207,US$74 taxes and fees,1.2 km from downtown
+New York,Hampton Inn Madison Square Garden,"Chelsea, New York",3.0,7.5,946 reviews,Good,US$142,US$24 taxes and fees,2.3 km from downtown
+New York,Riu Plaza New York Times Square,"Hell's Kitchen, New York",4.0,8.6,"7,083 reviews",Excellent,US$208,US$67 taxes and fees,1 km from downtown
+New York,Romer Hell's Kitchen,"Hell's Kitchen, New York",4.0,8.6,"3,427 reviews",Excellent,US$209,US$80 taxes and fees,0.6 km from downtown
+New York,MOXY NYC Times Square,"Manhattan, New York",4.0,8.1,"5,870 reviews",Very Good,US$161,US$67 taxes and fees,1.9 km from downtown
+New York,Renaissance New York Midtown Hotel,"Manhattan, New York",4.0,8.8,"1,636 reviews",Excellent,US$220,US$36 taxes and fees,2 km from downtown
+New York,Riu Plaza Manhattan Times Square,"Manhattan, New York",4.0,8.7,"12,031 reviews",Excellent,US$189,US$65 taxes and fees,1 km from downtown
+New York,Sofitel New York,"Manhattan, New York",4.0,7.8,957 reviews,Good,US$239,US$39 taxes and fees,1.4 km from downtown
+New York,"Dream Midtown, by Hyatt","Manhattan, New York",4.0,7.8,"1,467 reviews",Good,US$159,US$68 taxes and fees,400 m from downtown
+New York,Radio Hotel,"Washington Heights, New York",4.0,7.8,"1,918 reviews",Good,US$144,US$46 taxes and fees,9.8 km from downtown
+New York,Park Terrace Hotel,"Manhattan, New York",4.0,8.8,"2,883 reviews",Excellent,US$251,US$81 taxes and fees,1.7 km from downtown
+New York,New York Hilton Midtown,"Manhattan, New York",4.0,7.4,"2,032 reviews",Good,US$186,US$71 taxes and fees,0.7 km from downtown
+New York,La Quinta by Wyndham Time Square South,"Hell's Kitchen, New York",3.0,8.5,"4,356 reviews",Very Good,US$169,US$50 taxes and fees,1.7 km from downtown
+New York,Four Points by Sheraton Manhattan SoHo Village,"SoHo, New York",3.0,8.0,891 reviews,Very Good,US$135,US$23 taxes and fees,5 km from downtown
+New York,Holiday Inn Express NYC Chelsea - NoMad Area by IHG,"Chelsea, New York",3.0,7.8,"3,232 reviews",Good,US$141,US$59 taxes and fees,2.4 km from downtown
+New York,The Manhattan Club,"Manhattan, New York",4.0,8.3,"4,282 reviews",Very Good,US$206,US$36 taxes and fees,350 m from downtown
+New York,Sohotel,"SoHo, New York",4.0,8.0,"2,062 reviews",Very Good,US$149,US$52 taxes and fees,5.5 km from downtown
+New York,Hotel Indigo Lower East Side New York by IHG,"Lower East Side, New York",4.0,7.5,495 reviews,Good,US$152,US$67 taxes and fees,5.2 km from downtown
+New York,Hilton New York Fashion District,"Chelsea, New York",4.0,7.8,"1,026 reviews",Good,US$152,US$26 taxes and fees,2.7 km from downtown
+New York,Sheraton Tribeca New York Hotel,"Tribeca, New York",4.0,8.0,"2,914 reviews",Very Good,US$159,US$27 taxes and fees,5.6 km from downtown
+New York,Hilton Garden Inn New York/Tribeca,"Tribeca, New York",3.0,7.3,614 reviews,Good,US$134,US$23 taxes and fees,5.6 km from downtown
+New York,"The Draper New York, Tapestry Collection by Hilton","Manhattan, New York",3.0,8.1,"1,199 reviews",Very Good,US$151,US$26 taxes and fees,1.9 km from downtown
+New York,SoHo 54,"SoHo, New York",3.0,7.7,"4,173 reviews",Good,US$143,US$65 taxes and fees,5.3 km from downtown
+New York,"The Bernic Hotel New York City,Tapestry Collection by Hilton","Midtown East, New York",4.0,8.3,647 reviews,Very Good,US$154,US$26 taxes and fees,1.7 km from downtown
+New York,Pestana Park Avenue,"Murray Hill, New York",4.0,8.9,903 reviews,Excellent,US$159,US$56 taxes and fees,1.9 km from downtown
+New York,Pestana CR7 Times Square,"Hell's Kitchen, New York",4.0,8.7,"2,317 reviews",Excellent,US$156,US$55 taxes and fees,1.6 km from downtown
+New York,Hotel Belleclaire Central Park,"Upper West Side, New York",4.0,8.2,"4,878 reviews",Very Good,US$199,US$66 taxes and fees,1.6 km from downtown
+New York,Hilton Garden Inn New York Central Park South-Midtown West,"Manhattan, New York",3.0,7.6,"8,009 reviews",Good,US$174,US$29 taxes and fees,450 m from downtown
+New York,The Belvedere Hotel,"Hell's Kitchen, New York",3.0,8.0,"5,713 reviews",Very Good,US$142,US$49 taxes and fees,0.9 km from downtown
+New York,Aliz Hotel Times Square,"Hell's Kitchen, New York",4.0,8.0,"6,403 reviews",Very Good,US$166,US$62 taxes and fees,1.6 km from downtown
+New York,Courtyard New York Manhattan/Times Square,"Manhattan, New York",3.0,8.1,"3,011 reviews",Very Good,US$178,US$30 taxes and fees,1.6 km from downtown
+New York,Kimpton Hotel Eventi by IHG,"Chelsea, New York",5.0,8.5,386 reviews,Very Good,US$211,US$84 taxes and fees,2.4 km from downtown
+New York,Hampton Inn Manhattan/Downtown- Financial District,"Manhattan, New York",3.0,7.7,594 reviews,Good,US$152,US$26 taxes and fees,7.7 km from downtown
+New York,"The Jewel Hotel, New York","Manhattan, New York",4.0,8.7,"2,993 reviews",Excellent,US$195,US$61 taxes and fees,1 km from downtown
+New York,Hyatt Grand Central New York,"Midtown East, New York",4.0,7.3,"2,933 reviews",Good,US$167,US$74 taxes and fees,1.9 km from downtown
+New York,citizenM New York Bowery,"Lower East Side, New York",4.0,8.8,"3,128 reviews",Excellent,US$190,US$32 taxes and fees,5.4 km from downtown
+New York,Hampton Inn by Hilton New York Times Square,"Manhattan, New York",3.0,7.8,"3,368 reviews",Good,US$192,US$32 taxes and fees,1 km from downtown
+New York,Executive Hotel Le Soleil New York,"Manhattan, New York",4.0,8.7,"4,839 reviews",Excellent,US$219,US$62 taxes and fees,2 km from downtown
+New York,Moxy NYC Downtown,"Manhattan, New York",4.0,8.1,"2,347 reviews",Very Good,US$144,US$59 taxes and fees,6.7 km from downtown
+New York,Margaritaville Resort Times Square,"Manhattan, New York",4.0,8.5,"4,581 reviews",Very Good,US$198,US$90 taxes and fees,1.5 km from downtown
+New York,YOTEL New York Times Square,"Hell's Kitchen, New York",4.0,7.7,"6,588 reviews",Good,US$127,US$70 taxes and fees,1.5 km from downtown
+New York,The Allen Hotel,"Lower East Side, New York",4.0,7.9,"1,633 reviews",Good,US$144,US$59 taxes and fees,5.6 km from downtown
+New York,Renaissance New York Harlem Hotel,"Harlem, New York",3.0,7.8,"1,341 reviews",Good,US$179,US$55 taxes and fees,5.4 km from downtown
+New York,The Gotham Hotel,"Midtown East, New York",4.0,8.6,"1,717 reviews",Excellent,US$191,US$59 taxes and fees,1.4 km from downtown
+New York,"Le Méridien New York, Fifth Avenue","NoMad, New York",4.0,8.3,85 reviews,Very Good,US$205,US$74 taxes and fees,2.4 km from downtown
+New York,Hotel Indigo NYC Financial District by IHG,"Manhattan, New York",3.0,8.9,"1,848 reviews",Excellent,US$161,US$27 taxes and fees,7.2 km from downtown
+New York,West Side YMCA,"Upper West Side, New York",3.0,6.7,"15,248 reviews",Review score,US$99,US$10 taxes and fees,350 m from downtown
+New York,DoubleTree by Hilton New York Times Square South,"Hell's Kitchen, New York",4.0,8.1,"6,562 reviews",Very Good,US$239,US$39 taxes and fees,1.8 km from downtown
+New York,Hotel on Rivington,"Lower East Side, New York",4.0,7.4,488 reviews,Good,US$127,US$74 taxes and fees,5.4 km from downtown
+New York,Holiday Inn Express - Times Square South by IHG,"Manhattan, New York",3.0,8.2,"2,227 reviews",Very Good,US$159,US$27 taxes and fees,2 km from downtown
+New York,HGU New York,"Manhattan, New York",4.0,7.8,"2,012 reviews",Good,US$195,US$61 taxes and fees,2.4 km from downtown
+New York,The Muse New York,"Manhattan, New York",4.0,8.5,"3,088 reviews",Very Good,US$197,US$78 taxes and fees,1.1 km from downtown
+New York,SpringHill Suites by Marriott New York Midtown Manhattan/Fifth Avenue,"Manhattan, New York",3.0,8.1,"1,238 reviews",Very Good,US$161,US$27 taxes and fees,1.9 km from downtown
+New York,Soho Grand Hotel,"SoHo, New York",4.0,8.4,"1,510 reviews",Very Good,US$305,US$89 taxes and fees,5.5 km from downtown
+New York,Hyatt Regency Times Square,"Manhattan, New York",4.0,7.4,"9,348 reviews",Good,US$218,US$82 taxes and fees,0.9 km from downtown
+New York,LUMA Hotel - Times Square,"Manhattan, New York",4.0,9.0,"4,045 reviews",Wonderful,US$255,US$41 taxes and fees,1.5 km from downtown
+New York,AC Hotel by Marriott New York Times Square,"Manhattan, New York",4.0,8.5,592 reviews,Very Good,US$169,US$28 taxes and fees,1.6 km from downtown
+New York,Grayson Hotel,"Manhattan, New York",4.0,8.5,"1,335 reviews",Very Good,US$207,US$68 taxes and fees,1.8 km from downtown
+New York,Westgate New York Grand Central,"Murray Hill, New York",4.0,8.5,305 reviews,Very Good,US$199,US$73 taxes and fees,2.2 km from downtown
+New York,"The Time New York, part of JdV by Hyatt","Manhattan, New York",4.0,7.8,"1,577 reviews",Good,US$165,US$69 taxes and fees,0.8 km from downtown
+New York,"Club Quarters Hotel Grand Central, New York","Midtown East, New York",4.0,8.5,"5,055 reviews",Very Good,US$158,US$55 taxes and fees,1.8 km from downtown
+New York,Hotel Boutique at Grand Central,"Midtown East, New York",4.0,8.4,"1,158 reviews",Very Good,US$158,US$59 taxes and fees,1.8 km from downtown
+New York,Hyatt Centric Wall Street New York,"Manhattan, New York",4.0,8.1,842 reviews,Very Good,US$199,US$73 taxes and fees,7.3 km from downtown
+New York,Shoreham Hotel,"Manhattan, New York",4.0,7.2,205 reviews,Good,US$145,US$71 taxes and fees,0.8 km from downtown
+New York,Renaissance New York Times Square by Marriott,"Manhattan, New York",4.0,8.2,"2,148 reviews",Very Good,US$231,US$38 taxes and fees,1 km from downtown
+New York,Moxy NYC East Village,"East Village, New York",4.0,8.2,"1,761 reviews",Very Good,US$159,US$67 taxes and fees,4.1 km from downtown
+New York,The Hotel at Fifth Avenue,"Manhattan, New York",3.0,8.0,"3,777 reviews",Very Good,US$149,US$54 taxes and fees,2.3 km from downtown
+New York,Fairfield Inn & Suites by Marriott New York Manhattan/Times Square South,"Hell's Kitchen, New York",4.0,8.4,"6,868 reviews",Very Good,US$194,US$32 taxes and fees,1.9 km from downtown
+New York,"The Algonquin Hotel Times Square, Autograph Collection","Manhattan, New York",4.0,8.4,142 reviews,Very Good,US$152,US$78 taxes and fees,1.3 km from downtown
+New York,The Knickerbocker,"Manhattan, New York",5.0,8.5,"2,255 reviews",Very Good,US$289,US$98 taxes and fees,1.4 km from downtown
+New York,New York Marriott Marquis,"Manhattan, New York",5.0,8.3,"3,096 reviews",Very Good,US$339,US$99 taxes and fees,1.1 km from downtown
+New York,Ink 48 Hotel,"Hell's Kitchen, New York",4.0,7.5,"2,354 reviews",Good,US$179,US$76 taxes and fees,1.2 km from downtown
+New York,The Westin New York Grand Central,"Murray Hill, New York",4.0,8.3,714 reviews,Very Good,US$219,US$76 taxes and fees,2.1 km from downtown
+New York,"Hotel 50 Bowery, part of JdV by Hyatt","Chinatown, New York",4.0,8.6,946 reviews,Excellent,US$161,US$64 taxes and fees,5.9 km from downtown
+New York,ModernHaus SoHo,"SoHo, New York",5.0,8.0,"1,060 reviews",Very Good,US$326,US$103 taxes and fees,5.4 km from downtown
+New York,Courtyard New York Manhattan/Midtown West,"Hudson Yards, New York",4.0,8.7,"1,873 reviews",Excellent,US$247,US$40 taxes and fees,2.1 km from downtown
+New York,Archer Hotel New York,"Manhattan, New York",4.0,8.9,"1,106 reviews",Excellent,US$242,US$39 taxes and fees,1.8 km from downtown
+New York,Hampton Inn Manhattan Chelsea,"Chelsea, New York",3.0,7.4,"1,610 reviews",Good,US$148,US$25 taxes and fees,2.9 km from downtown
+New York,citizenM New York Times Square,"Manhattan, New York",4.0,8.8,"3,751 reviews",Excellent,US$215,US$35 taxes and fees,0.8 km from downtown
+New York,Arthouse Hotel,"Upper West Side, New York",4.0,7.8,"2,296 reviews",Good,US$152,US$72 taxes and fees,1.6 km from downtown
+New York,Aura Hotel Times Square Newly Renovated,"Manhattan, New York",4.0,7.9,916 reviews,Good,US$179,US$70 taxes and fees,1.3 km from downtown
+New York,NoMo SoHo,"SoHo, New York",4.0,7.8,"1,475 reviews",Good,US$169,US$78 taxes and fees,5.6 km from downtown
+New York,Fairfield By Marriott New York Manhattan Times Square,"Hell's Kitchen, New York",4.0,8.2,"5,751 reviews",Very Good,US$186,US$31 taxes and fees,1.6 km from downtown
+New York,Holiday Inn Express - Times Square by IHG,"Hell's Kitchen, New York",3.0,7.2,"1,965 reviews",Good,US$157,US$44 taxes and fees,1.6 km from downtown
+New York,Hilton Garden Inn New York/Manhattan-Chelsea,"Chelsea, New York",3.0,7.6,"3,544 reviews",Good,US$181,US$30 taxes and fees,2.5 km from downtown
+New York,Holiday Inn New York City - Times Square by IHG,"Hell's Kitchen, New York",3.0,7.7,"2,436 reviews",Good,US$139,US$24 taxes and fees,1.6 km from downtown
+New York,"The Langham, New York, Fifth Avenue","Manhattan, New York",5.0,9.1,521 reviews,Wonderful,US$566,US$87 taxes and fees,2 km from downtown
+New York,"Martinique New York on Broadway, Curio Collection by Hilton","Manhattan, New York",4.0,8.0,760 reviews,Very Good,US$152,US$72 taxes and fees,2.3 km from downtown
+New York,DoubleTree by Hilton New York Midtown Fifth Ave,"Manhattan, New York",4.0,7.7,"2,430 reviews",Good,US$234,US$38 taxes and fees,1 km from downtown
+New York,Hotel Lucerne,"Upper West Side, New York",4.0,8.5,"2,098 reviews",Very Good,US$199,US$33 taxes and fees,1.7 km from downtown
+New York,EVEN Hotel New York - Times Square South by IHG,"Hell's Kitchen, New York",4.0,8.4,451 reviews,Very Good,US$199,US$66 taxes and fees,1.9 km from downtown
+New York,Courtyard by Marriott New York Manhattan/ Fifth Avenue,"Manhattan, New York",4.0,7.8,"1,350 reviews",Good,US$170,US$29 taxes and fees,1.8 km from downtown
+New York,Cambria Hotel New York - Chelsea,"Chelsea, New York",4.0,8.2,"3,783 reviews",Very Good,US$189,US$31 taxes and fees,2.5 km from downtown
+New York,CIVILIAN Hotel,"Hell's Kitchen, New York",4.0,8.7,"5,050 reviews",Excellent,US$218,US$36 taxes and fees,0.9 km from downtown
+New York,The Peninsula New York,"Manhattan, New York",5.0,8.9,428 reviews,Excellent,US$995,US$150 taxes and fees,0.9 km from downtown
+New York,Holiday Inn Express Manhattan Midtown West by IHG,"Hell's Kitchen, New York",3.0,7.2,"2,087 reviews",Good,US$189,US$31 taxes and fees,1.1 km from downtown
+New York,Hyatt Union Square New York,"Union Square, New York",4.0,7.3,285 reviews,Good,US$183,US$65 taxes and fees,3.9 km from downtown
+New York,The Gallivant Times Square,"Manhattan, New York",4.0,6.1,507 reviews,Review score,US$113,US$67 taxes and fees,0.9 km from downtown
+New York,"Dream Downtown, by Hyatt","Chelsea, New York",4.0,7.2,"1,385 reviews",Good,US$282,US$102 taxes and fees,3.4 km from downtown
+New York,voco The Franklin New York by IHG,"Upper East Side, New York",4.0,8.1,460 reviews,Very Good,US$209,US$46 taxes and fees,2.6 km from downtown
+New York,Arlo SoHo,"SoHo, New York",4.0,8.0,"1,910 reviews",Very Good,US$179,US$65 taxes and fees,5.3 km from downtown
+New York,Graduate by Hilton New York,New York,4.0,8.8,"4,011 reviews",Excellent,US$174,US$75 taxes and fees,2.6 km from downtown
+New York,"Marriott Vacation Club®, New York City","Manhattan, New York",4.0,8.6,408 reviews,Excellent,US$178,US$30 taxes and fees,1.9 km from downtown
+New York,W New York - Times Square,"Manhattan, New York",4.0,8.0,"1,292 reviews",Very Good,US$210,US$80 taxes and fees,1 km from downtown
+New York,"Hotel Alameda, Highline","Chelsea, New York",4.0,7.4,219 reviews,Good,US$164,US$68 taxes and fees,2.7 km from downtown
+New York,Millennium Hilton New York One UN Plaza,"Midtown East, New York",4.0,7.5,"1,764 reviews",Good,US$210,US$75 taxes and fees,2.2 km from downtown
+New York,Hotel 57,"Midtown East, New York",4.0,7.1,"5,421 reviews",Good,US$169,US$74 taxes and fees,1.3 km from downtown
+New York,Sanctuary Hotel New York,"Manhattan, New York",4.0,8.2,"1,484 reviews",Very Good,US$170,US$61 taxes and fees,1.1 km from downtown
+New York,Leon Hotel LES,"Chinatown, New York",3.0,8.2,"2,576 reviews",Very Good,US$150,US$60 taxes and fees,5.9 km from downtown
+New York,"Thompson Central Park New York, by Hyatt","Manhattan, New York",5.0,8.1,869 reviews,Very Good,US$359,US$101 taxes and fees,0.5 km from downtown
+New York,"Staypineapple, An Artful Hotel, Midtown New York","Hell's Kitchen, New York",4.0,8.5,"1,548 reviews",Very Good,US$155,US$61 taxes and fees,1.8 km from downtown
+New York,Chelsea Rooms NYC,"Chelsea, New York",2.0,7.6,"1,286 reviews",Good,US$131,US$22 taxes and fees,2.5 km from downtown
+New York,Little Charlie Hotel,"Midtown East, New York",4.0,8.5,701 reviews,Very Good,US$145,US$25 taxes and fees,2 km from downtown
+New York,Hotel 48LEX New York,"Midtown East, New York",4.0,7.5,381 reviews,Good,US$162,US$87 taxes and fees,1.6 km from downtown
+New York,Conrad New York Downtown,"Battery Park, New York",5.0,9.0,720 reviews,Wonderful,US$408,US$66 taxes and fees,6.6 km from downtown
+New York,Heritage Hotel New York City,"Flatiron District, New York",3.0,7.5,"3,852 reviews",Good,US$147,US$25 taxes and fees,2.8 km from downtown
+New York,"The Pierre, A Taj Hotel, New York","Upper East Side, New York",5.0,8.5,974 reviews,Very Good,US$547,US$119 taxes and fees,0.9 km from downtown
+New York,Hilton Club New York,"Manhattan, New York",3.0,8.7,388 reviews,Excellent,US$263,US$42 taxes and fees,0.7 km from downtown
+New York,Ace Hotel New York,"NoMad, New York",4.0,7.6,"1,709 reviews",Good,US$178,US$70 taxes and fees,2.5 km from downtown
+New York,SpringHill Suites by Marriott New York Manhattan Chelsea,"Chelsea, New York",4.0,8.5,"11,411 reviews",Very Good,US$204,US$34 taxes and fees,2.5 km from downtown
+New York,"Distrikt Hotel New York City, Tapestry Collection by Hilton","Hell's Kitchen, New York",4.0,8.0,266 reviews,Very Good,US$135,US$57 taxes and fees,1.6 km from downtown
+New York,The Chemists Club Hotel,"Murray Hill, New York",4.0,9.0,947 reviews,Wonderful,US$296,US$87 taxes and fees,1.8 km from downtown
+New York,Four Points by Sheraton Manhattan Midtown West,"Hudson Yards, New York",4.0,8.4,"1,516 reviews",Very Good,US$220,US$36 taxes and fees,2 km from downtown
+New York,The Michelangelo Hotel,"Manhattan, New York",4.0,8.5,"1,722 reviews",Very Good,US$212,US$86 taxes and fees,0.7 km from downtown
+New York,Refinery Hotel - New York,"Manhattan, New York",5.0,8.5,603 reviews,Very Good,US$279,US$96 taxes and fees,1.8 km from downtown
+New York,Moxy NYC Lower East Side,"Lower East Side, New York",4.0,8.3,"1,538 reviews",Very Good,US$199,US$73 taxes and fees,5.6 km from downtown
+New York,"33 Hotel, New York City, Seaport","Manhattan, New York",5.0,8.7,753 reviews,Excellent,US$259,US$85 taxes and fees,6.9 km from downtown
+New York,Best Western Premier Herald Square,"Manhattan, New York",3.0,8.0,582 reviews,Very Good,US$176,US$29 taxes and fees,2 km from downtown
+New York,"Park South Hotel, part of JdV by Hyatt","NoMad, New York",4.0,8.5,306 reviews,Very Good,US$229,US$72 taxes and fees,2.8 km from downtown
+New York,"The Moore, New York City, a Member of Design Hotels","Chelsea, New York",4.0,8.5,"1,656 reviews",Very Good,US$210,US$80 taxes and fees,3 km from downtown
+New York,Holiday Inn Lower East Side by IHG,"Lower East Side, New York",4.0,7.8,"1,264 reviews",Good,US$161,US$27 taxes and fees,5.6 km from downtown
+New York,MADE Hotel,"NoMad, New York",4.0,8.6,"1,032 reviews",Excellent,US$233,US$72 taxes and fees,2.5 km from downtown
+New York,Night Hotel Broadway,"Upper West Side, New York",3.0,6.8,"3,341 reviews",Review score,US$119,US$44 taxes and fees,2.9 km from downtown
+New York,The Times Square EDITION New York,"Manhattan, New York",5.0,8.7,985 reviews,Excellent,US$281,US$91 taxes and fees,1 km from downtown
+New York,Concorde Hotel New York,"Midtown East, New York",4.0,8.8,"1,659 reviews",Excellent,US$237,US$79 taxes and fees,1.3 km from downtown
+New York,Hampton Inn Manhattan - Times Square South,"Hell's Kitchen, New York",3.0,7.5,"2,021 reviews",Good,US$135,US$23 taxes and fees,1.6 km from downtown
+New York,The Fifty Sonesta Hotel New York,"Midtown East, New York",4.0,8.1,"1,900 reviews",Very Good,US$183,US$75 taxes and fees,1.6 km from downtown
+New York,Sixty LES,"Lower East Side, New York",4.0,7.9,909 reviews,Good,US$259,US$94 taxes and fees,5.2 km from downtown
+New York,The Shelburne Sonesta New York,"Murray Hill, New York",4.0,8.3,"2,124 reviews",Very Good,US$159,US$75 taxes and fees,2.2 km from downtown
+New York,Artezen Hotel,"Manhattan, New York",4.0,9.2,"1,409 reviews",Wonderful,US$206,US$50 taxes and fees,6.9 km from downtown
+New York,"Andaz 5th Avenue, By Hyatt","Manhattan, New York",4.0,7.9,144 reviews,Good,US$387,US$106 taxes and fees,1.7 km from downtown
+New York,The Empire Hotel New York,"Upper West Side, New York",4.0,6.8,"4,933 reviews",Review score,US$169,US$51 taxes and fees,400 m from downtown
+New York,"The Lexington Hotel, Autograph Collection","Midtown East, New York",4.0,7.8,713 reviews,Good,US$172,US$69 taxes and fees,1.6 km from downtown
+New York,The Dominick Hotel,"SoHo, New York",5.0,8.5,"1,191 reviews",Very Good,US$635,US$153 taxes and fees,5.1 km from downtown
+New York,Doxie Hotel,"Manhattan, New York",2.0,7.5,552 reviews,Good,US$125,US$22 taxes and fees,1.7 km from downtown
+New York,The Ridge,"Lower East Side, New York",3.0,7.4,"1,522 reviews",Good,US$131,US$46 taxes and fees,5.1 km from downtown
+New York,Hotel Seville NoMad - The Unbound Collection by Hyatt,"NoMad, New York",4.0,8.0,"1,632 reviews",Very Good,US$186,US$83 taxes and fees,2.6 km from downtown
+New York,The Benjamin Royal Sonesta New York,"Midtown East, New York",5.0,8.2,834 reviews,Very Good,US$209,US$83 taxes and fees,1.5 km from downtown
+New York,World Center Hotel,"Manhattan, New York",4.0,8.4,"2,919 reviews",Very Good,US$176,US$58 taxes and fees,7 km from downtown
+New York,Henn na Hotel New York,"Manhattan, New York",4.0,8.7,"3,150 reviews",Excellent,US$170,US$57 taxes and fees,1.9 km from downtown
+New York,Home2 Suites By Hilton New York Times Square,"Manhattan, New York",3.0,7.9,"1,820 reviews",Good,US$229,US$39 taxes and fees,1 km from downtown
+New York,TownePlace Suites by Marriott New York Manhattan/Times Square,"Hell's Kitchen, New York",3.0,8.5,"1,705 reviews",Very Good,US$161,US$29 taxes and fees,1.2 km from downtown
+New York,Wyndham Garden Chinatown,"Chinatown, New York",4.0,7.4,992 reviews,Good,US$164,US$56 taxes and fees,5.8 km from downtown
+New York,Holiday Inn New York City - Wall Street by IHG,"Manhattan, New York",3.0,7.3,"1,133 reviews",Good,US$170,US$46 taxes and fees,7 km from downtown
+New York,"Le Meridien New York, Central Park","Manhattan, New York",5.0,7.0,439 reviews,Good,US$254,US$87 taxes and fees,500 m from downtown
+New York,Four Seasons Hotel New York Downtown,"Tribeca, New York",5.0,8.9,153 reviews,Excellent,US$830,US$126 taxes and fees,6.5 km from downtown
+New York,Leo House,"Chelsea, New York",3.0,8.0,"3,336 reviews",Very Good,US$131,US$30 taxes and fees,2.9 km from downtown
+New York,"The Ritz-Carlton New York, Central Park","Manhattan, New York",5.0,8.1,142 reviews,Very Good,"US$1,085",US$164 taxes and fees,0.6 km from downtown
+New York,The Renwick,"Murray Hill, New York",4.0,8.4,"2,662 reviews",Very Good,US$179,US$70 taxes and fees,2 km from downtown
+New York,Hotel Hugo,"SoHo, New York",4.0,7.8,"1,401 reviews",Good,US$215,US$87 taxes and fees,5.2 km from downtown
+New York,Life Hotel New York,"NoMad, New York",4.0,8.0,"1,095 reviews",Very Good,US$169,US$62 taxes and fees,2.4 km from downtown
+New York,Hotel Giraffe by Library Hotel Collection,"NoMad, New York",4.0,8.9,588 reviews,Excellent,US$239,US$64 taxes and fees,2.9 km from downtown
+New York,Fairfield Inn & Suites New York Manhattan/Downtown East,"Chinatown, New York",3.0,8.3,"1,493 reviews",Very Good,US$224,US$37 taxes and fees,6.2 km from downtown
+New York,Fitzpatrick Manhattan,"Midtown East, New York",4.0,8.6,529 reviews,Excellent,US$188,US$60 taxes and fees,1.4 km from downtown
+New York,Fitzpatrick Grand Central,"Midtown East, New York",4.0,8.5,622 reviews,Very Good,US$168,US$57 taxes and fees,1.8 km from downtown
+New York,WestHouse Hotel New York,"Manhattan, New York",5.0,8.1,"1,771 reviews",Very Good,US$329,US$178 taxes and fees,400 m from downtown
+New York,W New York - Union Square,"Union Square, New York",5.0,8.1,200 reviews,Very Good,US$367,US$46 taxes and fees,3.5 km from downtown
+New York,The Gatsby Hotel,"Lower East Side, New York",3.0,7.3,634 reviews,Good,US$144,US$42 taxes and fees,5 km from downtown
+New York,"11 Howard, New York, a Member of Design Hotels","SoHo, New York",5.0,7.4,382 reviews,Good,US$259,US$82 taxes and fees,5.6 km from downtown
+New York,6 Columbus Central Park Hotel,"Hell's Kitchen, New York",4.0,7.6,57 reviews,Good,US$150,US$60 taxes and fees,100 m from downtown
+New York,The Luxury Collection Hotel Manhattan Midtown,"Manhattan, New York",5.0,8.1,459 reviews,Very Good,US$467,US$113 taxes and fees,0.5 km from downtown
+New York,1 Hotel Central Park,"Manhattan, New York",5.0,8.4,557 reviews,Very Good,US$662,US$153 taxes and fees,0.6 km from downtown
+New York,"The Beekman, A Thompson Hotel, by Hyatt","Manhattan, New York",5.0,9.0,357 reviews,Wonderful,US$361,US$103 taxes and fees,6.7 km from downtown
+New York,Holiday Inn Express - Wall Street by IHG,"Manhattan, New York",3.0,7.9,"1,779 reviews",Good,US$161,US$44 taxes and fees,7.3 km from downtown
+New York,New York Marriott Downtown,"Manhattan, New York",4.0,7.7,238 reviews,Good,US$254,US$75 taxes and fees,7.1 km from downtown
+New York,Gansevoort Meatpacking,"Greenwich Village, New York",5.0,8.2,"1,079 reviews",Very Good,US$406,US$109 taxes and fees,3.7 km from downtown
+New York,Riverside Tower Hotel,"Upper West Side, New York",2.0,8.5,"3,451 reviews",Very Good,US$190,US$32 taxes and fees,1.9 km from downtown
+New York,"The Historic Blue Angel Hotel Lexington Ave, Ascend Hotel Collection","Midtown East, New York",3.0,8.7,"1,387 reviews",Excellent,US$180,US$53 taxes and fees,1.5 km from downtown
+New York,The St. Regis New York,"Midtown East, New York",5.0,7.9,122 reviews,Good,US$896,US$193 taxes and fees,1 km from downtown
+New York,The Plaza,"Manhattan, New York",5.0,8.4,554 reviews,Very Good,US$756,US$186 taxes and fees,0.8 km from downtown
+New York,Casablanca Hotel by Library Hotel Collection,"Manhattan, New York",4.0,9.1,925 reviews,Wonderful,US$266,US$68 taxes and fees,1.3 km from downtown
+New York,The Marlton Hotel,"Greenwich Village, New York",4.0,8.4,"1,119 reviews",Very Good,US$259,US$42 taxes and fees,4.1 km from downtown
+New York,Library Hotel by Library Hotel Collection,"Murray Hill, New York",4.0,8.8,351 reviews,Excellent,US$275,US$69 taxes and fees,1.8 km from downtown
+New York,Residence Inn by Marriott New York Manhattan/ Midtown Eastside,"Midtown East, New York",4.0,8.6,281 reviews,Excellent,US$249,US$42 taxes and fees,1.7 km from downtown
+New York,Hotel Richland LES,"Chinatown, New York",3.0,8.3,"1,845 reviews",Very Good,US$185,US$65 taxes and fees,6 km from downtown
+New York,Aloft Harlem,"Harlem, New York",4.0,7.9,535 reviews,Good,US$161,US$27 taxes and fees,5.2 km from downtown
+New York,The Gardens Sonesta ES Suites New York,"Upper East Side, New York",4.0,8.3,904 reviews,Very Good,US$311,US$100 taxes and fees,1.6 km from downtown
+New York,Redford Hotel,"Lower East Side, New York",3.0,7.9,389 reviews,Good,US$152,US$43 taxes and fees,5.3 km from downtown
+New York,Hotel Stanford,"Manhattan, New York",3.0,7.9,517 reviews,Good,US$190,US$32 taxes and fees,2.3 km from downtown
+New York,Courtyard New York Manhattan/Midtown East,"Midtown East, New York",4.0,8.1,"1,550 reviews",Very Good,US$219,US$36 taxes and fees,1.6 km from downtown
+New York,Walker Hotel Tribeca,"Chinatown, New York",4.0,8.0,"1,517 reviews",Very Good,US$195,US$72 taxes and fees,5.8 km from downtown
+New York,Freehand New York,"Gramercy, New York",4.0,8.0,"2,453 reviews",Very Good,US$197,US$73 taxes and fees,3.1 km from downtown
+New York,Sonder by Marriott Bonvoy The Nash Apartments Midtown East,"Murray Hill, New York",4.0,8.2,157 reviews,Very Good,US$217,US$22 taxes and fees,2.3 km from downtown
+New York,Hilton Club The Quin New York,"Manhattan, New York",3.0,9.0,"1,924 reviews",Wonderful,US$339,US$52 taxes and fees,0.5 km from downtown
+New York,"Gild Hall, A Thompson Hotel, by Hyatt","Manhattan, New York",4.0,8.6,358 reviews,Excellent,US$269,US$85 taxes and fees,7 km from downtown
+New York,Collective Retreats Governors Island,"Governors Island, New York",4.0,8.4,87 reviews,Very Good,US$271,US$107 taxes and fees,9.4 km from downtown
+New York,Omni Berkshire Place,"Midtown East, New York",4.0,8.5,"1,674 reviews",Very Good,US$356,US$96 taxes and fees,1.1 km from downtown
+New York,Courtyard New York Manhattan/Upper East Side,"Upper East Side, New York",3.0,7.5,616 reviews,Good,US$229,US$37 taxes and fees,3.3 km from downtown
+New York,Hotel 32 32,"Manhattan, New York",4.0,7.4,558 reviews,Good,US$118,US$55 taxes and fees,2.4 km from downtown
+New York,Hotel Scherman,"Hell's Kitchen, New York",4.0,9.2,"2,340 reviews",Wonderful,US$189,US$59 taxes and fees,1.1 km from downtown
+New York,SpringHill Suites by Marriott New York Manhattan Times Square,"Manhattan, New York",3.0,8.2,415 reviews,Very Good,US$178,US$30 taxes and fees,1 km from downtown
+New York,San Carlos Hotel New York,"Midtown East, New York",4.0,8.9,"4,057 reviews",Excellent,US$255,US$82 taxes and fees,1.6 km from downtown
+New York,The Wallace Hotel,"Upper West Side, New York",5.0,9.3,"1,647 reviews",Wonderful,US$309,US$49 taxes and fees,1.5 km from downtown
+New York,The Ned NoMad,"NoMad, New York",5.0,8.1,56 reviews,Very Good,US$475,US$125 taxes and fees,2.6 km from downtown
+New York,Courtyard by Marriott New York Manhattan / Soho,"SoHo, New York",4.0,8.0,299 reviews,Very Good,US$350,US$55 taxes and fees,4.9 km from downtown
+New York,Mint House at 70 Pine,"Manhattan, New York",4.0,9.2,"1,034 reviews",Wonderful,US$212,US$35 taxes and fees,7.2 km from downtown
+New York,Smyth Tribeca,"Tribeca, New York",4.0,8.3,792 reviews,Very Good,US$380,US$111 taxes and fees,6.3 km from downtown
+New York,Residence Inn by Marriott New York Downtown Manhattan/World Trade Center Area,"Manhattan, New York",4.0,8.7,"1,607 reviews",Excellent,US$484,US$108 taxes and fees,6.9 km from downtown
+New York,La Quinta by Wyndham New York City Central Park,"Upper West Side, New York",3.0,6.4,"4,528 reviews",Review score,US$119,US$54 taxes and fees,1 km from downtown
+New York,The New York EDITION,"Flatiron District, New York",5.0,6.8,66 reviews,Review score,US$508,US$119 taxes and fees,3 km from downtown
+New York,Madison LES Hotel,"Lower East Side, New York",3.0,7.5,"1,727 reviews",Good,US$161,US$50 taxes and fees,6.3 km from downtown
+New York,The Ludlow Hotel,"Lower East Side, New York",4.0,9.0,"1,110 reviews",Wonderful,US$319,US$51 taxes and fees,5.2 km from downtown
+New York,Roxy Hotel New York,"Tribeca, New York",4.0,8.5,"1,018 reviews",Very Good,US$259,US$82 taxes and fees,5.8 km from downtown
+New York,The Wall Street Inn,"Manhattan, New York",3.0,8.3,"1,448 reviews",Very Good,US$180,US$30 taxes and fees,7.5 km from downtown
+New York,Hotel St. James,"Manhattan, New York",2.0,8.2,"3,301 reviews",Very Good,US$213,US$35 taxes and fees,1.2 km from downtown
+New York,"The Beekman Tower, Trademark Collection by Wyndham","Midtown East, New York",4.0,8.4,"1,773 reviews",Very Good,US$273,US$150 taxes and fees,2.1 km from downtown
+New York,"The Manner, The Unbound Collection by Hyatt","SoHo, New York",5.0,9.0,31 reviews,Wonderful,US$484,US$132 taxes and fees,5.2 km from downtown
+New York,Candlewood Suites NYC -Times Square by IHG,"Hell's Kitchen, New York",3.0,8.3,"2,125 reviews",Very Good,US$202,US$53 taxes and fees,1.6 km from downtown
+New York,Waldorf Astoria New York,"Midtown East, New York",5.0,,,,"US$1,706",US$255 taxes and fees,1.4 km from downtown
+New York,The Wall Street Hotel New York City,"Manhattan, New York",5.0,9.3,750 reviews,Wonderful,US$380,US$60 taxes and fees,7.3 km from downtown
+New York,Loews Regency New York Hotel,"Upper East Side, New York",5.0,7.8,194 reviews,Good,US$559,US$86 taxes and fees,1.2 km from downtown
+New York,Bryant Park Hotel,"Manhattan, New York",4.0,9.1,996 reviews,Wonderful,US$375,US$89 taxes and fees,1.7 km from downtown
+New York,"The Standard, High Line New York","Greenwich Village, New York",4.0,8.0,"1,749 reviews",Very Good,US$359,US$97 taxes and fees,3.7 km from downtown
+New York,The Fifth Avenue Hotel,"NoMad, New York",5.0,8.8,55 reviews,Excellent,US$653,US$100 taxes and fees,2.6 km from downtown
+New York,Placemakr Wall Street,"Manhattan, New York",4.0,8.8,"3,325 reviews",Excellent,US$218,US$36 taxes and fees,7.3 km from downtown
+New York,OYO Times Square,"Manhattan, New York",4.0,6.5,"2,071 reviews",Review score,US$117,US$66 taxes and fees,1 km from downtown
+New York,"The Chatwal, The Unbound Collection by Hyatt","Manhattan, New York",5.0,8.2,65 reviews,Very Good,US$479,US$126 taxes and fees,1.3 km from downtown
+New York,The High Line Hotel,"Chelsea, New York",4.0,7.2,31 reviews,Good,US$415,US$106 taxes and fees,3.1 km from downtown
+New York,Park Hyatt New York,"Manhattan, New York",5.0,8.7,11 reviews,Excellent,US$995,US$154 taxes and fees,400 m from downtown
+New York,The Whitby Hotel,"Manhattan, New York",5.0,9.5,144 reviews,Exceptional,US$995,US$150 taxes and fees,0.8 km from downtown
+New York,KAMA CENTRAL PARK,"Upper West Side, New York",1.0,7.8,"4,162 reviews",Good,US$287,US$46 taxes and fees,3.8 km from downtown
+New York,"Duane Street Hotel Tribeca, Sonder by Marriott Bonvoy","Tribeca, New York",4.0,7.4,421 reviews,Good,US$157,US$16 taxes and fees,6.2 km from downtown
+New York,JG Sohotel,"SoHo, New York",3.0,7.3,323 reviews,Good,US$175,US$54 taxes and fees,5.7 km from downtown
+New York,Best Western Plus Soho Hotel,"Chinatown, New York",3.0,8.5,"1,583 reviews",Very Good,US$169,US$28 taxes and fees,5.8 km from downtown
+New York,414 Hotel,"Hell's Kitchen, New York",,7.1,202 reviews,Good,US$143,US$25 taxes and fees,1.1 km from downtown
+New York,Broadway Plaza Hotel,"NoMad, New York",4.0,9.1,"1,246 reviews",Wonderful,US$224,US$53 taxes and fees,2.7 km from downtown
+New York,Casa Cipriani New York,"Manhattan, New York",5.0,9.1,85 reviews,Wonderful,"US$1,150",US$173 taxes and fees,7.9 km from downtown
+New York,Baccarat Hotel and Residences New York,"Manhattan, New York",5.0,9.3,282 reviews,Wonderful,"US$1,040",US$157 taxes and fees,0.9 km from downtown
+New York,The Broome,"SoHo, New York",4.0,8.4,269 reviews,Very Good,US$260,US$85 taxes and fees,5.4 km from downtown
+New York,U.S. Pacific Hotel,"Chinatown, New York",1.0,6.3,"2,750 reviews",Review score,US$109,US$20 taxes and fees,5.7 km from downtown
+New York,The Flat NYC,"Flatiron District, New York",3.0,7.9,"2,839 reviews",Good,US$254,US$41 taxes and fees,2.9 km from downtown
+New York,Tribeca Hotel FiDi,"Manhattan, New York",3.0,6.4,188 reviews,Review score,US$159,US$27 taxes and fees,7.2 km from downtown
+New York,The Prince Kitano New York,"Murray Hill, New York",4.0,8.7,"1,074 reviews",Excellent,US$319,US$91 taxes and fees,2.1 km from downtown
+New York,Lamartine Chelsea,"Chelsea, New York",1.0,6.3,374 reviews,Review score,US$151,US$85 taxes and fees,2.4 km from downtown
+New York,The Mark New York,"Upper East Side, New York",5.0,9.5,31 reviews,Exceptional,"US$1,045",US$158 taxes and fees,1.8 km from downtown
+New York,"The Ritz-Carlton New York, NoMad","NoMad, New York",5.0,8.3,103 reviews,Very Good,US$796,US$121 taxes and fees,2.6 km from downtown
+New York,Solita Soho Hotel,"Little Italy, New York",3.0,7.9,"1,253 reviews",Good,US$169,US$57 taxes and fees,5.6 km from downtown
+New York,JW Marriott Essex House New York,"Manhattan, New York",5.0,8.1,430 reviews,Very Good,US$484,US$126 taxes and fees,350 m from downtown
+New York,"Henri on 24 Hotel Chelsea, Sonder by Marriott Bonvoy","Flatiron District, New York",,7.7,243 reviews,Good,US$169,US$18 taxes and fees,2.9 km from downtown
+New York,Pendry Manhattan West,"Hudson Yards, New York",5.0,9.1,192 reviews,Wonderful,US$900,US$136 taxes and fees,2.2 km from downtown
+New York,"The Merchant Hotel Lower East Side, Sonder by Marriott Bonvoy","Lower East Side, New York",,9.0,50 reviews,Wonderful,US$239,US$24 taxes and fees,5.4 km from downtown
+New York,Hotel Park Ave,"NoMad, New York",4.0,8.3,189 reviews,Very Good,US$187,US$77 taxes and fees,2.6 km from downtown
+New York,Nap York Central Park Sleep Station,"Manhattan, New York",1.0,8.2,"5,459 reviews",Very Good,US$200,US$33 taxes and fees,300 m from downtown
+New York,The Standard - East Village,"East Village, New York",4.0,8.0,415 reviews,Very Good,US$299,US$83 taxes and fees,4.5 km from downtown
+New York,Walker Hotel Greenwich Village,"Greenwich Village, New York",4.0,8.2,"1,059 reviews",Very Good,US$246,US$86 taxes and fees,3.7 km from downtown
+New York,The Maritime Hotel,"Chelsea, New York",4.0,8.7,748 reviews,Excellent,US$265,US$43 taxes and fees,3.4 km from downtown
+New York,Comfort Inn Manhattan - Midtown West,"Hell's Kitchen, New York",3.0,7.1,903 reviews,Good,US$177,US$30 taxes and fees,1.1 km from downtown
+New York,Trump International New York,"Upper West Side, New York",5.0,8.9,937 reviews,Excellent,US$882,US$136 taxes and fees,100 m from downtown
+New York,Hotel Beacon,"Upper West Side, New York",4.0,8.8,"2,985 reviews",Excellent,US$318,US$52 taxes and fees,1.4 km from downtown
+New York,American Dream,"Gramercy, New York",2.0,8.1,582 reviews,Very Good,US$147,US$4 taxes and fees,3.2 km from downtown
+New York,Midtown West Hotel,"Hell's Kitchen, New York",3.0,5.3,"2,564 reviews",Review score,US$153,US$41 taxes and fees,2.3 km from downtown
+New York,Hotel Mimosa,"Chinatown, New York",3.0,8.3,"1,119 reviews",Very Good,US$168,US$28 taxes and fees,6.1 km from downtown
+New York,Hotel Moca NYC,"Washington Heights, New York",3.0,5.0,503 reviews,Review score,US$99,US$18 taxes and fees,9.9 km from downtown
+New York,The Jane Hotel,"Greenwich Village, New York",2.0,5.4,"1,026 reviews",Review score,US$169,US$28 taxes and fees,4.1 km from downtown
+New York,Northern Lights Mansion,"Harlem, New York",,8.6,389 reviews,Excellent,US$278,US$44 taxes and fees,5.1 km from downtown
+New York,"Mandarin Oriental, New York","Upper West Side, New York",5.0,8.8,260 reviews,Excellent,"US$1,095",US$165 taxes and fees,150 m from downtown
+New York,Hudson River Hotel,"Hudson Yards, New York",3.0,5.8,"2,514 reviews",Review score,US$246,US$40 taxes and fees,1.9 km from downtown
+New York,Carlton Arms Hotel,"Gramercy, New York",2.0,6.9,"2,116 reviews",Review score,US$137,US$24 taxes and fees,3.1 km from downtown
+New York,Hotel Barrière Fouquet's New York,"Tribeca, New York",5.0,9.3,52 reviews,Wonderful,"US$1,250",US$221 taxes and fees,5.5 km from downtown
+New York,The Marmara Park Avenue,"Manhattan, New York",5.0,8.1,436 reviews,Very Good,US$299,US$111 taxes and fees,2.5 km from downtown
+New York,The Hotel Chelsea,"Chelsea, New York",4.0,9.3,"1,231 reviews",Wonderful,US$495,US$77 taxes and fees,2.9 km from downtown
+New York,The Westin New York at Times Square,"Manhattan, New York",5.0,8.0,978 reviews,Very Good,US$270,US$89 taxes and fees,1.3 km from downtown
+New York,The Park Ave North,"East Harlem, New York",3.0,7.8,758 reviews,Good,US$125,US$22 taxes and fees,5.8 km from downtown
+New York,Sonder by Marriott Bonvoy One Platt Apartments Financial District,"Manhattan, New York",4.0,8.1,"2,216 reviews",Very Good,US$470,US$45 taxes and fees,7 km from downtown
+New York,Merrion Row Hotel and Public House,"Manhattan, New York",4.0,8.9,689 reviews,Excellent,US$239,US$67 taxes and fees,1.2 km from downtown
+New York,NYC Townhouse Apartment,"Harlem, New York",2.0,6.4,60 reviews,Review score,US$149,US$127 taxes and fees,4.8 km from downtown
+New York,Radio City Apartments,"Manhattan, New York",3.0,8.7,"5,927 reviews",Excellent,US$241,US$39 taxes and fees,0.9 km from downtown
+New York,Washington Square Hotel,"Greenwich Village, New York",4.0,8.4,969 reviews,Very Good,US$253,US$41 taxes and fees,4.2 km from downtown
+New York,Hotel Mulberry,"Chinatown, New York",3.0,8.5,808 reviews,Very Good,US$189,US$31 taxes and fees,6.1 km from downtown
+New York,Lombardy Hotel,"Midtown East, New York",4.0,8.6,766 reviews,Excellent,US$269,US$72 taxes and fees,1.2 km from downtown
+New York,The Bowery Hotel,"East Village, New York",5.0,9.0,301 reviews,Wonderful,US$595,US$91 taxes and fees,4.7 km from downtown
+New York,Days Inn by Wyndham New York Chinatown,"Lower East Side, New York",,7.5,147 reviews,Good,US$199,US$33 taxes and fees,5.7 km from downtown
+New York,2 bedrooms with one private bathroom in lovely home,"Harlem, New York",,9.2,12 reviews,Wonderful,US$290,US$79 taxes and fees,4.8 km from downtown
+New York,Equinox Hotel New York,"Hudson Yards, New York",5.0,9.0,308 reviews,Wonderful,US$895,US$132 taxes and fees,2.3 km from downtown
+New York,Studios in New York,"NoMad, New York",,7.8,231 reviews,Good,US$57,US$138 taxes and fees,2.4 km from downtown
+New York,NYC Empire Apartments,"NoMad, New York",,7.3,"1,168 reviews",Good,US$296,US$167 taxes and fees,2.4 km from downtown
+New York,Enjoy The Easy Access of UWS,"Upper West Side, New York",,7.0,9 reviews,Good,US$554,US$348 taxes and fees,3.8 km from downtown
+New York,Orchard Street Hotel,"Lower East Side, New York",3.0,7.4,554 reviews,Good,US$161,US$44 taxes and fees,5.3 km from downtown
+New York,"Chambers Hotel Central Park South, Sonder by Marriott Bonvoy","Manhattan, New York",4.0,8.3,637 reviews,Very Good,US$320,US$31 taxes and fees,0.8 km from downtown
+New York,The Central Park North,"Harlem, New York",3.0,7.7,502 reviews,Good,US$139,US$25 taxes and fees,4.2 km from downtown
+New York,Crosby Street Hotel,"SoHo, New York",5.0,9.4,162 reviews,Wonderful,US$965,US$146 taxes and fees,5.2 km from downtown
+New York,Four Seasons Hotel New York,"Midtown East, New York",5.0,9.7,11 reviews,Exceptional,"US$1,995",US$298 taxes and fees,1.1 km from downtown
+New York,Cozy Townhouse in Manhattan,"Harlem, New York",,6.4,219 reviews,Review score,US$92,US$21 taxes and fees,5.9 km from downtown
+New York,Nine Orchard,"Chinatown, New York",4.0,9.2,128 reviews,Wonderful,US$549,US$84 taxes and fees,6 km from downtown
+New York,"Flatiron Hotel, Sonder by Marriott Bonvoy","NoMad, New York",4.0,7.2,116 reviews,Good,US$227,US$23 taxes and fees,2.7 km from downtown
+New York,The Historic Blue Moon Hotel - NYC,"Lower East Side, New York",4.0,7.9,198 reviews,Good,US$186,US$64 taxes and fees,5.5 km from downtown
+New York,The Sherry Netherland,"Manhattan, New York",5.0,9.0,181 reviews,Wonderful,US$799,US$121 taxes and fees,0.9 km from downtown
+New York,Little manhattan near Time Square,"Hell's Kitchen, New York",,9.1,105 reviews,Wonderful,US$229,US$37 taxes and fees,1.4 km from downtown
+New York,TIME SQUARE 42nd Street Private Room,"Hell's Kitchen, New York",,5.2,107 reviews,Review score,US$135,US$47 taxes and fees,1.3 km from downtown
+New York,The Mercer,"SoHo, New York",5.0,9.0,205 reviews,Wonderful,US$875,US$133 taxes and fees,5 km from downtown
+New York,The Gray Loft Escape NYC Edition.,"Hell's Kitchen, New York",,8.9,15 reviews,Excellent,US$198,US$50 taxes and fees,0.6 km from downtown
+New York,Chelsea Pines Inn,"Chelsea, New York",3.0,7.8,"1,459 reviews",Good,US$192,US$54 taxes and fees,3.6 km from downtown
+New York,"The Carlyle, A Rosewood Hotel","Upper East Side, New York",5.0,6.8,4 reviews,Review score,"US$1,071",US$161 taxes and fees,1.7 km from downtown
+New York,Oasis Apartment in the Heart of Union Square Downtown Manhattan,"Gramercy, New York",,8.8,37 reviews,Excellent,US$129,US$160 taxes and fees,3.9 km from downtown
+New York,NobleDEN Hotel,"Little Italy, New York",4.0,9.0,"1,480 reviews",Wonderful,US$303,US$48 taxes and fees,5.6 km from downtown
+New York,Warren Street Hotel,"Tribeca, New York",5.0,9.5,33 reviews,Exceptional,US$795,US$119 taxes and fees,6.3 km from downtown
+New York,17John,"Manhattan, New York",5.0,8.5,306 reviews,Very Good,US$178,US$150 taxes and fees,6.8 km from downtown
+New York,Park Ave Cottage,"East Harlem, New York",,,,,US$176,US$30 taxes and fees,4.9 km from downtown
+New York,Mansfield,"Manhattan, New York",,7.0,41 reviews,Good,US$270,US$93 taxes and fees,1.4 km from downtown
+New York,Best Western Plus Hospitality House Suites,"Midtown East, New York",3.0,8.3,"1,085 reviews",Very Good,US$273,US$48 taxes and fees,1.6 km from downtown
+New York,Interfaith 21st Street,"Chelsea, New York",,9.3,23 reviews,Wonderful,US$216,US$62 taxes and fees,3.1 km from downtown
+New York,New York City Guest House 2,"Harlem, New York",,8.3,64 reviews,Very Good,US$109,US$54 taxes and fees,5.8 km from downtown
+New York,The Harlem Cascades,"Harlem, New York",,8.4,765 reviews,Very Good,US$105,US$105 taxes and fees,5.6 km from downtown
+New York,Off SoHo Suites Hotel,"Lower East Side, New York",2.0,7.9,905 reviews,Good,US$359,US$58 taxes and fees,5.3 km from downtown
+New York,Harlem Renaissance,"Harlem, New York",,8.5,15 reviews,Very Good,US$143,US$253 taxes and fees,5.6 km from downtown
+New York,The Manhattan Midtown,"Hell's Kitchen, New York",,,,,US$224,US$264 taxes and fees,1.1 km from downtown
+New York,31 Street Broadway Hotel,"NoMad, New York",2.0,4.8,412 reviews,Review score,US$35,US$202 taxes and fees,2.4 km from downtown
+New York,Nestel Nest 1 bedroom apartment,"NoMad, New York",,8.5,76 reviews,Very Good,US$150,US$169 taxes and fees,2.4 km from downtown
+New York,The Greenwich Hotel,"Tribeca, New York",5.0,9.2,66 reviews,Wonderful,"US$1,075",US$162 taxes and fees,5.9 km from downtown
+New York,American Dream Guest House,"Hell's Kitchen, New York",,8.3,27 reviews,Very Good,US$198,US$90 taxes and fees,1.1 km from downtown
+New York,UWS New York,"Upper West Side, New York",,5.0,7 reviews,Review score,US$224,US$219 taxes and fees,1.9 km from downtown
+New York,Kasa Lantern Lower East Side,"Lower East Side, New York",4.0,6.3,13 reviews,Review score,US$155,US$90 taxes and fees,5.4 km from downtown
+New York,Chelsea Inn,"Union Square, New York",3.0,7.4,"1,123 reviews",Good,US$209,US$57 taxes and fees,3.4 km from downtown
+New York,"The William Hotel Midtown, Sonder by Marriott Bonvoy","Murray Hill, New York",4.0,7.8,200 reviews,Good,US$342,US$33 taxes and fees,2 km from downtown
+New York,Your Manhattan Escape! Beautiful 3BD 1BTH Apt in Kips Bay near Top attractions,"East Harlem, New York",,9.0,1 review,Wonderful,US$261,US$270 taxes and fees,5.1 km from downtown
+New York,Chelsea Studio-Shared Bathroom with Kitchen Twin Bunk Bed,"Chelsea, New York",,8.0,1 review,Very Good,US$152,US$61 taxes and fees,2.4 km from downtown
+New York,East Village Townhouse,"East Village, New York",,7.1,116 reviews,Good,US$309,US$49 taxes and fees,4.6 km from downtown
+New York,Renovated Studio in Union Square,"Gramercy, New York",,,,,US$186,US$83 taxes and fees,3.7 km from downtown
+New York,East Village Hotel,"East Village, New York",3.0,7.5,502 reviews,Good,US$371,US$101 taxes and fees,4.4 km from downtown
+New York,Vintage Luxe NY - Designer Lofts & Apartments NYC,"Harlem, New York",,,14 external reviews,Exceptional 10,US$538,US$120 taxes and fees,7.2 km from downtown
+New York,Studio w Charming Juliet Balcony in Upper East,"Upper East Side, New York",,8.4,24 reviews,Very Good,US$216,US$151 taxes and fees,1.9 km from downtown
+New York,Macaw Guest House,"East Harlem, New York",1.0,6.0,139 reviews,Review score,US$147,US$25 taxes and fees,3.6 km from downtown
+New York,AL Shami 408,"Hudson Yards, New York",,6.5,97 reviews,Review score,US$255,US$41 taxes and fees,1.9 km from downtown
+New York,Elegant Retreat - Sophisticated One Bedroom in Downtown Manhattan's Union Square,"East Village, New York",,8.9,19 reviews,Excellent,US$162,US$142 taxes and fees,4.1 km from downtown
+New York,Garden Apartment,"Harlem, New York",,,,,US$187,US$134 taxes and fees,5.5 km from downtown
+New York,Union Square Studio 4 with Shower - Shared toilet,"Gramercy, New York",,8.0,3 reviews,Very Good,US$174,US$64 taxes and fees,3.7 km from downtown
+New York,The Harlem Getaway,"Harlem, New York",,8.5,725 reviews,Very Good,US$170,US$115 taxes and fees,5.8 km from downtown
+New York,Central Park NY,"Upper West Side, New York",,4.4,5 reviews,Review score,US$267,US$248 taxes and fees,2 km from downtown
+New York,Midtown Luxe,"Manhattan, New York",,5.4,5 reviews,Review score,US$177,US$235 taxes and fees,1.1 km from downtown
+New York,The Manhattan 44,"Hell's Kitchen, New York",,6.3,3 reviews,Review score,US$152,US$208 taxes and fees,1.2 km from downtown
+New York,"The Surrey, A Corinthia Hotel","Upper East Side, New York",5.0,10,1 review,Exceptional,"US$1,050",US$158 taxes and fees,1.7 km from downtown
+New York,Chelsea Studio 5 - Shared Bathroom,"Chelsea, New York",,5.0,2 reviews,Review score,US$152,US$67 taxes and fees,2.4 km from downtown
+New York,"Spacious 3-Bedroom, 2-Bath Apartment in Prime NYC Location","East Harlem, New York",,,,,US$341,US$304 taxes and fees,4.4 km from downtown
+New York,Times Square District,"Hell's Kitchen, New York",,1.0,2 reviews,Review score,US$177,US$235 taxes and fees,1.6 km from downtown
+New York,Comfy Guest House in Hell's Kitchen,"Hell's Kitchen, New York",,7.6,38 reviews,Good,US$198,US$90 taxes and fees,0.6 km from downtown
+New York,Luxury 2BR Duplex 5min to Central Park,"Upper East Side, New York",1.0,6.7,4 reviews,Review score,US$474,US$267 taxes and fees,1.9 km from downtown
+New York,The Wall Street Hotel by Suiteness,"Manhattan, New York",5.0,,,,"US$1,349",US$206 taxes and fees,7.3 km from downtown
+New York,Massive SoHo Loft 4 Bedrooms 2 Bath 7 Beds,"SoHo, New York",,9.2,5 reviews,Wonderful,"US$1,120",US$166 taxes and fees,5.4 km from downtown
+New York,The Midtown Center,"Hudson Yards, New York",,,,,US$152,US$208 taxes and fees,1.6 km from downtown
+New York,Times Square Manhattan New York Apartments!,"Hell's Kitchen, New York",,7.4,39 reviews,Good,US$475,US$73 taxes and fees,1.3 km from downtown
+New York,Empire State New York,"Manhattan, New York",,8.0,1 review,Very Good,US$152,US$208 taxes and fees,2 km from downtown
+New York,"Hotel and the City, Rooftop City View","NoMad, New York",,8.4,183 reviews,Very Good,US$407,US$154 taxes and fees,2.4 km from downtown
+New York,2BD-2BA at Theater District,"Hell's Kitchen, New York",,,,,US$314,US$255 taxes and fees,1.2 km from downtown
+New York,The Manhattan on 48th,"Hell's Kitchen, New York",,3.0,1 review,Review score,US$177,US$212 taxes and fees,0.9 km from downtown
+New York,The Upper West Side,"Upper West Side, New York",,1.0,1 review,Review score,US$177,US$212 taxes and fees,2.4 km from downtown
+New York,The City at Times Square,"Hell's Kitchen, New York",,8.0,2 reviews,Very Good,US$251,US$245 taxes and fees,1 km from downtown
+New York,Times Square Luxe,"Hell's Kitchen, New York",,4.8,4 reviews,Review score,US$267,US$248 taxes and fees,1 km from downtown
+New York,The Parkside New York,"Upper West Side, New York",,7.0,4 reviews,Good,US$152,US$220 taxes and fees,2.4 km from downtown
+New York,"2BR 2BA Steps from Central Park, Great Location!","East Harlem, New York",,,,,US$447,US$320 taxes and fees,4.4 km from downtown
+New York,Hudson Yard 408,"Hudson Yards, New York",,6.8,5 reviews,Review score,US$360,US$56 taxes and fees,1.9 km from downtown
+New York,2-Bedroom Apartment Near NYC Icons!,"Manhattan, New York",,6.6,11 reviews,Review score,US$273,US$294 taxes and fees,1.6 km from downtown
+New York,"Midtown3 New York City-Steps to Central Park, Time Square, Subway","Midtown East, New York",,,,,US$399,US$211 taxes and fees,1.5 km from downtown
+New York,Cozy 3BD Walk to Empire State & Times Sq!,"Hell's Kitchen, New York",,8.0,3 reviews,Very Good,US$379,US$287 taxes and fees,1.6 km from downtown
+New York,Steps from the Empire State Building,"Manhattan, New York",,,,,US$404,US$245 taxes and fees,2 km from downtown
+New York,"SWJ 2nd - Times SQ, Brooklyn Bridge, LGA in 15 min","Harlem, New York",,8.4,16 reviews,Very Good,US$370,US$217 taxes and fees,6.3 km from downtown
+New York,Studios Midtown Manhattan,"NoMad, New York",3.0,7.8,155 reviews,Good,US$414,US$147 taxes and fees,2.4 km from downtown
+New York,Metropolitan Studio Apartments Manhattan,"NoMad, New York",,7.8,13 reviews,Good,US$309,US$180 taxes and fees,2.4 km from downtown
+New York,"2BD 1BTH Apartment, Best Midtown Location Near NYC Icons!","Hell's Kitchen, New York",,5.7,7 reviews,Review score,US$407,US$314 taxes and fees,1.8 km from downtown
+New York,5th & 55th Residence Club,"Midtown East, New York",2.0,8.2,6 reviews,Very Good,"US$1,195",US$214 taxes and fees,0.9 km from downtown
+New York,Beautiful and Cozy Gem 2Bed 1bath,"Upper West Side, New York",,9.2,4 reviews,Wonderful,US$513,US$307 taxes and fees,350 m from downtown
+New York,"Midtown3 New York City-Steps to Central Park, Time Square, Subway","Midtown East, New York",,,,,US$399,US$211 taxes and fees,1.5 km from downtown
+New York,Hudson Yard 408,"Hudson Yards, New York",,6.3,17 reviews,Review score,US$360,US$56 taxes and fees,1.9 km from downtown
+New York,Fifty West New York,"Hell's Kitchen, New York",,5.0,1 review,Review score,US$161,US$209 taxes and fees,1 km from downtown
+New York,East2 Village Center Apartment w Full Amenities Great New York Location,"East Village, New York",,,,,US$399,US$211 taxes and fees,4.4 km from downtown
+New York,Spacious 3BR 2BA in East Harlem - Near Central Park,"East Harlem, New York",,6.4,7 reviews,Review score,US$395,US$341 taxes and fees,5.1 km from downtown
+New York,Sleek 1-Bedroom in the Financial Dsitrict,"Manhattan, New York",,,,,US$443,US$68 taxes and fees,7.2 km from downtown
+New York,Steps from Empire State Building,"Manhattan, New York",,,,,US$404,US$245 taxes and fees,2 km from downtown
+New York,Modern 2BR with Sleek Kitchen & Stylish Bath in Prime East Village,"East Village, New York",,,,,US$230,US$209 taxes and fees,4.4 km from downtown
+New York,Modern 2 Bedroom Apartment Steps from Central Park!,"East Harlem, New York",,9.0,4 reviews,Wonderful,US$329,US$302 taxes and fees,3.9 km from downtown
+New York,"Midtown2 New York City-Steps to Central Park, Time Square, Subway","Midtown East, New York",,6.6,5 reviews,Review score,US$499,US$225 taxes and fees,1.5 km from downtown
+New York,SWJ G - Save on 2Day or more Stays 25min to Times Sq,"Harlem, New York",,7.2,4 reviews,Good,US$235,US$136 taxes and fees,6.3 km from downtown
+New York,"Top Location! 2BD in Kips Bay, NYC Best Neighborhood","Upper East Side, New York",,7.4,5 reviews,Good,US$391,US$277 taxes and fees,3.3 km from downtown
+New York,Family Friendly 4BR 2BA in Prime NYC Location,"East Harlem, New York",,6.7,13 reviews,Review score,US$375,US$286 taxes and fees,5.1 km from downtown
+New York,Hudson Yard 408,"Hudson Yards, New York",,,,,US$600,US$91 taxes and fees,1.9 km from downtown
+New York,Soho Fancy 4 Bedroom 2000 square feet Loft,"SoHo, New York",,,,,US$639,US$669 taxes and fees,5.2 km from downtown
+New York,"Midtown Luxe Retreat in the Heart of New York City, Steps to Central Park, Subway & Bloomingdale Shopping","Midtown East, New York",,2.0,1 review,Review score,US$499,US$225 taxes and fees,1.5 km from downtown
+New York,Top Notch 2BR & 2BA Suite Minutes to Central Park,"Upper East Side, New York",,,,,US$474,US$264 taxes and fees,1.9 km from downtown
+New York,New2 York Style Stay near Central Park,"East Harlem, New York",,4.3,4 reviews,Review score,US$399,US$234 taxes and fees,3.9 km from downtown
+New York,East Village Center Apartment w Full Amenities Great New York Location,"East Village, New York",,10,1 review,Exceptional,US$399,US$211 taxes and fees,4.4 km from downtown
+New York,New York Style Stay near Central Park,"East Harlem, New York",,8.0,5 reviews,Very Good,US$399,US$234 taxes and fees,3.9 km from downtown
+New York,Top Notch 2BR in Upper East Mins to Central Park,"Upper East Side, New York",1.0,8.3,3 reviews,Very Good,US$474,US$267 taxes and fees,1.9 km from downtown
+New York,"Stay Steps to Times Square, Beyond The Edge, Empire State Building & More!","Hell's Kitchen, New York",,2.0,1 review,Review score,US$513,US$358 taxes and fees,1.8 km from downtown
+New York,Hudson Yard 408,"Hudson Yards, New York",,1.0,2 reviews,Review score,"US$1,800",US$265 taxes and fees,1.9 km from downtown
+New York,"SWJ 5th - Perfect for Tourism: Near Train, Times Sq, Dining","Harlem, New York",,5.2,7 reviews,Review score,US$330,US$210 taxes and fees,6.3 km from downtown
+New York,Charming 3BR 1Bath Apartment,"East Village, New York",,6.0,2 reviews,Review score,US$618,US$323 taxes and fees,4.2 km from downtown
+New York,Cozy Corner 2 Bd 1 Bath,"East Village, New York",,1.0,2 reviews,Review score,US$522,US$309 taxes and fees,4.2 km from downtown
+New York,SWJ 4th and 5th - Save on 2Day+ Stays_Duplex,"Harlem, New York",,,,,"US$1,190",US$571 taxes and fees,6.3 km from downtown
+New York,Space Age Soho Penthouse Private Balcony With BBQ,"Little Italy, New York",,,245 external reviews,Exceptional 9.7,"US$1,200",US$100 taxes and fees,5.8 km from downtown
+New York,GW Bridge Elegant Vacation Home 2600 SF,"Washington Heights, New York",,,,,"US$2,880",US$422 taxes and fees,10.1 km from downtown
+New York,HI New York City Hostel,"Upper West Side, New York",3.0,8.5,"17,671 reviews",Very Good,US$140,Includes taxes and fees,3.7 km from downtown
+New York,Now Now NoHo,"NoHo, New York",3.0,7.7,254 reviews,Good,US$222,US$40 taxes and fees,4.7 km from downtown
+New York,The Nolita Express Hostel,"SoHo, New York",,6.9,"1,317 reviews",Review score,US$164,US$31 taxes and fees,5.2 km from downtown
+New York,Interfaith Retreats,"Chelsea, New York",2.0,8.0,"1,424 reviews",Very Good,US$147,US$62 taxes and fees,2.5 km from downtown
+New York,New York Spirit Retreats HOSTEL,"Chelsea, New York",,7.4,638 reviews,Good,US$163,US$64 taxes and fees,2.5 km from downtown
+New York,Cozy room in east Village apartment,"East Village, New York",,7.0,8 reviews,Good,US$240,US$177 taxes and fees,4.5 km from downtown
